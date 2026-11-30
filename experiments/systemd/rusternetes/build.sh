@@ -3,7 +3,7 @@ set -euo pipefail
 [[ $# == 1 && ! -e $1 ]] || { echo 'Usage: build.sh NEW_OUTPUT_DIRECTORY' >&2; exit 2; }
 dest=$(realpath -m "$1")
 lab=$(cd "$(dirname "$0")" && pwd)
-runtime="$lab/../runner/crates/runtime"
+runtime="$lab/../runner"
 if [[ ! -f "$runtime/Cargo.toml" || ! -f "$runtime/Cargo.lock" ]]; then
     echo "sdoci submodule is missing. Initialize it from the lab root with 'git submodule update --init experiments/systemd/runner'." >&2
     exit 1

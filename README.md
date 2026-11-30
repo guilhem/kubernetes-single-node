@@ -4,7 +4,7 @@ Use this lab to measure the memory and CPU cost of an autonomous Kubernetes node
 
 The initial research targets are **256 MiB** of steady-state overhead, then **128 MiB**. The RAM required to start the entire machine is a separate measurement. See [the run record](results/RESULTS.md) for observed values and [the design notes](DESIGN.md) for what to change next.
 
-On the same systemd 261 guest, Rūsternetes with sdoci used a median **29.5 MiB** above the bare OS after subtracting the witness containers' PSS, compared with **63.2 MiB** with tuned Podman. Mean CPU increased. The Rust runtime uses transient systemd units with one broker per application container. Try two containers that share a Pod network, or run the Rūsternetes and upstream kubelet probes. The systemd experiments require access to the private sdoci submodule. From an existing clone, fetch it with `git submodule update --init experiments/systemd/runner`. [Reproduction guide](experiments/systemd/REPRODUCE.md) · [Systemd measurements](results/systemd/RESULTS.md)
+On the same systemd 261 guest, Rūsternetes with sdoci used a median **29.5 MiB** above the bare OS after subtracting the witness containers' PSS, compared with **63.2 MiB** with tuned Podman. Mean CPU increased. The Rust runtime uses transient systemd units with one broker per application container. Try two containers that share a Pod network or run the Rūsternetes probes using the private sdoci submodule. From an existing clone, fetch it with `git submodule update --init experiments/systemd/runner`. The upstream kubelet probes use the separate cri-sdoci adapter. [Reproduction guide](experiments/systemd/REPRODUCE.md) · [Systemd measurements](results/systemd/RESULTS.md)
 
 ## Run the comparison
 

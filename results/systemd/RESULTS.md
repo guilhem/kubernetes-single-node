@@ -2,7 +2,7 @@
 
 sdoci uses the host systemd manager and one small broker per container. Rūsternetes can link the core directly. The upstream kubelet connects to the same core over CRI v1. The saved transcripts use the executable names from the benchmark builds. [Reproduction guide](../../experiments/systemd/REPRODUCE.md)
 
-The direct probes exercised namespaces, application credentials, read-only roots with writable volumes, streams, log rotation and authenticated image transfer. The kubeadm checks also cover Service DNS, Deployment replacement, upstream streaming transports and unattended reboot. [Direct probe output](direct-validation.txt) · [Upstream kubelet test record](https://github.com/guilhem/sdoci/blob/main/tests/kubelet/TESTING.md)
+The direct probes exercised namespaces, application credentials, read-only roots with writable volumes, streams, log rotation and authenticated image transfer. The kubeadm checks also cover Service DNS, Deployment replacement, upstream streaming transports and unattended reboot. [Direct probe output](direct-validation.txt) · [Upstream kubelet test record](https://github.com/guilhem/cri-sdoci/blob/35116d0d45c868d2eea74a867449ca3e9ab4bd70/tests/kubelet/TESTING.md)
 
 ## Full Rūsternetes stack on the same guest
 

@@ -1,6 +1,6 @@
 # Run OCI containers directly under systemd
 
-This experiment uses sdoci to run OCI application containers directly under systemd on a single Linux node. The Rust runtime can be embedded in Rūsternetes or served as CRI v1 to an upstream Kubernetes kubelet. systemd owns each container unit and its cgroup. One small process inside the unit handles exec, attached streams and CRI logging.
+This experiment uses sdoci to run OCI application containers directly under systemd on a single Linux node. Rūsternetes embeds the Rust runtime. The separate cri-sdoci adapter serves CRI v1 to an upstream Kubernetes kubelet. systemd owns each container unit and its cgroup. One small process inside the unit handles exec, attached streams and CRI logging.
 
 Use a disposable Linux VM with systemd 261 or later, cgroup v2, OverlayFS, and root access. The tests use Ubuntu 26.10 amd64 with systemd 261.3. Use a host with Rust 1.93.1 or later and a Linux C toolchain. Build against a libc compatible with the guest. Access to the private sdoci repository is needed to populate the submodule.
 
@@ -11,11 +11,11 @@ Initialize the submodule and build from the lab root.
 ~~~sh
 git submodule update --init experiments/systemd/runner
 cd experiments/systemd/runner
-cargo build --locked --release --manifest-path crates/runtime/Cargo.toml --bin sdoci
-cargo rustc --locked --release --manifest-path crates/runtime/Cargo.toml --bin sdoci-init -- -C target-feature=+crt-static
+cargo build --locked --release --bin sdoci
+cargo rustc --locked --release --bin sdoci-init -- -C target-feature=+crt-static
 ~~~
 
-With Cargo's default target directory, copy both executables from `crates/runtime/target/release/` and copy `bridge.json`, `probe-direct.sh`, `probe-exec.sh` and `probe-stream.py` from the submodule's `tests/` directory. Run the following inside the guest from the directory containing the copied files.
+With Cargo's default target directory, copy both executables from `target/release/` and copy `bridge.json`, `probe-direct.sh`, `probe-exec.sh` and `probe-stream.py` from the submodule's `tests/` directory. Run the following inside the guest from the directory containing the copied files.
 
 ~~~sh
 sudo apt-get update
@@ -39,26 +39,7 @@ Build the pinned Rūsternetes revision with the embedded backend patch, boot it 
 
 ## Use the upstream kubelet
 
-Build the CRI server from the sdoci submodule root. The crate supplies the protobuf compiler and pinned CRI schema. The default runtime endpoint is `unix:///run/systemd-runner/cri.sock`. The streaming listener uses loopback and short-lived, single-use session URLs.
-
-~~~sh
-cargo build --locked --release --manifest-path crates/cri/Cargo.toml
-~~~
-
-Copy `crates/cri/target/release/cri-sdoci` and the submodule's `tests/kubelet/` directory into the guest. Install the official kubelet v1.36.6 and crictl v1.36.0 with their checksums verified. Start from an empty runtime endpoint when testing a standalone kubelet. The kubelet reconciles the containers known to the endpoint against its own desired state.
-
-~~~sh
-sudo install -D -m 755 cri-sdoci /usr/local/bin/cri-sdoci
-sudo install -D -m 644 kubelet/cri-sdoci.service /etc/systemd/system/cri-sdoci.service
-sudo systemctl daemon-reload
-sudo systemctl enable --now cri-sdoci
-sudo crictl --runtime-endpoint unix:///run/systemd-runner/cri.sock version
-sudo bash kubelet/standalone.sh
-~~~
-
-The script runs a real static Pod, then verifies its IP, HTTP response, ExecSync, streaming exec and runtime statistics. The kubeadm fixtures in the same directory exercise a Kubernetes API, CoreDNS and Services.
-
-See the Kubernetes test guide for the kubeadm and CRI validation commands. [Kubernetes test guide](https://github.com/guilhem/sdoci/blob/main/tests/kubelet/TESTING.md)
+The private cri-sdoci repository contains the CRI server and the kubelet fixtures. Follow its installation guide to run a static Pod through the CRI socket or use kubeadm to exercise CoreDNS, Services and streaming in a disposable guest. [cri-sdoci installation guide](https://github.com/guilhem/cri-sdoci/blob/35116d0d45c868d2eea74a867449ca3e9ab4bd70/README.md) · [Kubelet test guide](https://github.com/guilhem/cri-sdoci/blob/35116d0d45c868d2eea74a867449ca3e9ab4bd70/tests/kubelet/TESTING.md)
 
 ## Scope of the direct execution profile
 
