@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc">
+  <title id="title">Rūsternetes incremental memory by backend</title>
+  <desc id="desc">Median RAM above the bare guest, with application-process PSS subtracted, was 63.2 MiB for tuned Podman and 29.5 MiB for sdoci. Each value summarizes three paired cold-boot observations on one VM.</desc>
+  <rect width="1200" height="334" rx="26" fill="#0b1220"/>
+  <rect x="28" y="28" width="1144" height="278" rx="18" fill="#111d2e" stroke="#2c435c" stroke-width="2"/>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="56" y="87" font-size="42" font-weight="650" fill="#f1f5f9">Rūsternetes memory overhead</text>
+    <text x="56" y="126" font-size="28" fill="#a9bbce">Median incremental RAM on one VM</text>
+  </g>
+
+  <g fill="#2c435c">
+    <rect x="316" y="155" width="600" height="25" rx="5"/>
+    <rect x="316" y="219" width="600" height="25" rx="5"/>
+  </g>
+  <rect x="316" y="155" width="542" height="25" rx="5" fill="#67e8f9"/>
+  <rect x="316" y="219" width="253" height="25" rx="5" fill="#86efac"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <g font-size="36" font-weight="600" fill="#f1f5f9">
+      <text x="56" y="180">Podman</text>
+      <text x="56" y="244">sdoci</text>
+    </g>
+    <g font-size="39" font-weight="650" text-anchor="end">
+      <text x="1144" y="181" fill="#67e8f9">63.2 MiB</text>
+      <text x="1144" y="245" fill="#86efac">29.5 MiB</text>
+    </g>
+    <g font-size="24" fill="#a9bbce">
+      <text x="316" y="283">0</text>
+      <text x="916" y="283" text-anchor="end">70 MiB</text>
+    </g>
+  </g>
+</svg>

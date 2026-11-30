@@ -1,10 +1,40 @@
-# How small can single-node Kubernetes get?
+# Single-node Kubernetes memory lab
 
-Use this lab to measure the memory and CPU cost of an autonomous Kubernetes node. The comparisons cover slim K3s, KubeSolo, and Rūsternetes with either Podman or sdoci. The lab counts the control plane, node agent, runtime, pod sandboxes, shims and cluster networking. It estimates the cost of the stack separately from the BusyBox probes.
+Measure how much RAM and CPU a single-node Kubernetes stack adds to a bare Linux guest. The lab compares slim K3s, KubeSolo and Rūsternetes with two container backends, using working Pods and Service DNS as the functional check.
 
-The initial research targets are **256 MiB** of steady-state overhead, then **128 MiB**. The RAM required to start the entire machine is a separate measurement. See [the run record](results/RESULTS.md) for observed values and [the design notes](DESIGN.md) for what to change next.
+## What the measurements show
 
-On the same systemd 261 guest, Rūsternetes with sdoci used a median **29.5 MiB** above the bare OS after subtracting the witness containers' PSS, compared with **63.2 MiB** with tuned Podman. Mean CPU increased. The Rust runtime uses transient systemd units with one broker per application container. Try two containers that share a Pod network or run the Rūsternetes probes using the private sdoci submodule. From an existing clone, fetch it with `git submodule update --init experiments/systemd/runner`. The upstream kubelet probes use the separate cri-sdoci adapter. [Reproduction guide](experiments/systemd/REPRODUCE.md) · [Systemd measurements](results/systemd/RESULTS.md)
+![Rūsternetes median incremental RAM on the same guest was 63.2 MiB with tuned Podman and 29.5 MiB with sdoci.](assets/readme/rusternetes-memory.svg)
+
+On one systemd 261 VM running three Pods, Rūsternetes used a median **63.2 MiB** above bare Linux with tuned Podman and **29.5 MiB** with sdoci, after subtracting application-process PSS. Each backend has three paired observations. Median additional CPU went from **146m** to **241m**, with overlapping ranges. [Matched measurements](experiments/systemd/rusternetes/VERIFICATION.md#matched-measurements)
+
+In a separate comparison, idle overhead was **356 MiB** for slim K3s and **316 MiB** for KubeSolo. Both profiles served traffic by direct Pod IP and Service DNS after replacing a Deployment backend. [K3s and KubeSolo results](results/RESULTS.md)
+
+## Reproduce a result
+
+Recalculate the six Rūsternetes observations from their saved JSON. From the lab root, run this command with Python 3.
+
+```sh
+python3 experiments/systemd/rusternetes/summarize.py experiments/systemd/rusternetes/evidence
+```
+
+The table prints guest RAM deltas, observed peaks, cgroup memory, process PSS and CPU for each of three cold boots per backend.
+
+## Choose an experiment
+
+| Goal | Start here |
+| --- | --- |
+| Compare slim K3s and KubeSolo on fresh guests | [Run the comparison](#run-the-comparison) |
+| Run OCI workloads as systemd services, with Rūsternetes or upstream kubelet | [Reproduce the systemd experiments](experiments/systemd/REPRODUCE.md) |
+| Inspect overhead by process, cgroup or feature | [Read the measurements](#read-the-measurements) and [trace reduction options](DESIGN.md) |
+
+The [sdoci runtime](https://github.com/guilhem/sdoci) runs application processes as transient systemd services. The lab pins it at `experiments/systemd/runner` for the direct and embedded experiments. Upstream kubelet uses the separate [cri-sdoci adapter](https://github.com/guilhem/cri-sdoci). Access to the corresponding private repository is required for each build.
+
+## Find your way around
+
+- `install.sh` sets up a comparison profile. `probe.sh` exercises Pods, Services and recovery.
+- `measure.py` samples process PSS, cgroups and guest usage. It compares saved windows against the paired baseline.
+- [experiments/](experiments/) holds runtime builds and reproduction steps. [results/](results/) holds measurements and transcripts.
 
 ## Run the comparison
 
@@ -73,3 +103,5 @@ For K3s, use [the Rust shim experiment](experiments/rust-shim/README.md) when th
 ## Read the measurements
 
 `MemTotal − MemAvailable` gives the system-level memory estimate. The main overhead subtracts the same guest's bare-OS median and the PSS of witness containers. App file-cache and kernel charges cannot be assigned exactly by this estimate. Cgroup totals include charged file cache and kernel memory. Use disjoint cgroup totals and PSS as alternative views for attribution. CPU covers the guest and includes the collector and witness activity. One CPU core at full utilization is `1000m`. [Linux proc accounting](https://docs.kernel.org/filesystems/proc.html) · [cgroup v2](https://docs.kernel.org/admin-guide/cgroup-v2.html)
+
+The initial steady-state targets were **256 MiB** and **128 MiB** of incremental overhead for the control plane, node agent, runtime, sandboxes, shims and cluster networking. Use the [boot procedure](#measure-boot-memory-and-recovery) to measure the RAM needed to start the entire machine.
