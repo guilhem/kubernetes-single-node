@@ -1,10 +1,10 @@
 # How small can single-node Kubernetes get?
 
-Use this lab to measure the memory and CPU cost of an autonomous Kubernetes node. It compares a slim K3s installation and KubeSolo with the same pod, Service and DNS checks. The lab counts the control plane, node agent, runtime, pod sandboxes, shims and cluster networking. It estimates the cost of the stack separately from the BusyBox probes.
+Use this lab to measure the memory and CPU cost of an autonomous Kubernetes node. The comparisons cover slim K3s, KubeSolo, and Rūsternetes with either Podman or oci-systemd. The lab counts the control plane, node agent, runtime, pod sandboxes, shims and cluster networking. It estimates the cost of the stack separately from the BusyBox probes.
 
 The initial research targets are **256 MiB** of steady-state overhead, then **128 MiB**. The RAM required to start the entire machine is a separate measurement. See [the run record](results/RESULTS.md) for observed values and [the design notes](DESIGN.md) for what to change next.
 
-On a systemd 261+ Linux guest, you can also run OCI images in transient systemd units. Build the Rust runner, run two containers with a shared Pod network, or connect the runner to Rūsternetes and the upstream kubelet. [Direct systemd experiment](experiments/systemd/REPRODUCE.md)
+On the same systemd 261 guest, Rūsternetes with oci-systemd used a median **29.5 MiB** above the bare OS after subtracting the witness containers' PSS, compared with **63.2 MiB** with tuned Podman. Mean CPU increased. The Rust runtime uses transient systemd units with one broker per application container. Try two containers that share a Pod network, or run the Rūsternetes and upstream kubelet probes. The systemd experiments require access to the private oci-systemd submodule. From an existing clone, fetch it with `git submodule update --init experiments/systemd/runner`. [Reproduction guide](experiments/systemd/REPRODUCE.md) · [Systemd measurements](results/systemd/RESULTS.md)
 
 ## Run the comparison
 

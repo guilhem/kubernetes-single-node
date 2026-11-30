@@ -11,7 +11,7 @@ set -euo pipefail
 for tool in ip iptables iptables-save iptables-restore skopeo umoci systemd-run systemctl unshare curl openssl python3; do
     command -v "$tool" >/dev/null || { echo "Missing required executable: $tool" >&2; exit 1; }
 done
-install -D -m 755 "$2" /usr/local/libexec/systemd-runner-init
+install -D -m 755 "$2" /usr/local/libexec/oci-systemd-init
 install -D -m 644 "$3" /etc/systemd-runner/bridge.json
 install -d /opt/cni/bin
 for plugin in bridge host-local; do

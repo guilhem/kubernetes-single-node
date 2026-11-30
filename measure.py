@@ -34,7 +34,7 @@ SERVICE_NAMES = {
     "containerd", "crio", "etcd", "k0scontroller", "k0sworker", "k3s",
     "k3s-agent", "kube-apiserver", "kube-controller-manager", "kube-proxy",
     "kube-scheduler", "kubelet", "kubesolo", "podman", "rusternetes", "dnsmasq",
-    "systemd-runner-cri",
+    "oci-systemd-cri",
 }
 COMPONENT_NAMES = SERVICE_NAMES | {
     "calico-node", "coredns", "conmon", "flanneld", "kine", "kube-router",
@@ -77,8 +77,8 @@ def component(comm, argv, cgroup, witness_uids, witness_containers=(), pause_con
         return "conmon"
     if program in ("crun", "runc"):
         return program
-    if program.lstrip(".") == "systemd-runner-init":
-        return "systemd-runner-init"
+    if program.lstrip(".") == "oci-systemd-init":
+        return "oci-systemd-init"
     if program == "podman" and any(argv[i:i+2] == ["system", "service"] for i in range(len(argv)-1)):
         return "podman-service"
     if any(contains_container(cgroup, cid) for cid in pause_containers):

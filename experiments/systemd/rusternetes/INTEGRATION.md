@@ -1,14 +1,15 @@
 # Run Rūsternetes with the embedded systemd runtime
 
-This single-node experiment runs the Kubernetes-compatible control plane, scheduler, controllers, kubelet, service proxy and runtime library in one Rūsternetes process. PID 1 supervises a transient service per application container. A Pod has persistent network and IPC namespace mounts and one bridge address. CoreDNS, its service account, the HTTP Deployment, the client and both Services use the Kubernetes API.
+This single-node experiment links oci-systemd into the Rūsternetes process alongside the Kubernetes-compatible control plane, scheduler, controllers, kubelet and service proxy. PID 1 supervises a transient service per application container. A Pod has persistent network and IPC namespace mounts and one bridge address. CoreDNS, its service account, the HTTP Deployment, the client and both Services use the Kubernetes API.
 
 ## Build and install in a disposable VM
 
-Use a Linux build host with Rust 1.93.1, a C toolchain, CMake, Git and protoc 33.5. The script fetches upstream Rūsternetes at `e1469c06933c7e50015aa9b1c52d2e9f47976fa5`, applies the lab's cold-recovery patch, then applies this adapter. Cargo resolves from the checked-in lockfiles. Allow disk space for both the Rust artifacts and the OCI layers. The first build requires access to GitHub and crates.io.
+Use a Linux build host with Rust 1.93.1, a C toolchain, CMake, Git and protoc 33.5. The script fetches upstream Rūsternetes at `e1469c06933c7e50015aa9b1c52d2e9f47976fa5`, applies the lab's cold-recovery patch and this adapter, and copies the oci-systemd core from the submodule. Cargo resolves from the checked-in lockfiles. Allow disk space for both the Rust artifacts and the OCI layers. The first build requires access to GitHub, the private oci-systemd repository and crates.io.
 
 Run the following from the lab's `kubernetes-single-node` directory, with `TMPDIR` pointing at disk-backed build storage. The output directory must be new.
 
 ```sh
+git submodule update --init experiments/systemd/runner
 bash experiments/systemd/rusternetes/build.sh "$PWD/rn-systemd-binaries"
 ```
 
@@ -18,21 +19,21 @@ Copy the two executables to a fresh systemd 261 Linux amd64 VM alongside the fil
 | --- | --- |
 | `experiments/systemd/rusternetes/install.sh` | `install.sh` |
 | `experiments/systemd/rusternetes/verify.sh` | `verify.sh` |
-| `experiments/systemd/bridge.json` | `bridge.json` |
+| `experiments/systemd/runner/tests/bridge.json` | `bridge.json` |
 | `experiments/rusternetes/dns.yaml` | `dns.yaml` |
 | `probe.sh` | `probe.sh` |
 
 ```sh
 sudo apt-get update
 sudo apt-get install skopeo umoci containernetworking-plugins iptables iproute2 curl openssl python3
-sudo bash install.sh ./rusternetes ./systemd-runner-init ./bridge.json
+sudo bash install.sh ./rusternetes ./oci-systemd-init ./bridge.json
 sudo kubectl --kubeconfig=/etc/rusternetes/admin.conf apply -f dns.yaml
 sudo bash probe.sh rusternetes setup
 sudo bash verify.sh ./probe.sh
 sudo bash probe.sh rusternetes replace
 ```
 
-A successful check prints the same server name through its Pod IP and Service DNS. The exec probe captures separate outputs, exits with 42, and echoes bytes sent over stdin. CoreDNS serves real Service records using a projected token, trusted CA and a mounted ConfigMap. The fresh installer fails if the guest already contains cluster credentials. Install the control-plane binary and the statically linked companion `systemd-runner-init` built from the same runtime source together.
+A successful check prints the same server name through its Pod IP and Service DNS. The exec probe captures separate outputs, exits with 42, and echoes bytes sent over stdin. CoreDNS serves real Service records using a projected token, trusted CA and a mounted ConfigMap. The fresh installer fails if the guest already contains cluster credentials. Install the control-plane binary and the statically linked companion `oci-systemd-init` built from the same runtime source together.
 
 ## Exercise recovery
 
@@ -55,7 +56,7 @@ sudo journalctl -b -u rusternetes
 
 Install `python3-websockets`, copy `probe-forward.sh` and `probe-streams.sh` to the guest, and run `sudo bash probe-streams.sh`. It exercises the upstream port-forward protocol, restarts a logging container after exit 42, then checks previous, current and follow output and attaches stdin to a running process. The v4 WebSocket with an explicit `?ports=8080` query reached the backend. Standard `kubectl port-forward` v1.36.6 was rejected with “No ports specified for port forwarding”. Its negotiated stream supplies ports after upgrading, while the upstream server requires them in the URL before upgrade. The upstream handler dials the routable Pod IP, so the fixture listener binds beyond localhost.
 
-To check image credentials, install `docker-registry`, `apache2-utils` and `jq` in the disposable guest. Copy `experiments/systemd/probe-auth.sh` and this directory’s executable `probe-pull.sh` into the same folder. Run `sudo env REGISTRY_PROBE_CLIENT="$PWD/probe-pull.sh" bash probe-auth.sh`. The fixture serves an authenticated TLS registry on the loopback interface and removes its temporary certificate and credentials at exit. The callback uses a new namespace pair, verifies that the unauthenticated Pod fails, then runs one Pod with its own Secret and one through its ServiceAccount.
+To check image credentials, install `docker-registry`, `apache2-utils` and `jq` in the disposable guest. Copy `experiments/systemd/runner/tests/probe-auth.sh` and this directory’s executable `probe-pull.sh` into the same folder. Run `sudo env REGISTRY_PROBE_CLIENT="$PWD/probe-pull.sh" bash probe-auth.sh`. The fixture serves an authenticated TLS registry on the loopback interface and removes its temporary certificate and credentials at exit. The callback uses a new namespace pair, verifies that the unauthenticated Pod fails, then runs one Pod with its own Secret and one through its ServiceAccount.
 
 ## Integration boundaries
 
