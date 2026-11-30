@@ -39,7 +39,7 @@ Build the pinned Rūsternetes revision with the embedded backend patch, boot it 
 
 ## Use the upstream kubelet
 
-The private cri-sdoci repository contains the CRI server and the kubelet fixtures. Follow its installation guide to run a static Pod through the CRI socket or use kubeadm to exercise CoreDNS, Services and streaming in a disposable guest. [cri-sdoci installation guide](https://github.com/guilhem/cri-sdoci/blob/35116d0d45c868d2eea74a867449ca3e9ab4bd70/README.md) · [Kubelet test guide](https://github.com/guilhem/cri-sdoci/blob/35116d0d45c868d2eea74a867449ca3e9ab4bd70/tests/kubelet/TESTING.md)
+The private cri-sdoci repository contains the CRI server and the kubelet fixtures. Follow its installation guide to run a static Pod through the CRI socket or use kubeadm to exercise CoreDNS, Services and streaming in a disposable guest. [cri-sdoci installation guide](https://github.com/guilhem/cri-sdoci/blob/c38a2e40d291ff9098c90ff2198010b35a956c71/README.md) · [Kubelet test guide](https://github.com/guilhem/cri-sdoci/blob/c38a2e40d291ff9098c90ff2198010b35a956c71/tests/kubelet/TESTING.md)
 
 ## Scope of the direct execution profile
 
