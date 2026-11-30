@@ -1,0 +1,13 @@
+deployment "server" successfully rolled out
+pod/client condition met
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+Pod IP and Service DNS both reached server-544ff994cd-gj2fp (10.42.0.37)
+The original workload container IDs and start times survived the runtime restart.

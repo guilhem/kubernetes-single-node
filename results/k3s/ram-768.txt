@@ -1,0 +1,7 @@
+Starting k8s-ram-496109-k3s   Existing API object UIDs survived the cold boot.
+deployment "server" successfully rolled out
+pod/client condition met
+Pod IP and Service DNS both reached server-544ff994cd-qflrn (10.42.0.56)
+pod "server-544ff994cd-qflrn" deleted from k8s-ram-probe namespace
+I1130 00:16:52.587155    2625 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go@v1.36.6-k3s1/tools/cache/reflector.go:343" type="*unstructured.Unstructured" err="very short watch: k8s.io/client-go@v1.36.6-k3s1/tools/cache/reflector.go:343: Unexpected watch close - watch lasted less than a second and no items received"
+FAIL

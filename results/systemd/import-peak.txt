@@ -1,0 +1,15 @@
+Image: mirror.gcr.io/library/alpine:3.23
+
+Running as unit: systemd-runner-import-benchmark.service
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 809ms
+             CPU time consumed: 246ms
+                   Memory peak: 33M (swap: 0B)
+
+Running as unit: podman-import-benchmark.service
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 857ms
+             CPU time consumed: 429ms
+                   Memory peak: 44.5M (swap: 0B)

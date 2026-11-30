@@ -1,0 +1,8 @@
+Existing API object UIDs survived the cold boot.
+deployment "server" successfully rolled out
+pod/client condition met
+Pod IP and Service DNS both reached server-544ff994cd-ktr5b (10.42.0.50)
+pod "server-544ff994cd-ktr5b" deleted from k8s-ram-probe namespace
+pod/server-544ff994cd-hwkcj condition met
+Pod IP and Service DNS both reached server-544ff994cd-hwkcj (10.42.0.51)
+5e2cc6ef-d9fa-48b2-b0b7-cf5acdd3e8e5

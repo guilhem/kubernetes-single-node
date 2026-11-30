@@ -1,0 +1,6754 @@
+{
+  "schema": 1,
+  "started_utc": "2026-11-30T09:13:53.766730+00:00",
+  "boot_id": "482dfb5b-e144-4867-a37e-e76b99d9fcd3",
+  "uptime_at_start_s": 26.46,
+  "machine": "x86_64",
+  "kernel": "7.0.0-43-generic",
+  "vcpu": 2,
+  "mem_total_kib": 2003352,
+  "cgroup_version": 2,
+  "witness_uids": [],
+  "witness_container_ids": [],
+  "pause_container_ids": [],
+  "explicit_cgroups": [],
+  "audit_processes": true,
+  "collector_euid": 0,
+  "samples": [
+    {
+      "elapsed_s": 0.0,
+      "host_used_kib": 358356,
+      "host_busy_m": null,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 6914,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8339,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5131,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 298,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 478,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1653,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5307,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18692,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2842,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2160,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 345,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 368,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-hostnamed.service",
+            "name": "systemd-hostnam",
+            "count": 1,
+            "pss_kib": 1650,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7768,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4086,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-timedated.service",
+            "name": "systemd-timedat",
+            "count": 1,
+            "pss_kib": 1531,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6009,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7732,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21455,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5035,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1769,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 12975,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2134,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2270,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4181,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241012,
+        "AnonPages": 83548,
+        "Inactive(file)": 41340,
+        "KReclaimable": 17436,
+        "KernelStack": 2448,
+        "MemAvailable": 1644996,
+        "MemFree": 1485704,
+        "PageTables": 3364,
+        "Percpu": 1040,
+        "SUnreclaim": 47360,
+        "Shmem": 5108
+      }
+    },
+    {
+      "elapsed_s": 2.0,
+      "host_used_kib": 358120,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 6914,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8339,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5131,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 298,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 478,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1653,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5307,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18692,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2842,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2160,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 345,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 368,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-hostnamed.service",
+            "name": "systemd-hostnam",
+            "count": 1,
+            "pss_kib": 1650,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7768,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4086,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-timedated.service",
+            "name": "systemd-timedat",
+            "count": 1,
+            "pss_kib": 1531,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6009,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7732,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21455,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5035,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1769,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 12975,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2134,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2270,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4181,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241092,
+        "AnonPages": 83640,
+        "Inactive(file)": 41412,
+        "KReclaimable": 17524,
+        "KernelStack": 2448,
+        "MemAvailable": 1645232,
+        "MemFree": 1485744,
+        "PageTables": 3380,
+        "Percpu": 1040,
+        "SUnreclaim": 47360,
+        "Shmem": 5108
+      }
+    },
+    {
+      "elapsed_s": 4.0,
+      "host_used_kib": 358120,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 6914,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8339,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5131,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 298,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 478,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1653,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5307,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18692,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2842,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2160,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 345,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 368,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-hostnamed.service",
+            "name": "systemd-hostnam",
+            "count": 1,
+            "pss_kib": 1650,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7768,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4086,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-timedated.service",
+            "name": "systemd-timedat",
+            "count": 1,
+            "pss_kib": 1531,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6009,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7732,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21455,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5035,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1769,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 12979,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2134,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2270,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4181,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241092,
+        "AnonPages": 83644,
+        "Inactive(file)": 41412,
+        "KReclaimable": 17524,
+        "KernelStack": 2448,
+        "MemAvailable": 1645232,
+        "MemFree": 1485744,
+        "PageTables": 3380,
+        "Percpu": 1040,
+        "SUnreclaim": 47360,
+        "Shmem": 5108
+      }
+    },
+    {
+      "elapsed_s": 6.0,
+      "host_used_kib": 358120,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 6914,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8339,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5131,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 298,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 478,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1653,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5307,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18692,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2842,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2160,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 345,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 368,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-hostnamed.service",
+            "name": "systemd-hostnam",
+            "count": 1,
+            "pss_kib": 1650,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7768,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4086,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-timedated.service",
+            "name": "systemd-timedat",
+            "count": 1,
+            "pss_kib": 1531,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6009,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7732,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21455,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5035,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1769,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 12995,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2134,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2270,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4181,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241092,
+        "AnonPages": 83652,
+        "Inactive(file)": 41412,
+        "KReclaimable": 17524,
+        "KernelStack": 2448,
+        "MemAvailable": 1645232,
+        "MemFree": 1485744,
+        "PageTables": 3380,
+        "Percpu": 1040,
+        "SUnreclaim": 47360,
+        "Shmem": 5108
+      }
+    },
+    {
+      "elapsed_s": 8.0,
+      "host_used_kib": 358120,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 6914,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8339,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5131,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 298,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 478,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1653,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5307,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18692,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2842,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2160,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 345,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 368,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-hostnamed.service",
+            "name": "systemd-hostnam",
+            "count": 1,
+            "pss_kib": 1650,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7768,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4086,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5199,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-timedated.service",
+            "name": "systemd-timedat",
+            "count": 1,
+            "pss_kib": 1531,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6009,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7732,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21455,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5035,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1769,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13007,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5324,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2134,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2270,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4181,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241092,
+        "AnonPages": 83664,
+        "Inactive(file)": 41412,
+        "KReclaimable": 17524,
+        "KernelStack": 2448,
+        "MemAvailable": 1645232,
+        "MemFree": 1485744,
+        "PageTables": 3380,
+        "Percpu": 1040,
+        "SUnreclaim": 47360,
+        "Shmem": 5108
+      }
+    },
+    {
+      "elapsed_s": 10.0,
+      "host_used_kib": 356612,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13027,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81616,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1646740,
+        "MemFree": 1487244,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 12.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13043,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81624,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 14.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13051,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81640,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 16.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13063,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81648,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 18.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13075,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81664,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 20.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13083,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81672,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 22.001,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13103,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81684,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 24.002,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13115,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81704,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 26.002,
+      "host_used_kib": 355860,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13127,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81712,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 28.002,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13139,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81724,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 30.002,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13147,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81732,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 32.003,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13155,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81744,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 34.003,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13167,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81752,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 36.003,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13179,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81764,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 38.003,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13183,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81776,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 40.003,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13203,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81788,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 42.004,
+      "host_used_kib": 355860,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13211,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81804,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 44.004,
+      "host_used_kib": 355860,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13219,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81808,
+        "Inactive(file)": 41420,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647492,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 46.004,
+      "host_used_kib": 355848,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13231,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81816,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 48.004,
+      "host_used_kib": 355848,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13243,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81828,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 50.005,
+      "host_used_kib": 355848,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13255,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81844,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 52.005,
+      "host_used_kib": 355848,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13267,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81852,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 54.005,
+      "host_used_kib": 355848,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13279,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81864,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 56.005,
+      "host_used_kib": 355848,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13287,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81876,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 58.005,
+      "host_used_kib": 355848,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13299,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81888,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    },
+    {
+      "elapsed_s": 60.0,
+      "host_used_kib": 355848,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {},
+      "process_audit": {
+        "inventory": [
+          {
+            "cgroup": "init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 7033,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ModemManager.service",
+            "name": "ModemManager",
+            "count": 1,
+            "pss_kib": 8346,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd",
+            "count": 2,
+            "pss_kib": 5140,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/chrony.service",
+            "name": "chronyd-starter",
+            "count": 1,
+            "pss_kib": 302,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/cron.service",
+            "name": "cron",
+            "count": 1,
+            "pss_kib": 483,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/dbus.service",
+            "name": "dbus-daemon",
+            "count": 1,
+            "pss_kib": 1660,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/multipathd.service",
+            "name": "multipathd",
+            "count": 1,
+            "pss_kib": 5314,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/networkd-dispatcher.service",
+            "name": "networkd-dispat",
+            "count": 1,
+            "pss_kib": 18712,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/polkit.service",
+            "name": "polkitd",
+            "count": 1,
+            "pss_kib": 4207,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/rsyslog.service",
+            "name": "rsyslogd",
+            "count": 1,
+            "pss_kib": 2848,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/ssh.service",
+            "name": "sshd",
+            "count": 1,
+            "pss_kib": 2178,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-getty.slice/getty@tty1.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/system-serial\\x2dgetty.slice/serial-getty@ttyS0.service",
+            "name": "agetty",
+            "count": 1,
+            "pss_kib": 374,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-journald.service",
+            "name": "systemd-journal",
+            "count": 1,
+            "pss_kib": 7866,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-logind.service",
+            "name": "systemd-logind",
+            "count": 1,
+            "pss_kib": 2441,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-networkd.service",
+            "name": "systemd-network",
+            "count": 1,
+            "pss_kib": 4202,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-resolved.service",
+            "name": "systemd-resolve",
+            "count": 1,
+            "pss_kib": 5318,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/systemd-udevd.service/udev",
+            "name": "systemd-udevd",
+            "count": 1,
+            "pss_kib": 6109,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/udisks2.service",
+            "name": "udisksd",
+            "count": 1,
+            "pss_kib": 7752,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "system.slice/unattended-upgrades.service",
+            "name": "unattended-upgr",
+            "count": 1,
+            "pss_kib": 21475,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-1.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5062,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "bash",
+            "count": 1,
+            "pss_kib": 1773,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "python3",
+            "count": 1,
+            "pss_kib": 13319,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sshd-session",
+            "count": 2,
+            "pss_kib": 5351,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/session-3.scope",
+            "name": "sudo",
+            "count": 1,
+            "pss_kib": 2142,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "(sd-pam)",
+            "count": 1,
+            "pss_kib": 2291,
+            "unreadable": 0
+          },
+          {
+            "cgroup": "user.slice/user-1000.slice/user@1000.service/init.scope",
+            "name": "systemd",
+            "count": 1,
+            "pss_kib": 4300,
+            "unreadable": 0
+          }
+        ],
+        "unreadable": 0,
+        "vanished": 0
+      },
+      "host_meminfo_kib": {
+        "Active(file)": 241084,
+        "AnonPages": 81900,
+        "Inactive(file)": 41432,
+        "KReclaimable": 17540,
+        "KernelStack": 2416,
+        "MemAvailable": 1647504,
+        "MemFree": 1487996,
+        "PageTables": 3224,
+        "Percpu": 1040,
+        "SUnreclaim": 47352,
+        "Shmem": 5100
+      }
+    }
+  ]
+}

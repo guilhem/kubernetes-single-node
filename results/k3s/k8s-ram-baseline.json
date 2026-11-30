@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "started_utc": "2026-11-29T22:40:18.423539+00:00",
+  "boot_id": "0489e7b6-aed5-4e4c-9453-5f19fc66387c",
+  "uptime_at_start_s": 98.02,
+  "machine": "x86_64",
+  "kernel": "7.0.0-43-generic",
+  "vcpu": 2,
+  "mem_total_kib": 2003352,
+  "cgroup_version": 2,
+  "witness_uids": [],
+  "samples": [
+    {
+      "elapsed_s": 0.0,
+      "host_used_kib": 381512,
+      "host_busy_m": null,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 2.0,
+      "host_used_kib": 381416,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 4.0,
+      "host_used_kib": 380608,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 6.001,
+      "host_used_kib": 380608,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 8.001,
+      "host_used_kib": 380608,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 10.001,
+      "host_used_kib": 380596,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 12.001,
+      "host_used_kib": 380596,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 14.001,
+      "host_used_kib": 380596,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 16.002,
+      "host_used_kib": 380596,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 18.002,
+      "host_used_kib": 380596,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 20.002,
+      "host_used_kib": 380596,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 22.002,
+      "host_used_kib": 380596,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 24.002,
+      "host_used_kib": 380596,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 26.002,
+      "host_used_kib": 380588,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 28.003,
+      "host_used_kib": 380588,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 30.003,
+      "host_used_kib": 380588,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 32.003,
+      "host_used_kib": 380588,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 34.003,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 36.003,
+      "host_used_kib": 380336,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 38.003,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 40.004,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 42.004,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 44.004,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 46.004,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 48.004,
+      "host_used_kib": 380336,
+      "host_busy_m": 10.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 50.005,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 52.005,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 54.005,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 56.005,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 58.005,
+      "host_used_kib": 380336,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 60.0,
+      "host_used_kib": 380336,
+      "host_busy_m": 5.01,
+      "cgroups": {},
+      "processes": {}
+    }
+  ]
+}

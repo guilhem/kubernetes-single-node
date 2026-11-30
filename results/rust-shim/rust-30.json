@@ -1,0 +1,2153 @@
+{
+  "schema": 1,
+  "started_utc": "2026-11-29T22:56:24.914178+00:00",
+  "boot_id": "5db033d7-33b6-4dbf-9aac-72a630946e6b",
+  "uptime_at_start_s": 369.69,
+  "machine": "x86_64",
+  "kernel": "7.0.0-43-generic",
+  "vcpu": 2,
+  "mem_total_kib": 2003352,
+  "cgroup_version": 2,
+  "witness_uids": [
+    "13b68b39-f646-4a69-843b-712b4c74705b",
+    "0d14cae3-e7da-437e-a25e-a96f3406322f",
+    "2b2d44e7-e446-43f1-8e71-0a96f4dce920",
+    "29be3d00-10f8-46b6-acff-5c9442886dc5",
+    "b81fde31-dad5-41df-a0ed-58dbc7d91daf",
+    "cbb83096-f620-436c-8ce8-c282f2152c63",
+    "29d65bd6-e7a6-4499-9583-01bb75f3fb7f",
+    "158ed5ae-7ee4-4cb1-9f3b-233fe804b22b",
+    "1f44d163-0592-497b-9c15-29351d87fd8f",
+    "22b99954-d459-4870-b6f1-fd8bfd41f695",
+    "22af9d8e-f1c5-490b-b5fb-eac5775d66ee",
+    "386847ba-3480-47ff-9947-5c374a8e482c",
+    "4e3e0ec2-dc00-4074-8f9d-89d74eea3a06",
+    "b840e190-0659-4036-9b36-ce6dd4d0be0f",
+    "47eff670-f9da-4d0c-a682-a36b4c5235fc",
+    "6c33aad9-ab67-4e74-883c-3e8188e2f26c",
+    "f71cbf5b-f012-46b7-8a24-49157972993d",
+    "a800ed5b-2085-422e-9fc0-1e1a239442e7",
+    "3ccaeae8-d3a9-41ed-863d-c9ed992440c6",
+    "3fcd1da6-fbe5-40b8-a63b-a9ed9cbcbe16",
+    "bff9a611-d0af-4b14-a322-c98a7ed9144c",
+    "003ef541-9af0-4151-bbf3-860e805ff47f",
+    "e19a6d0d-a4d1-4130-baab-efd87cd12533",
+    "8b8f7357-f41f-41d2-b70f-f91237cdaece",
+    "2883672c-9c99-46cb-8517-a18247e3d69f",
+    "ab0cc347-19a3-4ad6-88b6-68b87626ff7e",
+    "1c93ab7e-6bbc-44bc-91ab-2239dba74f6f",
+    "af3a46c0-b2c7-4106-847f-bbdb2b10a5c6",
+    "ee4d5ab0-253e-4706-ba09-5f3d3b7402bd",
+    "c819e6c4-c574-4cd9-8692-8b8417dce2ac"
+  ],
+  "samples": [
+    {
+      "elapsed_s": 0.0,
+      "host_used_kib": 913072,
+      "host_busy_m": null,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35041280,
+          "stat_bytes": {
+            "anon": 17375232,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14880768,
+            "slab": 8519760,
+            "sock": 4096
+          },
+          "cpu_usec": 1937217
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899276800,
+          "stat_bytes": {
+            "anon": 454762496,
+            "file": 400293888,
+            "inactive_file": 391143424,
+            "kernel": 43790336,
+            "slab": 35256392,
+            "sock": 0
+          },
+          "cpu_usec": 32637279
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17600,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61608,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439156,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 132820,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53218,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 2.0,
+      "host_used_kib": 913188,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35033088,
+          "stat_bytes": {
+            "anon": 17375232,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14880768,
+            "slab": 8519080,
+            "sock": 4096
+          },
+          "cpu_usec": 1938676
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899895296,
+          "stat_bytes": {
+            "anon": 455471104,
+            "file": 400293888,
+            "inactive_file": 391143424,
+            "kernel": 43794432,
+            "slab": 35259656,
+            "sock": 0
+          },
+          "cpu_usec": 32706310
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17752,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61608,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439156,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133388,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53218,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 4.0,
+      "host_used_kib": 913188,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17379328,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14880768,
+            "slab": 8519216,
+            "sock": 4096
+          },
+          "cpu_usec": 1940050
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900202496,
+          "stat_bytes": {
+            "anon": 455733248,
+            "file": 400293888,
+            "inactive_file": 391143424,
+            "kernel": 43790336,
+            "slab": 35254216,
+            "sock": 0
+          },
+          "cpu_usec": 32775016
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17804,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61612,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439156,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133532,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53218,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 6.0,
+      "host_used_kib": 914648,
+      "host_busy_m": 334.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17379328,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14827520,
+            "slab": 8444920,
+            "sock": 4096
+          },
+          "cpu_usec": 1941238
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899633152,
+          "stat_bytes": {
+            "anon": 456036352,
+            "file": 400027648,
+            "inactive_file": 390877184,
+            "kernel": 43528192,
+            "slab": 34996224,
+            "sock": 0
+          },
+          "cpu_usec": 33471552
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18040,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61612,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439164,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133600,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53222,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 8.0,
+      "host_used_kib": 913880,
+      "host_busy_m": 129.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17379328,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318816,
+            "sock": 4096
+          },
+          "cpu_usec": 1943088
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899891200,
+          "stat_bytes": {
+            "anon": 456130560,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43339776,
+            "slab": 34805016,
+            "sock": 0
+          },
+          "cpu_usec": 33730979
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18136,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61612,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439164,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133616,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53226,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 10.0,
+      "host_used_kib": 913880,
+      "host_busy_m": 50.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17387520,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14745600,
+            "slab": 8318000,
+            "sock": 4096
+          },
+          "cpu_usec": 1944923
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899866624,
+          "stat_bytes": {
+            "anon": 456220672,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43343872,
+            "slab": 34807432,
+            "sock": 0
+          },
+          "cpu_usec": 33812140
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18216,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61628,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439164,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53226,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 12.0,
+      "host_used_kib": 913880,
+      "host_busy_m": 45.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17395712,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318952,
+            "sock": 4096
+          },
+          "cpu_usec": 1946660
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900001792,
+          "stat_bytes": {
+            "anon": 456314880,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34809064,
+            "sock": 0
+          },
+          "cpu_usec": 33891892
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18264,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61628,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439164,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53230,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 14.001,
+      "host_used_kib": 913880,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35291136,
+          "stat_bytes": {
+            "anon": 17395712,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319088,
+            "sock": 4096
+          },
+          "cpu_usec": 1948085
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900395008,
+          "stat_bytes": {
+            "anon": 456581120,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34811240,
+            "sock": 0
+          },
+          "cpu_usec": 33965543
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18340,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61628,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439348,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 16.001,
+      "host_used_kib": 914128,
+      "host_busy_m": 55.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35094528,
+          "stat_bytes": {
+            "anon": 17457152,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318544,
+            "sock": 4096
+          },
+          "cpu_usec": 1951940
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900448256,
+          "stat_bytes": {
+            "anon": 456617984,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43339776,
+            "slab": 34807400,
+            "sock": 0
+          },
+          "cpu_usec": 34058897
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18348,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439368,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 18.001,
+      "host_used_kib": 914128,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35106816,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318544,
+            "sock": 4096
+          },
+          "cpu_usec": 1953600
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899969024,
+          "stat_bytes": {
+            "anon": 456503296,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43343872,
+            "slab": 34809872,
+            "sock": 0
+          },
+          "cpu_usec": 34127484
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18236,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439368,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 20.001,
+      "host_used_kib": 914128,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35106816,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318544,
+            "sock": 4096
+          },
+          "cpu_usec": 1955392
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900227072,
+          "stat_bytes": {
+            "anon": 456527872,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34811448,
+            "sock": 0
+          },
+          "cpu_usec": 34207072
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18260,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439368,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 22.001,
+      "host_used_kib": 914128,
+      "host_busy_m": 50.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35106816,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319424,
+            "sock": 4096
+          },
+          "cpu_usec": 1957529
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900063232,
+          "stat_bytes": {
+            "anon": 456527872,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34814528,
+            "sock": 0
+          },
+          "cpu_usec": 34281705
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18260,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439368,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133620,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 24.001,
+      "host_used_kib": 914128,
+      "host_busy_m": 50.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34840576,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319424,
+            "sock": 4096
+          },
+          "cpu_usec": 1959397
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900116480,
+          "stat_bytes": {
+            "anon": 456577024,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43343872,
+            "slab": 34807128,
+            "sock": 0
+          },
+          "cpu_usec": 34376942
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18344,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439368,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133628,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 26.003,
+      "host_used_kib": 914128,
+      "host_busy_m": 124.9,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34832384,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14745600,
+            "slab": 8318000,
+            "sock": 4096
+          },
+          "cpu_usec": 1964042
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899440640,
+          "stat_bytes": {
+            "anon": 455925760,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34819808,
+            "sock": 0
+          },
+          "cpu_usec": 34751387
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17676,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439396,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133628,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 28.003,
+      "host_used_kib": 914128,
+      "host_busy_m": 104.97,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 35090432,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14745600,
+            "slab": 8318272,
+            "sock": 4096
+          },
+          "cpu_usec": 1972017
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899522560,
+          "stat_bytes": {
+            "anon": 456007680,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34813144,
+            "sock": 0
+          },
+          "cpu_usec": 35046108
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17756,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439396,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133628,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 30.003,
+      "host_used_kib": 914128,
+      "host_busy_m": 55.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34820096,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8321128,
+            "sock": 4096
+          },
+          "cpu_usec": 1975134
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899743744,
+          "stat_bytes": {
+            "anon": 456048640,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34816040,
+            "sock": 0
+          },
+          "cpu_usec": 35169082
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17788,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439396,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133628,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 32.003,
+      "host_used_kib": 914128,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8315704,
+            "sock": 4096
+          },
+          "cpu_usec": 1976749
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 899620864,
+          "stat_bytes": {
+            "anon": 456130560,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34817848,
+            "sock": 0
+          },
+          "cpu_usec": 35229555
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17880,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61496,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439400,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133632,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53238,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 34.003,
+      "host_used_kib": 914116,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17260544,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8320288,
+            "sock": 4096
+          },
+          "cpu_usec": 1978238
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900186112,
+          "stat_bytes": {
+            "anon": 456560640,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34812416,
+            "sock": 0
+          },
+          "cpu_usec": 35310575
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17984,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439400,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 133948,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 36.004,
+      "host_used_kib": 914116,
+      "host_busy_m": 55.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318544,
+            "sock": 4096
+          },
+          "cpu_usec": 1979561
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900489216,
+          "stat_bytes": {
+            "anon": 456925184,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34818392,
+            "sock": 0
+          },
+          "cpu_usec": 35404697
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18200,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439404,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134028,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 38.004,
+      "host_used_kib": 914116,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319224,
+            "sock": 4096
+          },
+          "cpu_usec": 1981188
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900628480,
+          "stat_bytes": {
+            "anon": 457084928,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34811936,
+            "sock": 0
+          },
+          "cpu_usec": 35469315
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18284,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439406,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134142,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 40.004,
+      "host_used_kib": 914116,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318408,
+            "sock": 4096
+          },
+          "cpu_usec": 1982527
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900849664,
+          "stat_bytes": {
+            "anon": 457179136,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34810736,
+            "sock": 0
+          },
+          "cpu_usec": 35539112
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18384,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439410,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134150,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 42.004,
+      "host_used_kib": 914116,
+      "host_busy_m": 85.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318952,
+            "sock": 4096
+          },
+          "cpu_usec": 1984197
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900886528,
+          "stat_bytes": {
+            "anon": 457289728,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34817104,
+            "sock": 0
+          },
+          "cpu_usec": 35708116
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18472,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439410,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134150,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 44.004,
+      "host_used_kib": 914116,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14753792,
+            "slab": 8314640,
+            "sock": 4096
+          },
+          "cpu_usec": 1985838
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 901017600,
+          "stat_bytes": {
+            "anon": 457428992,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34818024,
+            "sock": 0
+          },
+          "cpu_usec": 35779989
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18576,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439410,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134178,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53242,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 46.004,
+      "host_used_kib": 914308,
+      "host_busy_m": 55.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318408,
+            "sock": 4096
+          },
+          "cpu_usec": 1987374
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 901050368,
+          "stat_bytes": {
+            "anon": 457601024,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34807328,
+            "sock": 0
+          },
+          "cpu_usec": 35872059
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18708,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439426,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134182,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 48.004,
+      "host_used_kib": 914356,
+      "host_busy_m": 44.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318136,
+            "sock": 4096
+          },
+          "cpu_usec": 1988953
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900943872,
+          "stat_bytes": {
+            "anon": 457224192,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34810736,
+            "sock": 0
+          },
+          "cpu_usec": 35945503
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18308,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439426,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134186,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 50.004,
+      "host_used_kib": 914356,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8316384,
+            "sock": 4096
+          },
+          "cpu_usec": 1990503
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 901066752,
+          "stat_bytes": {
+            "anon": 457277440,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34812864,
+            "sock": 4096
+          },
+          "cpu_usec": 36018558
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18396,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439426,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134186,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 52.004,
+      "host_used_kib": 914356,
+      "host_busy_m": 35.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319224,
+            "sock": 4096
+          },
+          "cpu_usec": 1992017
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900939776,
+          "stat_bytes": {
+            "anon": 457318400,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34811072,
+            "sock": 0
+          },
+          "cpu_usec": 36076987
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18396,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439426,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134186,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 54.004,
+      "host_used_kib": 914356,
+      "host_busy_m": 45.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8319088,
+            "sock": 4096
+          },
+          "cpu_usec": 1993422
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900816896,
+          "stat_bytes": {
+            "anon": 457330688,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34811176,
+            "sock": 0
+          },
+          "cpu_usec": 36147375
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 18444,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61500,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439430,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134190,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 56.005,
+      "host_used_kib": 914356,
+      "host_busy_m": 60.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17264640,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318544,
+            "sock": 4096
+          },
+          "cpu_usec": 1995034
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900292608,
+          "stat_bytes": {
+            "anon": 456601600,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43347968,
+            "slab": 34808656,
+            "sock": 0
+          },
+          "cpu_usec": 36264734
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17680,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61504,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439438,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134190,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 58.005,
+      "host_used_kib": 914356,
+      "host_busy_m": 45.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17268736,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318680,
+            "sock": 4096
+          },
+          "cpu_usec": 1996544
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900337664,
+          "stat_bytes": {
+            "anon": 456601600,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43356160,
+            "slab": 34811256,
+            "sock": 0
+          },
+          "cpu_usec": 36339268
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17680,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61504,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439438,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134190,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 60.0,
+      "host_used_kib": 914356,
+      "host_busy_m": 45.1,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 34816000,
+          "stat_bytes": {
+            "anon": 17268736,
+            "file": 2519040,
+            "inactive_file": 2519040,
+            "kernel": 14749696,
+            "slab": 8318408,
+            "sock": 4096
+          },
+          "cpu_usec": 1998183
+        },
+        "system.slice/k3s.service": {
+          "current_bytes": 900304896,
+          "stat_bytes": {
+            "anon": 456642560,
+            "file": 399962112,
+            "inactive_file": 390811648,
+            "kernel": 43352064,
+            "slab": 34809816,
+            "sock": 0
+          },
+          "cpu_usec": 36410512
+        }
+      },
+      "processes": {
+        "containerd-shim": {
+          "count": 1,
+          "pss_kib": 17760,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 31,
+          "pss_kib": 1890,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 61504,
+          "unreadable": 0
+        },
+        "k3s-combined": {
+          "count": 1,
+          "pss_kib": 439438,
+          "unreadable": 0
+        },
+        "containerd": {
+          "count": 1,
+          "pss_kib": 134190,
+          "unreadable": 0
+        },
+        "containerd-shim-rust": {
+          "count": 30,
+          "pss_kib": 53250,
+          "unreadable": 0
+        },
+        "witness": {
+          "count": 30,
+          "pss_kib": 6460,
+          "unreadable": 0
+        }
+      }
+    }
+  ]
+}

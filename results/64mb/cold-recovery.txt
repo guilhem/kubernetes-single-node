@@ -1,0 +1,25 @@
+bd454577-64c0-447e-ba32-5ad013d3f96c
+Created symlink '/etc/systemd/system/sockets.target.wants/podman.socket' → '/usr/lib/systemd/system/podman.socket'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/rusternetes.service' → '/etc/systemd/system/rusternetes.service'.
+E1130 09:31:35.530437    1713 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:6443/api?timeout=12s\": dial tcp 127.0.0.1:6443: connect: connection refused"
+E1130 09:31:35.531463    1713 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:6443/api?timeout=12s\": dial tcp 127.0.0.1:6443: connect: connection refused"
+E1130 09:31:35.532413    1713 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:6443/api?timeout=12s\": dial tcp 127.0.0.1:6443: connect: connection refused"
+E1130 09:31:35.534024    1713 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:6443/api?timeout=12s\": dial tcp 127.0.0.1:6443: connect: connection refused"
+The connection to the server 127.0.0.1:6443 was refused - did you specify the right host or port?
+The connection to the server 127.0.0.1:6443 was refused - did you specify the right host or port?
+The connection to the server 127.0.0.1:6443 was refused - did you specify the right host or port?
+deployment "server" successfully rolled out
+pod/client condition met
+E1130 09:31:37.000222    1842 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:31:37.000279    1842 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+wget: download timed out
+command terminated with exit code 1
+Pod IP and Service DNS both reached server-e9b121e2-4751e (10.89.0.3)
+client                  9c86c0ef-e0cf-403a-bf94-fcf77666dae5   docker://4d0e0170ee675d36f01b32039218b4f37473d0af956c0ae0a0ed6eac028b8f2a   2026-11-30T08:31:38Z
+server-e9b121e2-4751e   70f9f806-98d9-407a-91ba-69fed0a731e9   docker://34eb16e42ff6a725aadc1338ff0046cf643bb5c5de61b4605258fed92a7a7d12   2026-11-30T08:31:39Z
+pod "server-e9b121e2-4751e" deleted from k8s-ram-probe namespace
+pod/server-e9b121e2-d77f9 condition met
+Pod IP and Service DNS both reached server-e9b121e2-d77f9 (10.89.0.5)
+client                  9c86c0ef-e0cf-403a-bf94-fcf77666dae5   docker://4d0e0170ee675d36f01b32039218b4f37473d0af956c0ae0a0ed6eac028b8f2a   2026-11-30T08:31:38Z
+server-e9b121e2-d77f9   e49fdffd-1b2a-493b-a42e-54efe88b7701   docker://4140625d96490d5d706f6c66b45f083ad57d5431546845db2f1216fef387e06f   2026-11-30T08:31:45Z

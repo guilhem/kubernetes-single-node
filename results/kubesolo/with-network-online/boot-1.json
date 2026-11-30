@@ -1,0 +1,4223 @@
+{
+  "schema": 1,
+  "started_utc": "2026-11-29T23:08:47.684868+00:00",
+  "boot_id": "cc7cc894-95af-407d-8cca-e3996a177d9d",
+  "uptime_at_start_s": 5.45,
+  "machine": "x86_64",
+  "kernel": "7.0.0-43-generic",
+  "vcpu": 2,
+  "mem_total_kib": 2003348,
+  "cgroup_version": 2,
+  "witness_uids": [],
+  "samples": [
+    {
+      "elapsed_s": 0.0,
+      "host_used_kib": 369568,
+      "host_busy_m": null,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 1.0,
+      "host_used_kib": 435960,
+      "host_busy_m": 999.84,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 2.0,
+      "host_used_kib": 436172,
+      "host_busy_m": 0.0,
+      "cgroups": {},
+      "processes": {}
+    },
+    {
+      "elapsed_s": 3.001,
+      "host_used_kib": 470448,
+      "host_busy_m": 969.78,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 557912064,
+          "stat_bytes": {
+            "anon": 80523264,
+            "file": 471080960,
+            "inactive_file": 140496896,
+            "kernel": 5877760,
+            "slab": 4917816,
+            "sock": 0
+          },
+          "cpu_usec": 332177
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 289733,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 4.001,
+      "host_used_kib": 480092,
+      "host_busy_m": 389.97,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 651612160,
+          "stat_bytes": {
+            "anon": 82149376,
+            "file": 561090560,
+            "inactive_file": 197767168,
+            "kernel": 8114176,
+            "slab": 6993896,
+            "sock": 0
+          },
+          "cpu_usec": 545448
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 354342,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 5.001,
+      "host_used_kib": 513720,
+      "host_busy_m": 1209.86,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 626257920,
+          "stat_bytes": {
+            "anon": 46735360,
+            "file": 571166720,
+            "inactive_file": 207773696,
+            "kernel": 8089600,
+            "slab": 7025848,
+            "sock": 0
+          },
+          "cpu_usec": 1002132
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 321630,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 6.001,
+      "host_used_kib": 508784,
+      "host_busy_m": 50.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 631312384,
+          "stat_bytes": {
+            "anon": 50491392,
+            "file": 571961344,
+            "inactive_file": 208568320,
+            "kernel": 8384512,
+            "slab": 7311880,
+            "sock": 0
+          },
+          "cpu_usec": 1039343
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 326438,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 7.001,
+      "host_used_kib": 504092,
+      "host_busy_m": 0.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 631308288,
+          "stat_bytes": {
+            "anon": 50515968,
+            "file": 571961344,
+            "inactive_file": 208568320,
+            "kernel": 8380416,
+            "slab": 7311968,
+            "sock": 0
+          },
+          "cpu_usec": 1040325
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 326462,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 8.001,
+      "host_used_kib": 477148,
+      "host_busy_m": 39.99,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 631369728,
+          "stat_bytes": {
+            "anon": 50515968,
+            "file": 571961344,
+            "inactive_file": 208568320,
+            "kernel": 8380416,
+            "slab": 7311968,
+            "sock": 0
+          },
+          "cpu_usec": 1041196
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 326479,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 9.002,
+      "host_used_kib": 447320,
+      "host_busy_m": 19.99,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 631382016,
+          "stat_bytes": {
+            "anon": 50515968,
+            "file": 571961344,
+            "inactive_file": 208568320,
+            "kernel": 8380416,
+            "slab": 7311968,
+            "sock": 0
+          },
+          "cpu_usec": 1042216
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 326481,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 10.002,
+      "host_used_kib": 444840,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 631382016,
+          "stat_bytes": {
+            "anon": 50520064,
+            "file": 571961344,
+            "inactive_file": 208568320,
+            "kernel": 8380416,
+            "slab": 7311968,
+            "sock": 0
+          },
+          "cpu_usec": 1043127
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 326513,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 11.002,
+      "host_used_kib": 562780,
+      "host_busy_m": 629.95,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 786366464,
+          "stat_bytes": {
+            "anon": 203513856,
+            "file": 573296640,
+            "inactive_file": 208769024,
+            "kernel": 9232384,
+            "slab": 7885384,
+            "sock": 4096
+          },
+          "cpu_usec": 1678171
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 499861,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 12.002,
+      "host_used_kib": 567316,
+      "host_busy_m": 149.99,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 792875008,
+          "stat_bytes": {
+            "anon": 210120704,
+            "file": 573296640,
+            "inactive_file": 208769024,
+            "kernel": 9244672,
+            "slab": 7885032,
+            "sock": 0
+          },
+          "cpu_usec": 1827171
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506309,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 13.002,
+      "host_used_kib": 567316,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 792870912,
+          "stat_bytes": {
+            "anon": 210120704,
+            "file": 573296640,
+            "inactive_file": 208769024,
+            "kernel": 9244672,
+            "slab": 7885032,
+            "sock": 0
+          },
+          "cpu_usec": 1834473
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506313,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 14.002,
+      "host_used_kib": 567316,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 792870912,
+          "stat_bytes": {
+            "anon": 210124800,
+            "file": 573296640,
+            "inactive_file": 208769024,
+            "kernel": 9240576,
+            "slab": 7885384,
+            "sock": 0
+          },
+          "cpu_usec": 1842000
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506325,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 15.003,
+      "host_used_kib": 567316,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 792866816,
+          "stat_bytes": {
+            "anon": 210124800,
+            "file": 573296640,
+            "inactive_file": 208769024,
+            "kernel": 9240576,
+            "slab": 7885384,
+            "sock": 0
+          },
+          "cpu_usec": 1849440
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506329,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 16.003,
+      "host_used_kib": 567296,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793067520,
+          "stat_bytes": {
+            "anon": 210231296,
+            "file": 573317120,
+            "inactive_file": 208789504,
+            "kernel": 9269248,
+            "slab": 7914992,
+            "sock": 0
+          },
+          "cpu_usec": 1881606
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506609,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 17.003,
+      "host_used_kib": 567296,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793067520,
+          "stat_bytes": {
+            "anon": 210231296,
+            "file": 573317120,
+            "inactive_file": 208789504,
+            "kernel": 9269248,
+            "slab": 7914992,
+            "sock": 0
+          },
+          "cpu_usec": 1887599
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506609,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 18.003,
+      "host_used_kib": 567296,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793067520,
+          "stat_bytes": {
+            "anon": 210231296,
+            "file": 573317120,
+            "inactive_file": 208789504,
+            "kernel": 9269248,
+            "slab": 7914992,
+            "sock": 0
+          },
+          "cpu_usec": 1895720
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506609,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 19.003,
+      "host_used_kib": 567296,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793067520,
+          "stat_bytes": {
+            "anon": 210231296,
+            "file": 573317120,
+            "inactive_file": 208789504,
+            "kernel": 9269248,
+            "slab": 7914992,
+            "sock": 0
+          },
+          "cpu_usec": 1903677
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506609,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 20.003,
+      "host_used_kib": 567296,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793063424,
+          "stat_bytes": {
+            "anon": 210231296,
+            "file": 573317120,
+            "inactive_file": 208789504,
+            "kernel": 9269248,
+            "slab": 7914992,
+            "sock": 0
+          },
+          "cpu_usec": 1911069
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 506613,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 21.003,
+      "host_used_kib": 567292,
+      "host_busy_m": 119.99,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793559040,
+          "stat_bytes": {
+            "anon": 210350080,
+            "file": 573345792,
+            "inactive_file": 208797696,
+            "kernel": 9302016,
+            "slab": 7949224,
+            "sock": 147456
+          },
+          "cpu_usec": 2023072
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 509781,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 22.003,
+      "host_used_kib": 567272,
+      "host_busy_m": 89.98,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793264128,
+          "stat_bytes": {
+            "anon": 210481152,
+            "file": 573345792,
+            "inactive_file": 208797696,
+            "kernel": 9306112,
+            "slab": 7949224,
+            "sock": 0
+          },
+          "cpu_usec": 2097839
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 511761,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 23.003,
+      "host_used_kib": 567272,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793260032,
+          "stat_bytes": {
+            "anon": 210481152,
+            "file": 573345792,
+            "inactive_file": 208797696,
+            "kernel": 9306112,
+            "slab": 7949224,
+            "sock": 0
+          },
+          "cpu_usec": 2107715
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 511761,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 24.004,
+      "host_used_kib": 567272,
+      "host_busy_m": 29.99,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793260032,
+          "stat_bytes": {
+            "anon": 210481152,
+            "file": 573345792,
+            "inactive_file": 208797696,
+            "kernel": 9302016,
+            "slab": 7949224,
+            "sock": 0
+          },
+          "cpu_usec": 2121857
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 511761,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 25.004,
+      "host_used_kib": 567272,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793255936,
+          "stat_bytes": {
+            "anon": 210481152,
+            "file": 573345792,
+            "inactive_file": 208797696,
+            "kernel": 9302016,
+            "slab": 7949224,
+            "sock": 0
+          },
+          "cpu_usec": 2134101
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 511765,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 26.004,
+      "host_used_kib": 568020,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793473024,
+          "stat_bytes": {
+            "anon": 210485248,
+            "file": 573546496,
+            "inactive_file": 208998400,
+            "kernel": 9334784,
+            "slab": 7979288,
+            "sock": 0
+          },
+          "cpu_usec": 2150317
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 512212,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 27.004,
+      "host_used_kib": 568212,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793468928,
+          "stat_bytes": {
+            "anon": 210485248,
+            "file": 573546496,
+            "inactive_file": 208998400,
+            "kernel": 9334784,
+            "slab": 7979288,
+            "sock": 0
+          },
+          "cpu_usec": 2160475
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 512212,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 28.004,
+      "host_used_kib": 568248,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793460736,
+          "stat_bytes": {
+            "anon": 210489344,
+            "file": 573542400,
+            "inactive_file": 208998400,
+            "kernel": 9334784,
+            "slab": 7979048,
+            "sock": 0
+          },
+          "cpu_usec": 2169723
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 512280,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 29.004,
+      "host_used_kib": 568248,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793686016,
+          "stat_bytes": {
+            "anon": 210489344,
+            "file": 573542400,
+            "inactive_file": 208998400,
+            "kernel": 9334784,
+            "slab": 7979048,
+            "sock": 0
+          },
+          "cpu_usec": 2178837
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 512280,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 30.004,
+      "host_used_kib": 568244,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "system.slice/kubesolo.service": {
+          "current_bytes": 793686016,
+          "stat_bytes": {
+            "anon": 210489344,
+            "file": 573542400,
+            "inactive_file": 208998400,
+            "kernel": 9334784,
+            "slab": 7976664,
+            "sock": 0
+          },
+          "cpu_usec": 2187971
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 512281,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 31.004,
+      "host_used_kib": 582300,
+      "host_busy_m": 309.97,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 20480,
+          "stat_bytes": {
+            "anon": 0,
+            "file": 0,
+            "inactive_file": 0,
+            "kernel": 20480,
+            "slab": 6176,
+            "sock": 0
+          },
+          "cpu_usec": 0
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 803241984,
+          "stat_bytes": {
+            "anon": 219217920,
+            "file": 573816832,
+            "inactive_file": 209248256,
+            "kernel": 9945088,
+            "slab": 8570880,
+            "sock": 0
+          },
+          "cpu_usec": 2515660
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 525337,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 32.01,
+      "host_used_kib": 614964,
+      "host_busy_m": 895.09,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73277440,
+          "stat_bytes": {
+            "anon": 8613888,
+            "file": 62935040,
+            "inactive_file": 54722560,
+            "kernel": 1794048,
+            "slab": 1008720,
+            "sock": 0
+          },
+          "cpu_usec": 423153
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 824360960,
+          "stat_bytes": {
+            "anon": 235769856,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13193216,
+            "slab": 10750264,
+            "sock": 0
+          },
+          "cpu_usec": 2931556
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 529931,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20360,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 11276,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 33.01,
+      "host_used_kib": 626748,
+      "host_busy_m": 219.98,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73220096,
+          "stat_bytes": {
+            "anon": 8826880,
+            "file": 62607360,
+            "inactive_file": 40689664,
+            "kernel": 1806336,
+            "slab": 1020592,
+            "sock": 12288
+          },
+          "cpu_usec": 606728
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 825708544,
+          "stat_bytes": {
+            "anon": 237355008,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13189120,
+            "slab": 10742560,
+            "sock": 0
+          },
+          "cpu_usec": 2953718
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 531362,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20480,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16880,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 34.01,
+      "host_used_kib": 623780,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73338880,
+          "stat_bytes": {
+            "anon": 8904704,
+            "file": 62537728,
+            "inactive_file": 15032320,
+            "kernel": 1806336,
+            "slab": 1021608,
+            "sock": 12288
+          },
+          "cpu_usec": 618446
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 826658816,
+          "stat_bytes": {
+            "anon": 238366720,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13193216,
+            "slab": 10745960,
+            "sock": 0
+          },
+          "cpu_usec": 2971425
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 532318,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20512,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16788,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 35.01,
+      "host_used_kib": 620620,
+      "host_busy_m": 29.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73338880,
+          "stat_bytes": {
+            "anon": 8904704,
+            "file": 62537728,
+            "inactive_file": 15032320,
+            "kernel": 1806336,
+            "slab": 1021608,
+            "sock": 12288
+          },
+          "cpu_usec": 620005
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 828080128,
+          "stat_bytes": {
+            "anon": 239783936,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13197312,
+            "slab": 10749088,
+            "sock": 0
+          },
+          "cpu_usec": 2991233
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 533674,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20540,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16860,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 36.01,
+      "host_used_kib": 619232,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73351168,
+          "stat_bytes": {
+            "anon": 8912896,
+            "file": 62537728,
+            "inactive_file": 15032320,
+            "kernel": 1806336,
+            "slab": 1021680,
+            "sock": 12288
+          },
+          "cpu_usec": 621700
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 830148608,
+          "stat_bytes": {
+            "anon": 241729536,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13209600,
+            "slab": 10753232,
+            "sock": 0
+          },
+          "cpu_usec": 3022531
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 535400,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20848,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16936,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 37.01,
+      "host_used_kib": 620172,
+      "host_busy_m": 119.98,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73302016,
+          "stat_bytes": {
+            "anon": 9048064,
+            "file": 61956096,
+            "inactive_file": 40570880,
+            "kernel": 1826816,
+            "slab": 1038664,
+            "sock": 16384
+          },
+          "cpu_usec": 697184
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 831827968,
+          "stat_bytes": {
+            "anon": 243232768,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13209600,
+            "slab": 10750240,
+            "sock": 0
+          },
+          "cpu_usec": 3047171
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 536724,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20992,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 19156,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 38.011,
+      "host_used_kib": 620804,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73302016,
+          "stat_bytes": {
+            "anon": 9060352,
+            "file": 61956096,
+            "inactive_file": 40570880,
+            "kernel": 1826816,
+            "slab": 1034296,
+            "sock": 20480
+          },
+          "cpu_usec": 698133
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 832610304,
+          "stat_bytes": {
+            "anon": 244293632,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13209600,
+            "slab": 10753232,
+            "sock": 0
+          },
+          "cpu_usec": 3063881
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 537668,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21084,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20016,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 39.011,
+      "host_used_kib": 621812,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73302016,
+          "stat_bytes": {
+            "anon": 9060352,
+            "file": 61956096,
+            "inactive_file": 40570880,
+            "kernel": 1826816,
+            "slab": 1034296,
+            "sock": 20480
+          },
+          "cpu_usec": 698869
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 834437120,
+          "stat_bytes": {
+            "anon": 245960704,
+            "file": 574877696,
+            "inactive_file": 210186240,
+            "kernel": 13217792,
+            "slab": 10756088,
+            "sock": 0
+          },
+          "cpu_usec": 3086464
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 539032,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21348,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20148,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 40.011,
+      "host_used_kib": 622060,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73302016,
+          "stat_bytes": {
+            "anon": 9117696,
+            "file": 61956096,
+            "inactive_file": 40558592,
+            "kernel": 1826816,
+            "slab": 1035248,
+            "sock": 20480
+          },
+          "cpu_usec": 699638
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 835477504,
+          "stat_bytes": {
+            "anon": 247336960,
+            "file": 574930944,
+            "inactive_file": 210239488,
+            "kernel": 13160448,
+            "slab": 10694864,
+            "sock": 0
+          },
+          "cpu_usec": 3107327
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 540300,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21432,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2728,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20156,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 41.011,
+      "host_used_kib": 628544,
+      "host_busy_m": 189.98,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73707520,
+          "stat_bytes": {
+            "anon": 9150464,
+            "file": 61960192,
+            "inactive_file": 40562688,
+            "kernel": 1830912,
+            "slab": 1039768,
+            "sock": 20480
+          },
+          "cpu_usec": 701053
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 845611008,
+          "stat_bytes": {
+            "anon": 255729664,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13414400,
+            "slab": 10929824,
+            "sock": 0
+          },
+          "cpu_usec": 3260652
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 548418,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21703,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20180,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 42.011,
+      "host_used_kib": 629300,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73707520,
+          "stat_bytes": {
+            "anon": 9150464,
+            "file": 61960192,
+            "inactive_file": 40562688,
+            "kernel": 1830912,
+            "slab": 1037488,
+            "sock": 20480
+          },
+          "cpu_usec": 701630
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 847966208,
+          "stat_bytes": {
+            "anon": 257998848,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13414400,
+            "slab": 10925744,
+            "sock": 0
+          },
+          "cpu_usec": 3283491
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 550530,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21807,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20368,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 43.011,
+      "host_used_kib": 632296,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73691136,
+          "stat_bytes": {
+            "anon": 9175040,
+            "file": 62062592,
+            "inactive_file": 40341504,
+            "kernel": 1830912,
+            "slab": 1035328,
+            "sock": 20480
+          },
+          "cpu_usec": 702728
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 850046976,
+          "stat_bytes": {
+            "anon": 259997696,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13426688,
+            "slab": 10929344,
+            "sock": 0
+          },
+          "cpu_usec": 3302130
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 552362,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21927,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20492,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 44.011,
+      "host_used_kib": 632224,
+      "host_busy_m": 69.98,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73547776,
+          "stat_bytes": {
+            "anon": 9175040,
+            "file": 62062592,
+            "inactive_file": 40341504,
+            "kernel": 1830912,
+            "slab": 1037896,
+            "sock": 20480
+          },
+          "cpu_usec": 703428
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851091456,
+          "stat_bytes": {
+            "anon": 261017600,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13434880,
+            "slab": 10933888,
+            "sock": 0
+          },
+          "cpu_usec": 3380227
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553374,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21999,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 20516,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 45.012,
+      "host_used_kib": 632228,
+      "host_busy_m": 60.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73220096,
+          "stat_bytes": {
+            "anon": 9207808,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1835008,
+            "slab": 1042616,
+            "sock": 20480
+          },
+          "cpu_usec": 712868
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851480576,
+          "stat_bytes": {
+            "anon": 261332992,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13426688,
+            "slab": 10929344,
+            "sock": 0
+          },
+          "cpu_usec": 3403863
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553500,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22159,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17684,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 46.012,
+      "host_used_kib": 632152,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73256960,
+          "stat_bytes": {
+            "anon": 9207808,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1830912,
+            "slab": 1038440,
+            "sock": 20480
+          },
+          "cpu_usec": 713538
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851681280,
+          "stat_bytes": {
+            "anon": 261394432,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13438976,
+            "slab": 10941488,
+            "sock": 0
+          },
+          "cpu_usec": 3423901
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553500,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22219,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17720,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 47.012,
+      "host_used_kib": 632152,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73277440,
+          "stat_bytes": {
+            "anon": 9207808,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1830912,
+            "slab": 1038440,
+            "sock": 20480
+          },
+          "cpu_usec": 714345
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851677184,
+          "stat_bytes": {
+            "anon": 261451776,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13434880,
+            "slab": 10936208,
+            "sock": 0
+          },
+          "cpu_usec": 3443598
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553504,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22271,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17800,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 48.012,
+      "host_used_kib": 632152,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73277440,
+          "stat_bytes": {
+            "anon": 9261056,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1830912,
+            "slab": 1039120,
+            "sock": 20480
+          },
+          "cpu_usec": 714940
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851673088,
+          "stat_bytes": {
+            "anon": 261578752,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13438976,
+            "slab": 10942792,
+            "sock": 0
+          },
+          "cpu_usec": 3461152
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553504,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22395,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17808,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 49.012,
+      "host_used_kib": 632152,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73289728,
+          "stat_bytes": {
+            "anon": 9261056,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1830912,
+            "slab": 1039120,
+            "sock": 20480
+          },
+          "cpu_usec": 715565
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851931136,
+          "stat_bytes": {
+            "anon": 261812224,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13434880,
+            "slab": 10934848,
+            "sock": 0
+          },
+          "cpu_usec": 3480211
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553512,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22615,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17816,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 50.012,
+      "host_used_kib": 632152,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73310208,
+          "stat_bytes": {
+            "anon": 9277440,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1835008,
+            "slab": 1039664,
+            "sock": 20480
+          },
+          "cpu_usec": 716344
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851927040,
+          "stat_bytes": {
+            "anon": 261816320,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13443072,
+            "slab": 10941240,
+            "sock": 0
+          },
+          "cpu_usec": 3497269
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553512,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22619,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17832,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 51.012,
+      "host_used_kib": 632376,
+      "host_busy_m": 79.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73527296,
+          "stat_bytes": {
+            "anon": 9318400,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1835008,
+            "slab": 1040208,
+            "sock": 20480
+          },
+          "cpu_usec": 717413
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851775488,
+          "stat_bytes": {
+            "anon": 261709824,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13443072,
+            "slab": 10942040,
+            "sock": 0
+          },
+          "cpu_usec": 3580364
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553904,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22379,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17856,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 52.012,
+      "host_used_kib": 632376,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73543680,
+          "stat_bytes": {
+            "anon": 9326592,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1839104,
+            "slab": 1039936,
+            "sock": 20480
+          },
+          "cpu_usec": 717917
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851623936,
+          "stat_bytes": {
+            "anon": 261722112,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13447168,
+            "slab": 10948584,
+            "sock": 0
+          },
+          "cpu_usec": 3611902
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553908,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22387,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17864,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 53.012,
+      "host_used_kib": 632376,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73568256,
+          "stat_bytes": {
+            "anon": 9326592,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1839104,
+            "slab": 1039936,
+            "sock": 20480
+          },
+          "cpu_usec": 718664
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852115456,
+          "stat_bytes": {
+            "anon": 261742592,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13443072,
+            "slab": 10943552,
+            "sock": 0
+          },
+          "cpu_usec": 3630870
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553920,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22395,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17888,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 54.012,
+      "host_used_kib": 632376,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73580544,
+          "stat_bytes": {
+            "anon": 9326592,
+            "file": 62140416,
+            "inactive_file": 19832832,
+            "kernel": 1839104,
+            "slab": 1039936,
+            "sock": 20480
+          },
+          "cpu_usec": 719265
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852029440,
+          "stat_bytes": {
+            "anon": 261754880,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13438976,
+            "slab": 10938520,
+            "sock": 0
+          },
+          "cpu_usec": 3648066
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553920,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22407,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17900,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 55.012,
+      "host_used_kib": 632552,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73371648,
+          "stat_bytes": {
+            "anon": 9383936,
+            "file": 62062592,
+            "inactive_file": 18427904,
+            "kernel": 1839104,
+            "slab": 1043984,
+            "sock": 20480
+          },
+          "cpu_usec": 721249
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852021248,
+          "stat_bytes": {
+            "anon": 261795840,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13447168,
+            "slab": 10951776,
+            "sock": 0
+          },
+          "cpu_usec": 3670304
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553920,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22447,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17928,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 56.012,
+      "host_used_kib": 632468,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73383936,
+          "stat_bytes": {
+            "anon": 9383936,
+            "file": 62062592,
+            "inactive_file": 18427904,
+            "kernel": 1839104,
+            "slab": 1043984,
+            "sock": 20480
+          },
+          "cpu_usec": 721953
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852004864,
+          "stat_bytes": {
+            "anon": 261881856,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13459456,
+            "slab": 10954904,
+            "sock": 0
+          },
+          "cpu_usec": 3692263
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553928,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22523,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17936,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 57.013,
+      "host_used_kib": 632452,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73396224,
+          "stat_bytes": {
+            "anon": 9392128,
+            "file": 62062592,
+            "inactive_file": 18427904,
+            "kernel": 1843200,
+            "slab": 1037792,
+            "sock": 20480
+          },
+          "cpu_usec": 722721
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852000768,
+          "stat_bytes": {
+            "anon": 261894144,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13451264,
+            "slab": 10950552,
+            "sock": 0
+          },
+          "cpu_usec": 3712111
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553928,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22535,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17944,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 58.013,
+      "host_used_kib": 632452,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73404416,
+          "stat_bytes": {
+            "anon": 9392128,
+            "file": 62062592,
+            "inactive_file": 18427904,
+            "kernel": 1843200,
+            "slab": 1037792,
+            "sock": 20480
+          },
+          "cpu_usec": 723234
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851996672,
+          "stat_bytes": {
+            "anon": 261951488,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13459456,
+            "slab": 10953544,
+            "sock": 0
+          },
+          "cpu_usec": 3726650
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553936,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22583,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17960,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 59.013,
+      "host_used_kib": 632452,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73433088,
+          "stat_bytes": {
+            "anon": 9416704,
+            "file": 62062592,
+            "inactive_file": 18427904,
+            "kernel": 1839104,
+            "slab": 1035376,
+            "sock": 16384
+          },
+          "cpu_usec": 723957
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851992576,
+          "stat_bytes": {
+            "anon": 262008832,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13463552,
+            "slab": 10956808,
+            "sock": 0
+          },
+          "cpu_usec": 3743811
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553936,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22639,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18052,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 60.013,
+      "host_used_kib": 632648,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73252864,
+          "stat_bytes": {
+            "anon": 9469952,
+            "file": 61861888,
+            "inactive_file": 18227200,
+            "kernel": 1839104,
+            "slab": 1043472,
+            "sock": 16384
+          },
+          "cpu_usec": 724731
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851869696,
+          "stat_bytes": {
+            "anon": 261926912,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13455360,
+            "slab": 10952456,
+            "sock": 0
+          },
+          "cpu_usec": 3763032
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553936,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22623,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18068,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 61.013,
+      "host_used_kib": 632648,
+      "host_busy_m": 59.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73310208,
+          "stat_bytes": {
+            "anon": 9486336,
+            "file": 61861888,
+            "inactive_file": 18227200,
+            "kernel": 1839104,
+            "slab": 1039128,
+            "sock": 16384
+          },
+          "cpu_usec": 725821
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852082688,
+          "stat_bytes": {
+            "anon": 261967872,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13459456,
+            "slab": 10954872,
+            "sock": 90112
+          },
+          "cpu_usec": 3796658
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 553936,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22663,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18084,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 62.013,
+      "host_used_kib": 632644,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73330688,
+          "stat_bytes": {
+            "anon": 9486336,
+            "file": 61861888,
+            "inactive_file": 18227200,
+            "kernel": 1839104,
+            "slab": 1039128,
+            "sock": 16384
+          },
+          "cpu_usec": 726415
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 849657856,
+          "stat_bytes": {
+            "anon": 259698688,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13459456,
+            "slab": 10958544,
+            "sock": 0
+          },
+          "cpu_usec": 3821414
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554020,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20363,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18104,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 63.013,
+      "host_used_kib": 632700,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73220096,
+          "stat_bytes": {
+            "anon": 9576448,
+            "file": 61796352,
+            "inactive_file": 13385728,
+            "kernel": 1822720,
+            "slab": 1028096,
+            "sock": 4096
+          },
+          "cpu_usec": 730196
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 850092032,
+          "stat_bytes": {
+            "anon": 259903488,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13455360,
+            "slab": 10954872,
+            "sock": 0
+          },
+          "cpu_usec": 3840680
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554020,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20563,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18656,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 64.013,
+      "host_used_kib": 641076,
+      "host_busy_m": 159.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73269248,
+          "stat_bytes": {
+            "anon": 10121216,
+            "file": 61296640,
+            "inactive_file": 30179328,
+            "kernel": 1830912,
+            "slab": 1030544,
+            "sock": 4096
+          },
+          "cpu_usec": 849848
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 850227200,
+          "stat_bytes": {
+            "anon": 260079616,
+            "file": 576331776,
+            "inactive_file": 210542592,
+            "kernel": 13455360,
+            "slab": 10955648,
+            "sock": 0
+          },
+          "cpu_usec": 3868053
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554032,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20727,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 17624,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 65.014,
+      "host_used_kib": 639728,
+      "host_busy_m": 49.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73297920,
+          "stat_bytes": {
+            "anon": 10121216,
+            "file": 61325312,
+            "inactive_file": 53334016,
+            "kernel": 1826816,
+            "slab": 1032648,
+            "sock": 4096
+          },
+          "cpu_usec": 860292
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851054592,
+          "stat_bytes": {
+            "anon": 260579328,
+            "file": 576663552,
+            "inactive_file": 210874368,
+            "kernel": 13484032,
+            "slab": 10978896,
+            "sock": 36864
+          },
+          "cpu_usec": 3907415
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554368,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 20875,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18440,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 66.014,
+      "host_used_kib": 639352,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73207808,
+          "stat_bytes": {
+            "anon": 10133504,
+            "file": 61222912,
+            "inactive_file": 52551680,
+            "kernel": 1830912,
+            "slab": 1030336,
+            "sock": 4096
+          },
+          "cpu_usec": 864462
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851222528,
+          "stat_bytes": {
+            "anon": 260796416,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13484032,
+            "slab": 10979040,
+            "sock": 0
+          },
+          "cpu_usec": 3930126
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554444,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21011,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18716,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 67.014,
+      "host_used_kib": 639436,
+      "host_busy_m": 39.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73256960,
+          "stat_bytes": {
+            "anon": 10133504,
+            "file": 61267968,
+            "inactive_file": 46354432,
+            "kernel": 1830912,
+            "slab": 1033008,
+            "sock": 4096
+          },
+          "cpu_usec": 867974
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851480576,
+          "stat_bytes": {
+            "anon": 260988928,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13484032,
+            "slab": 10982304,
+            "sock": 0
+          },
+          "cpu_usec": 3947321
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554448,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21195,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 18396,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 68.014,
+      "host_used_kib": 639228,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73388032,
+          "stat_bytes": {
+            "anon": 10170368,
+            "file": 61362176,
+            "inactive_file": 31014912,
+            "kernel": 1830912,
+            "slab": 1028896,
+            "sock": 4096
+          },
+          "cpu_usec": 876783
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851476480,
+          "stat_bytes": {
+            "anon": 261177344,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13488128,
+            "slab": 10985432,
+            "sock": 0
+          },
+          "cpu_usec": 3962314
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554452,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21375,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16804,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 69.014,
+      "host_used_kib": 639480,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73392128,
+          "stat_bytes": {
+            "anon": 10170368,
+            "file": 61362176,
+            "inactive_file": 31014912,
+            "kernel": 1830912,
+            "slab": 1033080,
+            "sock": 4096
+          },
+          "cpu_usec": 877586
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851988480,
+          "stat_bytes": {
+            "anon": 261361664,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13484032,
+            "slab": 10980400,
+            "sock": 0
+          },
+          "cpu_usec": 3978147
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554460,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21547,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16804,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 70.014,
+      "host_used_kib": 639640,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73207808,
+          "stat_bytes": {
+            "anon": 10178560,
+            "file": 61165568,
+            "inactive_file": 30818304,
+            "kernel": 1830912,
+            "slab": 1029168,
+            "sock": 4096
+          },
+          "cpu_usec": 878236
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 851984384,
+          "stat_bytes": {
+            "anon": 261525504,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13475840,
+            "slab": 10975640,
+            "sock": 0
+          },
+          "cpu_usec": 3993162
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554476,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 21691,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16812,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 71.014,
+      "host_used_kib": 639892,
+      "host_busy_m": 39.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73420800,
+          "stat_bytes": {
+            "anon": 10186752,
+            "file": 61165568,
+            "inactive_file": 30818304,
+            "kernel": 1835008,
+            "slab": 1031584,
+            "sock": 4096
+          },
+          "cpu_usec": 879360
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852152320,
+          "stat_bytes": {
+            "anon": 261967872,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13484032,
+            "slab": 10983800,
+            "sock": 0
+          },
+          "cpu_usec": 4022513
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554484,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22115,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16820,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 72.015,
+      "host_used_kib": 640144,
+      "host_busy_m": 50.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73404416,
+          "stat_bytes": {
+            "anon": 10186752,
+            "file": 61165568,
+            "inactive_file": 30818304,
+            "kernel": 1835008,
+            "slab": 1031584,
+            "sock": 4096
+          },
+          "cpu_usec": 879871
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852656128,
+          "stat_bytes": {
+            "anon": 262107136,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13484032,
+            "slab": 10980344,
+            "sock": 0
+          },
+          "cpu_usec": 4054126
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554484,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22251,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16832,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 73.015,
+      "host_used_kib": 640144,
+      "host_busy_m": 29.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73289728,
+          "stat_bytes": {
+            "anon": 10207232,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1036720,
+            "sock": 4096
+          },
+          "cpu_usec": 882251
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 852504576,
+          "stat_bytes": {
+            "anon": 262221824,
+            "file": 576675840,
+            "inactive_file": 210886656,
+            "kernel": 13488128,
+            "slab": 10983880,
+            "sock": 0
+          },
+          "cpu_usec": 4072467
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554484,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22363,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16696,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 74.015,
+      "host_used_kib": 640108,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73302016,
+          "stat_bytes": {
+            "anon": 10207232,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1036720,
+            "sock": 4096
+          },
+          "cpu_usec": 882948
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853024768,
+          "stat_bytes": {
+            "anon": 262410240,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13488128,
+            "slab": 10987184,
+            "sock": 0
+          },
+          "cpu_usec": 4088545
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554484,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22547,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16704,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 75.015,
+      "host_used_kib": 640108,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73281536,
+          "stat_bytes": {
+            "anon": 10215424,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1034712,
+            "sock": 4096
+          },
+          "cpu_usec": 883750
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853020672,
+          "stat_bytes": {
+            "anon": 262467584,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13484032,
+            "slab": 10982152,
+            "sock": 0
+          },
+          "cpu_usec": 4103631
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554488,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22599,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16712,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 76.015,
+      "host_used_kib": 640108,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73281536,
+          "stat_bytes": {
+            "anon": 10215424,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1034712,
+            "sock": 4096
+          },
+          "cpu_usec": 884357
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853016576,
+          "stat_bytes": {
+            "anon": 262561792,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13484032,
+            "slab": 10977528,
+            "sock": 0
+          },
+          "cpu_usec": 4126611
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554540,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22639,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16720,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 77.015,
+      "host_used_kib": 640108,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73318400,
+          "stat_bytes": {
+            "anon": 10231808,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1035256,
+            "sock": 4096
+          },
+          "cpu_usec": 884989
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853270528,
+          "stat_bytes": {
+            "anon": 262774784,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13492224,
+            "slab": 10988544,
+            "sock": 0
+          },
+          "cpu_usec": 4143090
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554668,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22719,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16760,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 78.015,
+      "host_used_kib": 640864,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73318400,
+          "stat_bytes": {
+            "anon": 10231808,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1035256,
+            "sock": 4096
+          },
+          "cpu_usec": 885648
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853274624,
+          "stat_bytes": {
+            "anon": 262864896,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13488128,
+            "slab": 10984056,
+            "sock": 0
+          },
+          "cpu_usec": 4161321
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554720,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22755,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16768,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 79.016,
+      "host_used_kib": 640864,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73342976,
+          "stat_bytes": {
+            "anon": 10280960,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1035800,
+            "sock": 4096
+          },
+          "cpu_usec": 886316
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853372928,
+          "stat_bytes": {
+            "anon": 262979584,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13484032,
+            "slab": 10979568,
+            "sock": 0
+          },
+          "cpu_usec": 4178429
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554776,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22811,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16776,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 80.016,
+      "host_used_kib": 640864,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73359360,
+          "stat_bytes": {
+            "anon": 10280960,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1035800,
+            "sock": 4096
+          },
+          "cpu_usec": 886799
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853622784,
+          "stat_bytes": {
+            "anon": 263155712,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13488128,
+            "slab": 10983024,
+            "sock": 0
+          },
+          "cpu_usec": 4196197
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554900,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22859,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16792,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 81.016,
+      "host_used_kib": 640864,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73560064,
+          "stat_bytes": {
+            "anon": 10305536,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1830912,
+            "slab": 1036344,
+            "sock": 4096
+          },
+          "cpu_usec": 887881
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853749760,
+          "stat_bytes": {
+            "anon": 263352320,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13484032,
+            "slab": 10983104,
+            "sock": 8192
+          },
+          "cpu_usec": 4225587
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 554992,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22959,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16800,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 82.016,
+      "host_used_kib": 640864,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73572352,
+          "stat_bytes": {
+            "anon": 10305536,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1830912,
+            "slab": 1036344,
+            "sock": 4096
+          },
+          "cpu_usec": 888464
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 853962752,
+          "stat_bytes": {
+            "anon": 263561216,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13479936,
+            "slab": 10978072,
+            "sock": 0
+          },
+          "cpu_usec": 4254062
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 555148,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 23007,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16816,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 83.016,
+      "host_used_kib": 640864,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73592832,
+          "stat_bytes": {
+            "anon": 10330112,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1036888,
+            "sock": 4096
+          },
+          "cpu_usec": 888972
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 854216704,
+          "stat_bytes": {
+            "anon": 263704576,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13492224,
+            "slab": 10989360,
+            "sock": 0
+          },
+          "cpu_usec": 4272388
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 555244,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 23051,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16824,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 84.016,
+      "host_used_kib": 641104,
+      "host_busy_m": 40.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73592832,
+          "stat_bytes": {
+            "anon": 10330112,
+            "file": 61186048,
+            "inactive_file": 27062272,
+            "kernel": 1835008,
+            "slab": 1036888,
+            "sock": 4096
+          },
+          "cpu_usec": 889522
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 854212608,
+          "stat_bytes": {
+            "anon": 263741440,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13492224,
+            "slab": 10985552,
+            "sock": 0
+          },
+          "cpu_usec": 4289882
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 555276,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 23055,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16832,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 85.016,
+      "host_used_kib": 641524,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73408512,
+          "stat_bytes": {
+            "anon": 10358784,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1839104,
+            "slab": 1041480,
+            "sock": 4096
+          },
+          "cpu_usec": 890691
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 854364160,
+          "stat_bytes": {
+            "anon": 263917568,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13492224,
+            "slab": 10989496,
+            "sock": 0
+          },
+          "cpu_usec": 4310530
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 555792,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22711,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16844,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 86.016,
+      "host_used_kib": 641548,
+      "host_busy_m": 89.99,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73420800,
+          "stat_bytes": {
+            "anon": 10358784,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1839104,
+            "slab": 1041480,
+            "sock": 4096
+          },
+          "cpu_usec": 891094
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 855392256,
+          "stat_bytes": {
+            "anon": 264892416,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13488128,
+            "slab": 10985008,
+            "sock": 0
+          },
+          "cpu_usec": 4401253
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 556728,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22727,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16860,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 87.016,
+      "host_used_kib": 641548,
+      "host_busy_m": 30.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73433088,
+          "stat_bytes": {
+            "anon": 10375168,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1835008,
+            "slab": 1037976,
+            "sock": 4096
+          },
+          "cpu_usec": 891877
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 855388160,
+          "stat_bytes": {
+            "anon": 264982528,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13492224,
+            "slab": 10991456,
+            "sock": 0
+          },
+          "cpu_usec": 4416756
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 556740,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22803,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16868,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 88.016,
+      "host_used_kib": 641548,
+      "host_busy_m": 20.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73441280,
+          "stat_bytes": {
+            "anon": 10375168,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1835008,
+            "slab": 1037976,
+            "sock": 4096
+          },
+          "cpu_usec": 892273
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 855633920,
+          "stat_bytes": {
+            "anon": 265039872,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13488128,
+            "slab": 10983784,
+            "sock": 0
+          },
+          "cpu_usec": 4431684
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 556752,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22847,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16876,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 89.017,
+      "host_used_kib": 641548,
+      "host_busy_m": 10.0,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73453568,
+          "stat_bytes": {
+            "anon": 10391552,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1835008,
+            "slab": 1038248,
+            "sock": 4096
+          },
+          "cpu_usec": 892838
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 855629824,
+          "stat_bytes": {
+            "anon": 265146368,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13479936,
+            "slab": 10982288,
+            "sock": 0
+          },
+          "cpu_usec": 4446466
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 556808,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 22895,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16888,
+          "unreadable": 0
+        }
+      }
+    },
+    {
+      "elapsed_s": 90.0,
+      "host_used_kib": 641548,
+      "host_busy_m": 40.67,
+      "cgroups": {
+        "kubepods.slice": {
+          "current_bytes": 73457664,
+          "stat_bytes": {
+            "anon": 10391552,
+            "file": 60989440,
+            "inactive_file": 26865664,
+            "kernel": 1835008,
+            "slab": 1038248,
+            "sock": 4096
+          },
+          "cpu_usec": 893372
+        },
+        "system.slice/kubesolo.service": {
+          "current_bytes": 855625728,
+          "stat_bytes": {
+            "anon": 265314304,
+            "file": 576692224,
+            "inactive_file": 210903040,
+            "kernel": 13484032,
+            "slab": 10981728,
+            "sock": 0
+          },
+          "cpu_usec": 4460001
+        }
+      },
+      "processes": {
+        "kubesolo": {
+          "count": 1,
+          "pss_kib": 556840,
+          "unreadable": 0
+        },
+        "containerd-shim": {
+          "count": 3,
+          "pss_kib": 23027,
+          "unreadable": 0
+        },
+        "pause": {
+          "count": 3,
+          "pss_kib": 811,
+          "unreadable": 0
+        },
+        "other-pod-process": {
+          "count": 2,
+          "pss_kib": 2748,
+          "unreadable": 0
+        },
+        "coredns": {
+          "count": 1,
+          "pss_kib": 16904,
+          "unreadable": 0
+        }
+      }
+    }
+  ]
+}

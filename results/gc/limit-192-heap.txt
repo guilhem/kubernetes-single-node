@@ -1,0 +1,28 @@
+File: kubesolo
+Build ID: 43d9d72cc052ed99354c24c488d64585099688f8
+Type: inuse_space
+Time: 2026-11-29 23:56:48 CET
+Showing nodes accounting for 51.44MB, 46.77% of 109.97MB total
+Dropped 375 nodes (cum <= 0.55MB)
+Showing top 20 nodes out of 293
+      flat  flat%   sum%        cum   cum%
+    6.66MB  6.05%  6.05%     7.36MB  6.69%  encoding/json.Marshal
+    6.50MB  5.91% 11.97%     9.51MB  8.64%  k8s.io/kube-openapi/pkg/schemamutation.(*Walker).WalkSchema
+    3.56MB  3.24% 15.20%     3.56MB  3.24%  k8s.io/utils/buffer.NewTypedRingGrowing[go.shape.interface {}]
+    3.50MB  3.18% 18.39%     3.50MB  3.18%  k8s.io/kube-openapi/pkg/builder3.(*openAPI).buildParameter
+    3.01MB  2.74% 21.13%    23.02MB 20.94%  k8s.io/kubernetes/pkg/generated/openapi.GetOpenAPIDefinitions
+       3MB  2.73% 23.86%        3MB  2.73%  net/url.parse
+    2.52MB  2.29% 26.15%     2.52MB  2.29%  regexp/syntax.(*compiler).inst
+    2.51MB  2.28% 28.43%     3.51MB  3.19%  k8s.io/kube-openapi/pkg/builder.replaceSharedParameters
+    2.06MB  1.88% 30.31%     2.06MB  1.88%  k8s.io/apimachinery/pkg/watch.(*Broadcaster).Watch.func1
+       2MB  1.82% 32.13%        2MB  1.82%  regexp.onePassCopy
+       2MB  1.82% 33.95%        2MB  1.82%  k8s.io/kube-openapi/pkg/schemamutation.(*Walker).WalkSchema.func1 (inline)
+       2MB  1.82% 35.77%        2MB  1.82%  github.com/prometheus/client_golang/prometheus.MakeLabelPairs
+    1.55MB  1.41% 37.17%     1.55MB  1.41%  k8s.io/apimachinery/pkg/conversion.ConversionFuncs.AddUntyped
+    1.55MB  1.41% 38.58%     1.55MB  1.41%  google.golang.org/grpc/internal/mem.(*SimpleBufferPool).Get
+    1.51MB  1.37% 39.95%     1.51MB  1.37%  runtime.mallocgc
+    1.50MB  1.36% 41.32%     1.50MB  1.36%  k8s.io/kube-openapi/pkg/handler.PruneDefaultsSchema
+    1.50MB  1.36% 42.68%     2.50MB  2.28%  k8s.io/kubernetes/pkg/printers/internalversion.AddHandlers
+    1.50MB  1.36% 44.05%        4MB  3.64%  k8s.io/kube-openapi/pkg/builder.(*openAPI).buildOperations
+    1.50MB  1.36% 45.41%     1.50MB  1.36%  github.com/emicklei/go-restful/v3.QueryParameter
+    1.50MB  1.36% 46.77%     1.50MB  1.36%  github.com/prometheus/client_golang/prometheus.newHistogram

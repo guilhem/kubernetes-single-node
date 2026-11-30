@@ -1,0 +1,95 @@
+d646d7b1-43ac-46b4-9662-1c0d42f478f2
+enabled
+enabled
+deployment "server" successfully rolled out
+pod/client condition met
+E1130 09:42:07.479420    1693 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:07.479471    1693 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:09.676094    1782 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:09.676137    1782 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:11.796522    1794 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:11.796595    1794 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:13.916537    1805 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:13.916580    1805 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:16.040378    1817 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:16.040424    1817 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:18.159055    1828 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:18.159104    1828 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:20.276611    1838 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:20.276656    1838 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:22.390346    1848 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:22.390385    1848 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:24.509011    1859 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:24.509212    1859 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:26.585930    1871 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:26.586105    1871 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:28.748915    1881 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:28.749029    1881 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:30.819409    1891 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:30.819455    1891 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:32.893125    1900 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:32.893208    1900 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:34.967918    1911 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:34.967952    1911 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:37.036277    1927 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:37.036319    1927 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:39.110088    1938 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:39.110131    1938 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:41.220800    1948 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:41.220924    1948 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:43.290995    1959 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:43.291085    1959 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:45.359643    1969 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:45.359664    1969 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:47.432813    1980 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:47.432860    1980 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:49.504045    1990 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:49.504084    1990 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:51.574532    2002 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:51.574574    2002 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:53.691605    2081 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:53.691585    2081 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:55.760653    2091 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:55.760691    2091 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:57.872962    2101 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:57.873084    2101 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:42:59.947161    2111 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:42:59.947203    2111 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:43:02.018068    2122 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:43:02.018161    2122 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:43:04.140459    2132 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:43:04.140605    2132 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:43:06.253180    2143 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:43:06.253183    2143 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+E1130 09:43:08.365584    2153 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 09:43:08.365629    2153 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)

@@ -1,0 +1,27 @@
+deployment "server" successfully rolled out
+pod/client condition met
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+Pod IP and Service DNS both reached server-544ff994cd-gj2fp (10.42.0.38)
+The original workload container IDs and start times survived the runtime restart.

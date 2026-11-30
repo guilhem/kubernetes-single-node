@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "scope_status": "passed_raw_bound",
+  "limit_bytes": 64000000,
+  "errors": [],
+  "raw_increment_over_bare_median_bytes": {
+    "median": 42299392,
+    "p95": 42950656,
+    "sampled_peak": 43204608
+  },
+  "witness_subtracted": true,
+  "corrected_increment_over_bare_median_bytes": {
+    "median": 39432192,
+    "p95": 40083456,
+    "sampled_peak": 40337408
+  },
+  "gate_sampled_candidate_max_minus_bare_min_bytes": 43446272,
+  "corrected_sampled_candidate_max_minus_bare_min_bytes": 40579072,
+  "reference_minimum_across_os_samples_bytes": 476299264,
+  "capture_windows": {
+    "baseline": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    },
+    "candidate": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    }
+  },
+  "os_reference_used_bytes": {
+    "baseline": {
+      "median": 476540928,
+      "p95": 480038912,
+      "sampled_peak": 481079296
+    }
+  },
+  "process_inventory_drift": {
+    "baseline": {
+      "only_in_baseline": [
+        "systemd-hostnam",
+        "systemd-timedat"
+      ],
+      "only_in_candidate": [
+        "coredns",
+        "rusternetes",
+        "systemd-runner-init",
+        "witness"
+      ],
+      "largest_shared_name_median_pss_changes_bytes": {
+        "bash": 430080,
+        "systemd": 136192,
+        "python3": 101376,
+        "multipathd": -73728,
+        "systemd-network": 67584,
+        "systemd-journal": 49152,
+        "sudo": -43008,
+        "agetty": -22528,
+        "systemd-udevd": -18432,
+        "chronyd": -17408
+      }
+    }
+  },
+  "candidate_samples": 31,
+  "baseline_samples": 31,
+  "candidate_window_s": 60.0,
+  "baseline_window_s": 60.0,
+  "cgroups_observed": [
+    "machine.slice/rusternetes.service",
+    "systemd.slice/systemd-runner.slice"
+  ],
+  "platform_processes_outside_selected_cgroups": [],
+  "cgroup_crosscheck": {
+    "declared_roots": [
+      "machine.slice/rusternetes.service",
+      "systemd.slice/systemd-runner.slice"
+    ],
+    "complete_for_recognized_platform": true,
+    "all_declared_roots_present": true,
+    "missing_stat_fields_in": [],
+    "outside_recognized_processes": [],
+    "recognized_processes_outside_declared_roots": [],
+    "unclassified_processes_inside": [],
+    "sampled_anon_plus_kernel_bytes": {
+      "median": 31723520,
+      "p95": 32051200,
+      "sampled_peak": 32051200
+    },
+    "sampled_anon_plus_kernel_less_witness_pss_bytes": {
+      "median": 28856320,
+      "p95": 29184000,
+      "sampled_peak": 29184000
+    },
+    "sampled_corrected_charge_exceeds_limit": false,
+    "interpretation": "Diagnostic subset of charges. File pages and non-attributed OS effects are excluded."
+  },
+  "processes_exited_during_scans": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "scope": "Raw bound includes workloads. The scope estimate subtracts only tagged witness PSS. Inspect process inventory drift for differences in guest state; functional checks are separate."
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Sample guest resources during Kubernetes startup
+Before=k3s.service kubesolo.service
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python3 /opt/k8s-ram/measure.py sample --seconds 90 --interval 1
+StandardOutput=truncate:/var/tmp/k8s-ram-boot.json
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

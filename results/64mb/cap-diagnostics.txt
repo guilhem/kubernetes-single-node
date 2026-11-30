@@ -1,0 +1,57 @@
+fbacc6f7-03e8-4a58-a228-0a492d0e28a9
+267.75 171.93
+memory.max
+64000000
+memory.current
+63983616
+memory.peak
+64258048
+memory.events
+low 0
+high 0
+max 4381218
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+memory.pressure
+some avg10=49.43 avg60=46.23 avg300=22.02 total=86745431
+full avg10=37.85 avg60=35.84 avg300=17.18 total=67909739
+cpu.stat
+usage_usec 340198994
+user_usec 2163400
+system_usec 338035594
+nice_usec 0
+core_sched.force_idle_usec 0
+nr_periods 0
+nr_throttled 0
+throttled_usec 0
+nr_bursts 0
+burst_usec 0
+ActiveState=active
+SubState=running
+NRestarts=0
+ControlGroup=/machine.slice/rusternetes.service
+
+ActiveState=active
+SubState=running
+NRestarts=0
+ControlGroup=/machine.slice/podman.service
+[2m2026-11-30T09:11:48.765689Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m7.599833467 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:48.859469Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.427558806 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:49.033929Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m7.209421112 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:49.559052Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m8.676318818 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:49.576457Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.364124317 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:49.793086Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.438402833 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.008174Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.5817168200000005 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.040335Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.414003307 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.123347Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.527497619 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.803270Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.5820815360000005 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.865445Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.540015114 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:50.950855Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.319667656 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:51.094709Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.421678828 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:51.434061Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m5.895825826 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:51.566693Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m6.22438524 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:51.742551Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m5.463459837 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:51.838930Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m4.758535176 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0
+[2m2026-11-30T09:11:52.049693Z[0m [33m WARN[0m [2msqlx::pool::acquire[0m[2m:[0m acquired connection, but time to acquire exceeded slow threshold [3maquired_after_secs[0m[2m=[0m4.486157212 [3mslow_acquire_threshold_secs[0m[2m=[0m2.0

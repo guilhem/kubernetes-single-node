@@ -1,0 +1,110 @@
+{
+  "passed": false,
+  "scope_status": "over_sampled_budget_estimate",
+  "limit_bytes": 64000000,
+  "errors": [
+    "sampled whole-guest increment exceeds limit"
+  ],
+  "raw_increment_over_bare_median_bytes": {
+    "median": 72146944,
+    "p95": 83132416,
+    "sampled_peak": 83156992
+  },
+  "witness_subtracted": true,
+  "corrected_increment_over_bare_median_bytes": {
+    "median": 70540288,
+    "p95": 81525760,
+    "sampled_peak": 81550336
+  },
+  "gate_sampled_candidate_max_minus_bare_min_bytes": 83443712,
+  "corrected_sampled_candidate_max_minus_bare_min_bytes": 81837056,
+  "reference_minimum_across_os_samples_bytes": 385605632,
+  "capture_windows": {
+    "baseline": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    },
+    "candidate": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    }
+  },
+  "os_reference_used_bytes": {
+    "baseline": {
+      "median": 385892352,
+      "p95": 388136960,
+      "sampled_peak": 396222464
+    }
+  },
+  "process_inventory_drift": {
+    "baseline": {
+      "only_in_baseline": [
+        "packagekitd",
+        "sh"
+      ],
+      "only_in_candidate": [
+        "bash",
+        "conmon",
+        "coredns",
+        "pause",
+        "podman-service",
+        "rusternetes",
+        "witness"
+      ],
+      "largest_shared_name_median_pss_changes_bytes": {
+        "unattended-upgr": 1531904,
+        "systemd-journal": 1451008,
+        "chronyd": 822272,
+        "python3": 654336,
+        "systemd": 187392,
+        "sshd-session": 157696,
+        "systemd-network": 104448,
+        "systemd-logind": 86016,
+        "udisksd": -84992,
+        "ModemManager": 81920
+      }
+    }
+  },
+  "candidate_samples": 31,
+  "baseline_samples": 31,
+  "candidate_window_s": 60.0,
+  "baseline_window_s": 60.0,
+  "cgroups_observed": [
+    "machine.slice",
+    "system.slice/podman.service",
+    "system.slice/rusternetes.service"
+  ],
+  "platform_processes_outside_selected_cgroups": [],
+  "cgroup_crosscheck": {
+    "declared_roots": [
+      "machine.slice",
+      "system.slice/podman.service",
+      "system.slice/rusternetes.service"
+    ],
+    "complete_for_recognized_platform": true,
+    "all_declared_roots_present": true,
+    "missing_stat_fields_in": [],
+    "outside_recognized_processes": [],
+    "recognized_processes_outside_declared_roots": [],
+    "unclassified_processes_inside": [],
+    "sampled_anon_plus_kernel_bytes": {
+      "median": 55095296,
+      "p95": 55595008,
+      "sampled_peak": 56594432
+    },
+    "sampled_anon_plus_kernel_less_witness_pss_bytes": {
+      "median": 53488640,
+      "p95": 53988352,
+      "sampled_peak": 54987776
+    },
+    "sampled_corrected_charge_exceeds_limit": false,
+    "interpretation": "Diagnostic subset of charges. File pages and non-attributed OS effects are excluded."
+  },
+  "processes_exited_during_scans": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "scope": "Raw bound includes workloads. The scope estimate subtracts only tagged witness PSS. Inspect process inventory drift for differences in guest state; functional checks are separate."
+}

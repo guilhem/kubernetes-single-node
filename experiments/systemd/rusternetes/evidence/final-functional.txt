@@ -1,0 +1,27 @@
+3ba93a623f3897b23a4718fb0e0c8791c514642dbe1a947c884f0518c96e81a6  /usr/local/bin/rusternetes
+52223ab398cd5719ad319325f05308e016446d5b25d886f5cb41a9dee813bc84  /usr/local/libexec/systemd-runner-init
+deployment "server" successfully rolled out
+pod/client condition met
+Pod IP and Service DNS both reached server-e9b121e2-5b14d (10.89.0.5)
+pod/coredns condition met
+CoreDNS-1.14.4
+hello-stdout
+hello-stderr
+CoreDNS readiness and logs, separate stdout/stderr, exit 42 and exec stdin passed.
+error: error upgrading connection: unable to upgrade connection: No ports specified for port forwarding
+The upstream v4 WebSocket with ?ports=8080 reached the intended Pod.
+pod/history-7253 created
+current-attempt
+live-line
+previous-attempt
+Current attempt, previous exit-42 attempt and newly appended follow output passed.
+pod/attach-7253 created
+pod/attach-7253 condition met
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+attachment-input
+kubectl attach returned bytes written to the running primary process.
+pod/explicit-7723 condition met
+pod/adopted-7723 condition met
+Authenticated pulls with Pod and ServiceAccount Secrets passed. The cross-namespace reference was rejected.
+Final-feature-checks-passed

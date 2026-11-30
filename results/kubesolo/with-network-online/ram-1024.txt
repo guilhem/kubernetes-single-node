@@ -1,0 +1,32 @@
+Starting k8s-ram-496109-solo   Existing API object UIDs survived the cold boot.
+deployment "server" successfully rolled out
+pod/client condition met
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+error: unable to upgrade connection: error dialing backend: dial tcp 10.97.0.229:10250: connect: connection refused
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+Pod IP and Service DNS both reached server-544ff994cd-pctmz (10.42.0.45)
+pod "server-544ff994cd-pctmz" deleted from k8s-ram-probe namespace
+pod/server-544ff994cd-78px5 condition met
+Pod IP and Service DNS both reached server-544ff994cd-78px5 (10.42.0.48)
+172484db-33a1-4bfe-b452-8c1f0a79b060
+PASS

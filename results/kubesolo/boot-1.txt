@@ -1,0 +1,63 @@
+Existing API object UIDs survived the cold boot.
+deployment "server" successfully rolled out
+pod/client condition met
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1
+wget: bad address 'server.k8s-ram-probe.svc.cluster.local'
+command terminated with exit code 1

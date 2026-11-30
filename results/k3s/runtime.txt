@@ -1,0 +1,5 @@
+deployment "server" successfully rolled out
+pod/client condition met
+error: unable to upgrade connection: pod does not exist
+Pod IP and Service DNS both reached server-544ff994cd-kq9mp (10.42.0.37)
+The original workload container IDs and start times survived the runtime restart.

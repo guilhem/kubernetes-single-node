@@ -1,0 +1,2387 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 30bc687..a4cb9e0 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -143,6 +143,120 @@ dependencies = [
+  "rustversion",
+ ]
+ 
++[[package]]
++name = "async-broadcast"
++version = "0.7.2"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532"
++dependencies = [
++ "event-listener",
++ "event-listener-strategy",
++ "futures-core",
++ "pin-project-lite",
++]
++
++[[package]]
++name = "async-channel"
++version = "2.5.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2"
++dependencies = [
++ "concurrent-queue",
++ "event-listener-strategy",
++ "futures-core",
++ "pin-project-lite",
++]
++
++[[package]]
++name = "async-executor"
++version = "1.14.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37"
++dependencies = [
++ "async-task",
++ "concurrent-queue",
++ "fastrand",
++ "futures-lite",
++ "pin-project-lite",
++ "slab",
++]
++
++[[package]]
++name = "async-io"
++version = "2.6.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc"
++dependencies = [
++ "autocfg",
++ "cfg-if",
++ "concurrent-queue",
++ "futures-io",
++ "futures-lite",
++ "parking",
++ "polling",
++ "rustix",
++ "slab",
++ "windows-sys 0.61.2",
++]
++
++[[package]]
++name = "async-lock"
++version = "3.5.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "0876700b0d007ad25d5508865a4259c3af9af6d296bf663a0d586d0bc3369f6f"
++dependencies = [
++ "event-listener",
++ "event-listener-strategy",
++ "pin-project-lite",
++]
++
++[[package]]
++name = "async-process"
++version = "2.5.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75"
++dependencies = [
++ "async-channel",
++ "async-io",
++ "async-lock",
++ "async-signal",
++ "async-task",
++ "blocking",
++ "cfg-if",
++ "event-listener",
++ "futures-lite",
++ "rustix",
++]
++
++[[package]]
++name = "async-recursion"
++version = "1.2.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "4f8abc12baad266b1c8cec146854c195b5864b4221d4b2ca7296a7ae82d9e451"
++dependencies = [
++ "proc-macro2",
++ "quote",
++ "syn 3.0.3",
++]
++
++[[package]]
++name = "async-signal"
++version = "0.2.14"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485"
++dependencies = [
++ "async-io",
++ "async-lock",
++ "atomic-waker",
++ "cfg-if",
++ "futures-core",
++ "futures-io",
++ "rustix",
++ "signal-hook-registry",
++ "slab",
++ "windows-sys 0.61.2",
++]
++
+ [[package]]
+ name = "async-stream"
+ version = "0.3.6"
+@@ -165,6 +279,12 @@ dependencies = [
+  "syn 2.0.117",
+ ]
+ 
++[[package]]
++name = "async-task"
++version = "4.7.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de"
++
+ [[package]]
+ name = "async-trait"
+ version = "0.1.92"
+@@ -795,6 +915,19 @@ dependencies = [
+  "hybrid-array",
+ ]
+ 
++[[package]]
++name = "blocking"
++version = "1.7.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa"
++dependencies = [
++ "async-channel",
++ "async-task",
++ "futures-io",
++ "futures-lite",
++ "piper",
++]
++
+ [[package]]
+ name = "bollard"
+ version = "0.17.1"
+@@ -1143,7 +1276,7 @@ dependencies = [
+  "chrono",
+  "once_cell",
+  "phf",
+- "winnow",
++ "winnow 0.7.15",
+ ]
+ 
+ [[package]]
+@@ -1332,6 +1465,12 @@ dependencies = [
+  "cfg-if",
+ ]
+ 
++[[package]]
++name = "endi"
++version = "1.1.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099"
++
+ [[package]]
+ name = "enum-as-inner"
+ version = "0.6.1"
+@@ -1344,6 +1483,27 @@ dependencies = [
+  "syn 2.0.117",
+ ]
+ 
++[[package]]
++name = "enumflags2"
++version = "0.7.12"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "1027f7680c853e056ebcec683615fb6fbbc07dbaa13b4d5d9442b146ded4ecef"
++dependencies = [
++ "enumflags2_derive",
++ "serde",
++]
++
++[[package]]
++name = "enumflags2_derive"
++version = "0.7.12"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "67c78a4d8fdf9953a5c9d458f9efe940fd97a0cab0941c075a813ac594733827"
++dependencies = [
++ "proc-macro2",
++ "quote",
++ "syn 2.0.117",
++]
++
+ [[package]]
+ name = "equivalent"
+ version = "1.0.2"
+@@ -1398,6 +1558,16 @@ dependencies = [
+  "pin-project-lite",
+ ]
+ 
++[[package]]
++name = "event-listener-strategy"
++version = "0.5.4"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93"
++dependencies = [
++ "event-listener",
++ "pin-project-lite",
++]
++
+ [[package]]
+ name = "fastrand"
+ version = "2.4.1"
+@@ -1548,6 +1718,19 @@ version = "0.3.34"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
+ 
++[[package]]
++name = "futures-lite"
++version = "2.6.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad"
++dependencies = [
++ "fastrand",
++ "futures-core",
++ "futures-io",
++ "parking",
++ "pin-project-lite",
++]
++
+ [[package]]
+ name = "futures-macro"
+ version = "0.3.34"
+@@ -2423,6 +2606,15 @@ version = "2.8.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79"
+ 
++[[package]]
++name = "memoffset"
++version = "0.9.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a"
++dependencies = [
++ "autocfg",
++]
++
+ [[package]]
+ name = "mime"
+ version = "0.3.17"
+@@ -2862,6 +3054,16 @@ dependencies = [
+  "num-traits",
+ ]
+ 
++[[package]]
++name = "ordered-stream"
++version = "0.2.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "9aa2b01e1d916879f73a53d01d1d6cee68adbb31d6d9177a8cfce093cced1d50"
++dependencies = [
++ "futures-core",
++ "pin-project-lite",
++]
++
+ [[package]]
+ name = "outref"
+ version = "0.5.2"
+@@ -3033,6 +3235,17 @@ version = "0.1.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "8b870d8c151b6f2fb93e84a13146138f05d02ed11c7e7c54f8826aaaf7c9f184"
+ 
++[[package]]
++name = "piper"
++version = "0.2.5"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1"
++dependencies = [
++ "atomic-waker",
++ "fastrand",
++ "futures-io",
++]
++
+ [[package]]
+ name = "pkcs1"
+ version = "0.7.5"
+@@ -3066,6 +3279,20 @@ version = "0.2.3"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
+ 
++[[package]]
++name = "polling"
++version = "3.11.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218"
++dependencies = [
++ "cfg-if",
++ "concurrent-queue",
++ "hermit-abi",
++ "pin-project-lite",
++ "rustix",
++ "windows-sys 0.61.2",
++]
++
+ [[package]]
+ name = "polyval"
+ version = "0.7.1"
+@@ -3117,6 +3344,15 @@ dependencies = [
+  "syn 2.0.117",
+ ]
+ 
++[[package]]
++name = "proc-macro-crate"
++version = "3.5.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f"
++dependencies = [
++ "toml_edit",
++]
++
+ [[package]]
+ name = "proc-macro2"
+ version = "1.0.106"
+@@ -3772,6 +4008,7 @@ dependencies = [
+  "reqwest 0.12.28",
+  "rusternetes-common",
+  "rusternetes-controller-manager",
++ "rusternetes-kubelet",
+  "rusternetes-storage",
+  "serde",
+  "serde_json",
+@@ -3928,8 +4165,10 @@ name = "rusternetes-kubelet"
+ version = "0.1.0"
+ dependencies = [
+  "anyhow",
++ "async-stream",
+  "async-trait",
+  "axum",
++ "base64 0.23.1",
+  "bollard",
+  "chrono",
+  "clap",
+@@ -3944,12 +4183,14 @@ dependencies = [
+  "serde_json",
+  "serde_yaml",
+  "sysinfo",
++ "systemd-runner",
+  "tar",
+  "tempfile",
+  "tokio",
+  "tonic",
+  "tracing",
+  "tracing-subscriber",
++ "uuid",
+ ]
+ 
+ [[package]]
+@@ -4778,6 +5019,19 @@ dependencies = [
+  "libc",
+ ]
+ 
++[[package]]
++name = "systemd-runner"
++version = "0.1.0"
++dependencies = [
++ "anyhow",
++ "libc",
++ "serde",
++ "serde_json",
++ "sha2 0.10.9",
++ "tempfile",
++ "zbus",
++]
++
+ [[package]]
+ name = "tabled"
+ version = "0.22.0"
+@@ -5078,6 +5332,36 @@ dependencies = [
+  "tokio",
+ ]
+ 
++[[package]]
++name = "toml_datetime"
++version = "1.1.3+spec-1.1.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49"
++dependencies = [
++ "serde_core",
++]
++
++[[package]]
++name = "toml_edit"
++version = "0.25.21+spec-1.1.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4"
++dependencies = [
++ "indexmap 2.14.0",
++ "toml_datetime",
++ "toml_parser",
++ "winnow 1.0.5",
++]
++
++[[package]]
++name = "toml_parser"
++version = "1.1.7+spec-1.1.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a"
++dependencies = [
++ "winnow 1.0.5",
++]
++
+ [[package]]
+ name = "tonic"
+ version = "0.12.3"
+@@ -5375,6 +5659,17 @@ version = "1.20.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "40ce102ab67701b8526c123c1bab5cbe42d7040ccfd0f64af1a385808d2f43de"
+ 
++[[package]]
++name = "uds_windows"
++version = "1.2.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e"
++dependencies = [
++ "memoffset",
++ "tempfile",
++ "windows-sys 0.61.2",
++]
++
+ [[package]]
+ name = "unarray"
+ version = "0.1.4"
+@@ -6031,6 +6326,15 @@ dependencies = [
+  "memchr",
+ ]
+ 
++[[package]]
++name = "winnow"
++version = "1.0.5"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
++dependencies = [
++ "memchr",
++]
++
+ [[package]]
+ name = "wit-bindgen"
+ version = "0.51.0"
+@@ -6179,6 +6483,76 @@ dependencies = [
+  "synstructure",
+ ]
+ 
++[[package]]
++name = "zbus"
++version = "5.19.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907"
++dependencies = [
++ "async-broadcast",
++ "async-executor",
++ "async-io",
++ "async-lock",
++ "async-process",
++ "async-recursion",
++ "async-task",
++ "async-trait",
++ "blocking",
++ "enumflags2",
++ "event-listener",
++ "futures-core",
++ "futures-lite",
++ "hex",
++ "libc",
++ "ordered-stream",
++ "rustix",
++ "serde",
++ "serde_repr",
++ "tracing",
++ "uds_windows",
++ "uuid",
++ "windows-sys 0.61.2",
++ "winnow 1.0.5",
++ "zbus_macros",
++ "zbus_names",
++ "zvariant",
++]
++
++[[package]]
++name = "zbus_macros"
++version = "5.19.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40"
++dependencies = [
++ "proc-macro-crate",
++ "proc-macro2",
++ "quote",
++ "syn 3.0.3",
++ "zbus_names",
++ "zvariant",
++ "zvariant_utils",
++]
++
++[[package]]
++name = "zbus_names"
++version = "4.3.5"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd"
++dependencies = [
++ "serde",
++ "winnow 1.0.5",
++ "zvariant",
++]
++
++[[package]]
++name = "zcheapstr"
++version = "1.4.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "2da34e7164b75d803c3197b86e6cf61b874106fbd472c5082575a8bc5fbd0907"
++dependencies = [
++ "serde",
++]
++
+ [[package]]
+ name = "zerocopy"
+ version = "0.8.48"
+@@ -6264,3 +6638,44 @@ name = "zmij"
+ version = "1.0.21"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
++
++[[package]]
++name = "zvariant"
++version = "5.15.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "80bf6d6cd6a4b601acb64cfb8284cdc643fcfa75ef26ae3c46ec8aa4e8a1fbb7"
++dependencies = [
++ "endi",
++ "enumflags2",
++ "serde",
++ "winnow 1.0.5",
++ "zcheapstr",
++ "zvariant_derive",
++ "zvariant_utils",
++]
++
++[[package]]
++name = "zvariant_derive"
++version = "5.15.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d"
++dependencies = [
++ "proc-macro-crate",
++ "proc-macro2",
++ "quote",
++ "syn 3.0.3",
++ "zvariant_utils",
++]
++
++[[package]]
++name = "zvariant_utils"
++version = "4.2.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3"
++dependencies = [
++ "proc-macro2",
++ "quote",
++ "serde",
++ "syn 3.0.3",
++ "winnow 1.0.5",
++]
+diff --git a/crates/api-server/Cargo.toml b/crates/api-server/Cargo.toml
+index 9a5966b..7a52025 100644
+--- a/crates/api-server/Cargo.toml
++++ b/crates/api-server/Cargo.toml
+@@ -23,6 +23,7 @@ redb = ["rusternetes-storage/redb"]
+ unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("pprof", "integration-tests"))'] }
+ 
+ [dependencies]
++rusternetes-kubelet = { path = "../kubelet" }
+ rusternetes-common = { path = "../common", features = ["axum-support"] }
+ rusternetes-storage = { path = "../storage" }
+ tokio.workspace = true
+diff --git a/crates/api-server/src/handlers/pod_subresources.rs b/crates/api-server/src/handlers/pod_subresources.rs
+index dec66cb..beb0934 100644
+--- a/crates/api-server/src/handlers/pod_subresources.rs
++++ b/crates/api-server/src/handlers/pod_subresources.rs
+@@ -191,12 +191,93 @@ pub async fn get_logs(
+     }
+ 
+     // Get logs from the container runtime
+-    let logs = match get_container_logs(&pod, &container_name, &query).await {
+-        Ok(logs) => logs,
+-        Err(e) => {
+-            info!("Failed to get real container logs, using fallback: {}", e);
+-            // Fallback to synthetic logs if container runtime is not available
+-            generate_pod_logs(&pod, &container_name, &query)
++    let runner = rusternetes_kubelet::backend::systemd::configured()
++        .map_err(|e| Error::Internal(e.to_string()))?;
++    if let Some(runner) = runner {
++        use futures::StreamExt;
++        use rusternetes_common::resources::ContainerState;
++        let previous_id = if query.previous {
++            let status = pod
++                .status
++                .as_ref()
++                .ok_or_else(|| Error::NotFound("Pod has no status".into()))?;
++            let cs = [
++                &status.container_statuses,
++                &status.init_container_statuses,
++                &status.ephemeral_container_statuses,
++            ]
++            .into_iter()
++            .flat_map(|group| group.iter().flatten())
++            .find(|c| c.name == container_name);
++            match cs.and_then(|c| c.last_state.as_ref()) {
++                Some(ContainerState::Terminated {
++                    container_id: Some(id),
++                    ..
++                }) => Some(id.clone()),
++                _ => {
++                    return Err(Error::NotFound(
++                        "previous container attempt unavailable".into(),
++                    ))
++                }
++            }
++        } else {
++            None
++        };
++        let since = match &query.since_time {
++            Some(t) => Some(
++                chrono::DateTime::parse_from_rfc3339(t)
++                    .map_err(|e| Error::InvalidResource(e.to_string()))?
++                    .timestamp(),
++            ),
++            None => query
++                .since_seconds
++                .map(|n| chrono::Utc::now().timestamp().saturating_sub(n)),
++        };
++        let mut stream = runner
++            .pod_log_stream(
++                pod.metadata.uid.clone(),
++                container_name.clone(),
++                rusternetes_kubelet::backend::PodLogOptions {
++                    previous_id,
++                    follow: query.follow,
++                    tail: query.tail_lines.and_then(|v| usize::try_from(v).ok()),
++                    since,
++                    timestamps: query.timestamps,
++                    limit: query.limit_bytes.and_then(|v| usize::try_from(v).ok()),
++                },
++            )
++            .await
++            .map_err(|e| Error::NotFound(e.to_string()))?;
++        if let Some(ws) = ws {
++            return Ok(ws.on_upgrade(move |mut socket| async move {
++                while let Some(Ok(chunk)) = stream.next().await {
++                    if socket
++                        .send(axum::extract::ws::Message::Text(
++                            String::from_utf8_lossy(&chunk).into_owned(),
++                        ))
++                        .await
++                        .is_err()
++                    {
++                        return;
++                    }
++                }
++                let _ = socket.close().await;
++            }));
++        }
++        return Ok(Response::builder()
++            .status(StatusCode::OK)
++            .header("Content-Type", "text/plain; charset=utf-8")
++            .body(Body::from_stream(stream))
++            .map_err(|e| Error::Internal(e.to_string()))?);
++    }
++    let logs = {
++        match get_container_logs(&pod, &container_name, &query).await {
++            Ok(logs) => logs,
++            Err(e) => {
++                info!("Failed to get real container logs, using fallback: {}", e);
++                // Fallback to synthetic logs if container runtime is not available
++                generate_pod_logs(&pod, &container_name, &query)
++            }
+         }
+     };
+ 
+@@ -615,6 +696,34 @@ pub async fn exec(
+     use bollard::Docker;
+     use futures::StreamExt;
+ 
++    if let Some(runner) = rusternetes_kubelet::backend::systemd::configured()
++        .map_err(|e| Error::Internal(e.to_string()))?
++    {
++        let result = runner
++            .pod_exec(
++                pod.metadata.uid.clone(),
++                container_name.clone(),
++                query.command.clone(),
++            )
++            .await
++            .map_err(|e| Error::Internal(e.to_string()))?;
++        let mut output = Vec::new();
++        if query.stdout {
++            output.extend(result.stdout);
++        }
++        if query.stderr {
++            output.extend(result.stderr);
++        }
++        return Ok(Response::builder()
++            .status(if result.exit_code == 0 {
++                StatusCode::OK
++            } else {
++                StatusCode::INTERNAL_SERVER_ERROR
++            })
++            .header("Content-Type", "text/plain")
++            .body(Body::from(output))
++            .unwrap());
++    }
+     let docker = Docker::connect_with_local_defaults()
+         .map_err(|e| Error::Internal(format!("Docker: {}", e)))?;
+ 
+@@ -868,6 +977,7 @@ pub async fn attach(
+             namespace, name
+         );
+         Ok(ws
++            .protocols(["v5.channel.k8s.io", "v4.channel.k8s.io", "channel.k8s.io"])
+             .on_upgrade(move |socket| {
+                 streaming::handle_attach_websocket(
+                     socket,
+diff --git a/crates/api-server/src/spdy_handlers.rs b/crates/api-server/src/spdy_handlers.rs
+index 21ba692..0e9c28f 100644
+--- a/crates/api-server/src/spdy_handlers.rs
++++ b/crates/api-server/src/spdy_handlers.rs
+@@ -45,6 +45,46 @@ pub async fn handle_spdy_exec(
+         pod.metadata.name, container_name, command, stdin, stdout, stderr, tty
+     );
+ 
++    match rusternetes_kubelet::backend::systemd::configured() {
++        Ok(Some(runner)) => {
++            if stdin || tty {
++                let _ = spdy
++                    .write_error("interactive systemd exec requires WebSocket")
++                    .await;
++            } else {
++                match runner
++                    .pod_exec(pod.metadata.uid, container_name, command)
++                    .await
++                {
++                    Ok(result) => {
++                        if stdout {
++                            let _ = spdy.write_channel(SpdyChannel::Stdout, result.stdout).await;
++                        }
++                        if stderr {
++                            let _ = spdy.write_channel(SpdyChannel::Stderr, result.stderr).await;
++                        }
++                        if result.exit_code != 0 {
++                            let status =
++                                crate::streaming::systemd_exec_status(Some(result.exit_code), "");
++                            let _ = spdy
++                                .write_channel(SpdyChannel::Error, status[1..].to_vec())
++                                .await;
++                        }
++                    }
++                    Err(e) => {
++                        let _ = spdy.write_error(&e.to_string()).await;
++                    }
++                }
++            }
++            let _ = spdy.close().await;
++            return;
++        }
++        Err(e) => {
++            let _ = spdy.write_error(&e.to_string()).await;
++            return;
++        }
++        Ok(None) => {}
++    }
+     let container_id = format!("{}_{}", pod.metadata.name, container_name);
+ 
+     debug!("Direct Docker exec for container: {}", container_id);
+diff --git a/crates/api-server/src/streaming.rs b/crates/api-server/src/streaming.rs
+index fbf708a..e4bdfee 100644
+--- a/crates/api-server/src/streaming.rs
++++ b/crates/api-server/src/streaming.rs
+@@ -33,6 +33,21 @@ pub async fn handle_ws_exec(
+     _stderr: bool,
+     tty: bool,
+ ) {
++    if let Some(runner) = rusternetes_kubelet::backend::systemd::configured().transpose() {
++        systemd_remotecommand(
++            socket,
++            runner,
++            pod.metadata.uid,
++            container_name,
++            Some(command),
++            stdin,
++            _stdout,
++            _stderr,
++            tty,
++        )
++        .await;
++        return;
++    }
+     let container_id = format!("{}_{}", pod.metadata.name, container_name);
+ 
+     debug!("WS exec direct Docker for container: {}", container_id);
+@@ -265,6 +280,130 @@ pub async fn handle_ws_exec(
+     debug!("WS exec completed for {}", container_id);
+ }
+ 
++pub(crate) fn systemd_exec_status(exit: Option<i32>, message: &str) -> Vec<u8> {
++    let status = match exit {
++        Some(0) => serde_json::json!({"kind":"Status","apiVersion":"v1","status":"Success"}),
++        Some(code) => serde_json::json!({"kind":"Status","apiVersion":"v1","status":"Failure",
++            "reason":"NonZeroExitCode","message":format!("command exited with code {code}"),
++            "details":{"causes":[{"reason":"ExitCode","message":code.to_string()}]}}),
++        None => {
++            serde_json::json!({"kind":"Status","apiVersion":"v1","status":"Failure","reason":"InternalError","message":message})
++        }
++    };
++    let mut data = vec![3];
++    data.extend(status.to_string().as_bytes());
++    data
++}
++
++fn systemd_exec_close() -> Message {
++    Message::Close(Some(axum::extract::ws::CloseFrame {
++        code: 1000,
++        reason: "".into(),
++    }))
++}
++
++#[allow(clippy::too_many_arguments)]
++async fn systemd_remotecommand(
++    mut socket: WebSocket,
++    runner: anyhow::Result<std::sync::Arc<rusternetes_kubelet::backend::systemd::SystemdBackend>>,
++    uid: String,
++    container: String,
++    command: Option<Vec<String>>,
++    stdin: bool,
++    stdout: bool,
++    stderr: bool,
++    tty: bool,
++) {
++    let stream = match runner {
++        Ok(runner) => runner.pod_stream(uid, container, command, tty, stdin).await,
++        Err(e) => Err(e),
++    };
++    match stream {
++        Ok(stream) => {
++            let _ = systemd_exec_websocket(socket, stream, stdout, stderr).await;
++        }
++        Err(error) => {
++            let _ = socket
++                .send(Message::Binary(systemd_exec_status(
++                    None,
++                    &error.to_string(),
++                )))
++                .await;
++            let _ = socket.send(systemd_exec_close()).await;
++        }
++    }
++}
++
++async fn systemd_exec_websocket(
++    socket: WebSocket,
++    stream: tokio::net::UnixStream,
++    stdout: bool,
++    stderr: bool,
++) -> anyhow::Result<()> {
++    use tokio::io::{AsyncReadExt, AsyncWriteExt};
++    let (mut output, mut input) = stream.into_split();
++    let (mut sender, mut receiver) = socket.split();
++    let receive = async {
++        while let Some(frame) = receiver.next().await {
++            match frame? {
++                Message::Binary(data) if !data.is_empty() => {
++                    let (channel, payload) = match data.split_first().unwrap() {
++                        (0, data) => (0, data.to_vec()),
++                        (255, [0]) => (0, Vec::new()),
++                        (4, data) => {
++                            #[derive(serde::Deserialize)]
++                            #[serde(rename_all = "PascalCase")]
++                            struct Size {
++                                width: u16,
++                                height: u16,
++                            }
++                            let size: Size = serde_json::from_slice(data)?;
++                            (
++                                4,
++                                [size.width.to_be_bytes(), size.height.to_be_bytes()].concat(),
++                            )
++                        }
++                        _ => continue,
++                    };
++                    if payload.len() > 1024 * 1024 {
++                        anyhow::bail!("input frame too large")
++                    }
++                    input.write_u8(channel).await?;
++                    input.write_u32(payload.len() as u32).await?;
++                    input.write_all(&payload).await?;
++                }
++                Message::Close(_) => break,
++                _ => {}
++            }
++        }
++        Ok::<_, anyhow::Error>(())
++    };
++    let transmit = async {
++        loop {
++            let channel = output.read_u8().await?;
++            let length = output.read_u32().await? as usize;
++            anyhow::ensure!(length <= 1024 * 1024, "invalid runner frame");
++            let mut data = vec![0; length];
++            output.read_exact(&mut data).await?;
++            if channel == 3 {
++                let code = i32::from_be_bytes(data.as_slice().try_into()?);
++                sender
++                    .send(Message::Binary(systemd_exec_status(Some(code), "")))
++                    .await?;
++                sender.send(systemd_exec_close()).await?;
++                break;
++            }
++            if (channel == 1 && stdout) || (channel == 2 && stderr) {
++                let mut frame = vec![channel];
++                frame.extend(data);
++                sender.send(Message::Binary(frame)).await?;
++            }
++        }
++        Ok::<_, anyhow::Error>(())
++    };
++    tokio::select! { r=receive=>r, r=transmit=>r }
++}
++
+ /// Handle WebSocket attach
+ pub async fn handle_ws_attach(
+     mut socket: WebSocket,
+@@ -275,6 +414,21 @@ pub async fn handle_ws_attach(
+     _stderr: bool,
+     _tty: bool,
+ ) {
++    if let Some(runner) = rusternetes_kubelet::backend::systemd::configured().transpose() {
++        systemd_remotecommand(
++            socket,
++            runner,
++            pod.metadata.uid,
++            container_name,
++            None,
++            _stdin,
++            _stdout,
++            _stderr,
++            _tty,
++        )
++        .await;
++        return;
++    }
+     info!(
+         "WS attach: pod={}, container={}",
+         pod.metadata.name, container_name
+diff --git a/crates/kube-proxy/src/iptables.rs b/crates/kube-proxy/src/iptables.rs
+index aa47d26..02795a6 100644
+--- a/crates/kube-proxy/src/iptables.rs
++++ b/crates/kube-proxy/src/iptables.rs
+@@ -7,6 +7,9 @@ use tracing::{debug, error, info, warn};
+ /// We must match the backend that the container runtime uses, otherwise DNAT rules
+ /// won't apply to container traffic.
+ fn detect_iptables_cmd() -> &'static str {
++    if std::env::var("RUSTERNETES_RUNTIME").as_deref() == Ok("systemd") {
++        return "/usr/sbin/iptables";
++    }
+     // Try `iptables` first (nftables backend, used by Docker Desktop)
+     if let Ok(output) = Command::new("/usr/sbin/iptables")
+         .args(["-t", "nat", "-L", "PREROUTING", "-n"])
+@@ -28,6 +31,19 @@ fn detect_iptables_cmd() -> &'static str {
+ /// Works with both Docker (172.18.0.0/16 on br-xxx) and Podman (10.89.0.0/24 on podman1).
+ /// Returns (interface_name, cidr) if found.
+ fn detect_bridge_network() -> Option<(String, String)> {
++    if std::env::var("RUSTERNETES_RUNTIME").as_deref() == Ok("systemd") {
++        // The CNI bridge first appears when the runtime creates a Pod.
++        let config: serde_json::Value =
++            serde_json::from_reader(std::fs::File::open("/etc/systemd-runner/bridge.json").ok()?)
++                .ok()?;
++        return Some((
++            config["bridge"].as_str()?.to_owned(),
++            config
++                .pointer("/ipam/ranges/0/0/subnet")?
++                .as_str()?
++                .to_owned(),
++        ));
++    }
+     let output = Command::new("ip").args(["route", "show"]).output().ok()?;
+     let stdout = String::from_utf8_lossy(&output.stdout);
+ 
+@@ -318,7 +334,12 @@ impl IptablesManager {
+                 "MASQUERADE",
+             ])
+             .output();
+-        if nodeport_masq_check.map_or(true, |o| !o.status.success()) {
++        // The embedded runtime also serves the host's own resolver. Rewriting
++        // arbitrary LOCAL traffic breaks 127.0.0.53 replies. The DNAT-only
++        // rule below already covers connections to a local NodePort.
++        if std::env::var("RUSTERNETES_RUNTIME").as_deref() != Ok("systemd")
++            && nodeport_masq_check.map_or(true, |o| !o.status.success())
++        {
+             let output = Command::new(&self.iptables_cmd)
+                 .args([
+                     "-t",
+diff --git a/crates/kubelet/Cargo.toml b/crates/kubelet/Cargo.toml
+index 2b4961e..bfb6f2b 100644
+--- a/crates/kubelet/Cargo.toml
++++ b/crates/kubelet/Cargo.toml
+@@ -20,11 +20,14 @@ redis = ["rusternetes-storage/redis"]
+ redb = ["rusternetes-storage/redb"]
+ 
+ [dependencies]
++systemd-runner = { path = "../../../systemd-runner-runtime" }
++uuid.workspace = true
+ rusternetes-common = { path = "../common" }
+ rusternetes-storage = { path = "../storage" }
+ tokio.workspace = true
+ serde.workspace = true
+ serde_json.workspace = true
++base64.workspace = true
+ serde_yaml = "0.9"
+ anyhow.workspace = true
+ tracing.workspace = true
+@@ -32,6 +35,7 @@ tracing-subscriber.workspace = true
+ clap.workspace = true
+ futures.workspace = true
+ async-trait.workspace = true
++async-stream = "0.3"
+ bollard.workspace = true
+ chrono.workspace = true
+ axum.workspace = true
+diff --git a/crates/kubelet/src/backend/logfile.rs b/crates/kubelet/src/backend/logfile.rs
+new file mode 100644
+index 0000000..33fe63e
+--- /dev/null
++++ b/crates/kubelet/src/backend/logfile.rs
+@@ -0,0 +1,83 @@
++//! Read CRI log records, including live writes to the selected attempt.
++use anyhow::{Context, Result};
++use chrono::DateTime;
++use futures::{stream::BoxStream, StreamExt};
++use std::{collections::VecDeque, io::SeekFrom, sync::Arc, time::Duration};
++use systemd_runner::{Runtime, State};
++use tokio::io::{AsyncBufReadExt, AsyncSeekExt, BufReader};
++
++#[derive(Default)]
++pub struct PodLogOptions {
++    pub previous_id: Option<String>,
++    pub follow: bool,
++    pub tail: Option<usize>,
++    pub since: Option<i64>,
++    pub timestamps: bool,
++    pub limit: Option<usize>,
++}
++
++pub(super) async fn read(
++    rt: Arc<Runtime>,
++    id: String,
++    path: std::path::PathBuf,
++    o: PodLogOptions,
++) -> Result<BoxStream<'static, Result<Vec<u8>>>> {
++    let mut file = BufReader::new(tokio::fs::File::open(path).await?);
++    if let Some(tail) = o.tail {
++        if tail == 0 {
++            file.seek(SeekFrom::End(0)).await?;
++        } else {
++            let (mut pos, mut starts, mut line) = (0u64, VecDeque::new(), Vec::new());
++            loop {
++                line.clear();
++                let size = file.read_until(b'\n', &mut line).await?;
++                if size == 0 {
++                    break;
++                }
++                starts.push_back(pos);
++                if starts.len() > tail {
++                    starts.pop_front();
++                }
++                pos += size as u64;
++            }
++            file.seek(SeekFrom::Start(starts.front().copied().unwrap_or(pos)))
++                .await?;
++        }
++    }
++    Ok(async_stream::try_stream! {
++        let mut pending=Vec::new();
++        let mut remaining=o.limit.unwrap_or(usize::MAX);
++        let mut follow=o.follow && o.previous_id.is_none();
++        while remaining>0 {
++            let size=file.read_until(b'\n', &mut pending).await?;
++            if size==0 {
++                if !follow {break}
++                let rt=rt.clone();
++                let id=id.clone();
++                follow=tokio::task::spawn_blocking(move || -> Result<bool> {
++                    Ok(rt.container_status(&id)?.is_some_and(|c| c.state==State::Running))
++                }).await??;
++                // Read once more after exit to drain the broker's final append.
++                if follow {tokio::time::sleep(Duration::from_millis(300)).await}
++                continue
++            }
++            if !pending.ends_with(b"\n") {continue}
++            let mut fields=pending[..pending.len()-1].splitn(4,|c| *c==b' ');
++            let (Some(ts),Some(_),Some(tag),Some(msg))=(fields.next(),fields.next(),fields.next(),fields.next()) else { pending.clear(); continue };
++            let keep=match o.since {
++                Some(min)=>DateTime::parse_from_rfc3339(std::str::from_utf8(ts)?).context("invalid CRI log timestamp")?.timestamp()>=min,
++                None=>true,
++            };
++            if keep {
++                let mut out=Vec::new();
++                if o.timestamps { out.extend_from_slice(ts); out.push(b' '); }
++                out.extend_from_slice(msg);
++                if tag==b"F" {out.push(b'\n')}
++                out.truncate(remaining);
++                remaining-=out.len();
++                if !out.is_empty() {yield out;}
++            }
++            pending.clear();
++        }
++    }.boxed())
++}
+diff --git a/crates/kubelet/src/backend/mod.rs b/crates/kubelet/src/backend/mod.rs
+index bef9b3c..75fe75a 100644
+--- a/crates/kubelet/src/backend/mod.rs
++++ b/crates/kubelet/src/backend/mod.rs
+@@ -6,8 +6,12 @@
+ //! are one implementation, [`DockerBackend`].
+ 
+ mod docker;
++mod logfile;
++pub use logfile::PodLogOptions;
+ #[cfg(test)]
+ pub(crate) mod fake;
++pub(crate) mod registry;
++pub mod systemd;
+ mod types;
+ 
+ pub use docker::DockerBackend;
+@@ -22,6 +26,21 @@ use async_trait::async_trait;
+ /// message, since the kubelet matches on a few of them (e.g. name conflicts).
+ #[async_trait]
+ pub trait ContainerBackend: Send + Sync {
++    /// Backends that own Pod networking may prepare the sandbox directly.
++    fn manages_sandboxes(&self) -> bool {
++        false
++    }
++
++    async fn prepare_sandbox(
++        &self,
++        _pod: &rusternetes_common::resources::Pod,
++        _dns: &str,
++        _domain: &str,
++        _network: &str,
++    ) -> Result<String> {
++        anyhow::bail!("this backend does not manage Pod sandboxes")
++    }
++
+     /// A human-readable identity of the runtime, e.g. `"Podman Engine"`.
+     async fn version_identity(&self) -> Result<String>;
+ 
+@@ -29,6 +48,13 @@ pub trait ContainerBackend: Send + Sync {
+ 
+     /// Pull an image, yielding progress messages.
+     fn pull_image<'a>(&'a self, image: &'a str) -> BackendStream<'a, PullProgress>;
++    fn pull_scoped<'a>(
++        &'a self,
++        image: &'a str,
++        _credentials: Vec<RegistryCredential>,
++    ) -> BackendStream<'a, PullProgress> {
++        self.pull_image(image)
++    }
+ 
+     /// Create a container named `name`; returns its ID.
+     async fn create_container(&self, name: &str, config: ContainerConfig) -> Result<String>;
+diff --git a/crates/kubelet/src/backend/registry.rs b/crates/kubelet/src/backend/registry.rs
+new file mode 100644
+index 0000000..6eccaf7
+--- /dev/null
++++ b/crates/kubelet/src/backend/registry.rs
+@@ -0,0 +1,198 @@
++//! Resolve registry credentials only within the Pod's namespace.
++use super::RegistryCredential;
++use anyhow::{Context, Result};
++use base64::{engine::general_purpose::STANDARD, Engine as _};
++use rusternetes_common::resources::{Pod, Secret, ServiceAccount};
++use rusternetes_storage::{build_key, Storage, StorageBackend};
++use serde::Deserialize;
++use std::collections::BTreeMap;
++
++#[derive(Deserialize)]
++struct Entry {
++    username: Option<String>,
++    password: Option<String>,
++    auth: Option<String>,
++}
++
++fn matches_registry(key: &str, image: &str) -> bool {
++    let key = key
++        .strip_prefix("https://")
++        .or_else(|| key.strip_prefix("http://"))
++        .unwrap_or(key)
++        .trim_end_matches('/');
++    let (host, scope) = key.split_once('/').unwrap_or((key, ""));
++    let host = match host {
++        "index.docker.io" | "registry-1.docker.io" => "docker.io",
++        host => host,
++    };
++    let scope = if host == "docker.io" && scope == "v1" {
++        ""
++    } else {
++        scope
++    };
++    let (registry, repository) = image.split_once('/').unwrap_or(("docker.io", image));
++    host == registry
++        && (scope.is_empty()
++            || repository
++                .strip_prefix(scope)
++                .is_some_and(|tail| tail.is_empty() || tail.starts_with(['/', ':', '@'])))
++}
++
++fn from_secret(secret: Secret, image: &str) -> Result<Vec<RegistryCredential>> {
++    let legacy = secret.secret_type.as_deref() == Some("kubernetes.io/dockercfg");
++    if !legacy && secret.secret_type.as_deref() != Some("kubernetes.io/dockerconfigjson") {
++        return Ok(vec![]);
++    }
++    let field = if legacy {
++        ".dockercfg"
++    } else {
++        ".dockerconfigjson"
++    };
++    let data = secret
++        .data
++        .as_ref()
++        .and_then(|d| d.get(field))
++        .map(Vec::as_slice)
++        .or_else(|| {
++            secret
++                .string_data
++                .as_ref()?
++                .get(field)
++                .map(String::as_bytes)
++        })
++        .context("registry Secret has no Docker config")?;
++    let mut config: serde_json::Value = serde_json::from_slice(data)
++        .map_err(|_| anyhow::anyhow!("invalid registry Secret JSON"))?;
++    let entries: BTreeMap<String, Entry> = serde_json::from_value(if legacy {
++        config
++    } else {
++        config
++            .get_mut("auths")
++            .context("registry Secret has no auths")?
++            .take()
++    })
++    .map_err(|_| anyhow::anyhow!("invalid registry credentials"))?;
++    let mut matched: Vec<_> = entries
++        .into_iter()
++        .filter(|(k, _)| matches_registry(k, image))
++        .collect();
++    matched.sort_by_key(|(k, _)| std::cmp::Reverse(k.len()));
++    let mut result = Vec::new();
++    for (key, entry) in matched {
++        let (username, password) = match (entry.username, entry.password, entry.auth) {
++            (Some(u), Some(p), _) => (u, p),
++            (_, _, Some(auth)) => {
++                let bytes = STANDARD
++                    .decode(auth)
++                    .context("invalid registry credential encoding")?;
++                let value =
++                    std::str::from_utf8(&bytes).context("invalid registry credential text")?;
++                let (u, p) = value
++                    .split_once(':')
++                    .context("incomplete registry credentials")?;
++                (u.to_owned(), p.to_owned())
++            }
++            _ => continue,
++        };
++        result.push(RegistryCredential {
++            key: format!(
++                "{}/{}/{}/{}",
++                secret.metadata.namespace.as_deref().unwrap_or("default"),
++                secret.metadata.uid,
++                secret.metadata.resource_version.as_deref().unwrap_or(""),
++                key
++            ),
++            username,
++            password,
++        });
++    }
++    Ok(result)
++}
++
++fn local_name(name: &str) -> bool {
++    !name.is_empty()
++        && name.len() <= 253
++        && name.split('.').all(|s| {
++            !s.is_empty()
++                && s.len() <= 63
++                && !s.starts_with('-')
++                && !s.ends_with('-')
++                && s.bytes()
++                    .all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'-')
++        })
++}
++
++pub(crate) async fn credentials(
++    storage: &StorageBackend,
++    pod: &Pod,
++    image: &str,
++) -> Result<Vec<RegistryCredential>> {
++    let spec = pod.spec.as_ref().context("missing Pod spec")?;
++    let ns = pod.metadata.namespace.as_deref().unwrap_or("default");
++    anyhow::ensure!(local_name(ns), "invalid Pod namespace");
++    let mut refs: Vec<String> = spec
++        .image_pull_secrets
++        .iter()
++        .flatten()
++        .map(|r| r.name.clone())
++        .collect();
++    if refs.is_empty() {
++        let name = spec.service_account_name.as_deref().unwrap_or("default");
++        anyhow::ensure!(local_name(name), "invalid service account name");
++        let key = build_key("serviceaccounts", Some(ns), name);
++        match storage.get::<ServiceAccount>(&key).await {
++            Ok(account) => {
++                refs = account
++                    .image_pull_secrets
++                    .into_iter()
++                    .flatten()
++                    .map(|r| r.name)
++                    .collect()
++            }
++            Err(rusternetes_common::Error::NotFound(_)) => {}
++            Err(e) => return Err(e.into()),
++        }
++    }
++    let mut result = Vec::new();
++    for name in refs {
++        anyhow::ensure!(local_name(&name), "invalid imagePullSecret name");
++        let key = build_key("secrets", Some(ns), &name);
++        let secret: Secret = match storage.get(&key).await {
++            Ok(s) => s,
++            Err(rusternetes_common::Error::NotFound(_)) => continue,
++            Err(e) => return Err(e.into()),
++        };
++        result.extend(from_secret(secret, image)?);
++    }
++    Ok(result)
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    #[test]
++    fn registry_scope_and_credentials() {
++        assert!(matches_registry(
++            "https://index.docker.io/v1/",
++            "docker.io/library/busybox"
++        ));
++        assert!(matches_registry(
++            "local:5000/team",
++            "local:5000/team/repo@sha256:abc"
++        ));
++        assert!(!matches_registry(
++            "local:5000/team",
++            "local:5000/team2/repo"
++        ));
++        assert!(!matches_registry("local:5000", "other:5000/team/repo"));
++        let mut s = Secret::new("auth", "team");
++        s.secret_type = Some("kubernetes.io/dockerconfigjson".into());
++        s.data=Some(std::collections::HashMap::from([(".dockerconfigjson".into(),br#"{"auths":{"local:5000":{"auth":"dTpwOmM="},"other:5000":{"username":"wrong","password":"unused"}}}"#.to_vec())]));
++        let credentials = from_secret(s, "local:5000/team").unwrap();
++        assert_eq!(credentials.len(), 1);
++        assert_eq!(
++            (&*credentials[0].username, &*credentials[0].password),
++            ("u", "p:c")
++        );
++    }
++}
+diff --git a/crates/kubelet/src/backend/systemd.rs b/crates/kubelet/src/backend/systemd.rs
+new file mode 100644
+index 0000000..f46a728
+--- /dev/null
++++ b/crates/kubelet/src/backend/systemd.rs
+@@ -0,0 +1,697 @@
++//! Single-node adapter for the systemd-runner OCI runtime.
++use super::*;
++use anyhow::{anyhow, bail, ensure, Context};
++use chrono::{DateTime, Utc};
++use futures::{stream, StreamExt};
++use rusternetes_common::resources::Pod;
++use std::{
++    collections::HashMap,
++    path::PathBuf,
++    sync::{Arc, Mutex, OnceLock},
++    time::{Duration, Instant},
++};
++use systemd_runner as runner;
++use uuid::Uuid;
++
++type PullResult = Option<std::result::Result<(), String>>;
++type Pulls = Arc<Mutex<HashMap<String, tokio::sync::watch::Receiver<PullResult>>>>;
++
++pub struct SystemdBackend {
++    pulls: Pulls,
++    runtime: Arc<runner::Runtime>,
++    execs: Mutex<HashMap<String, (String, Vec<String>, Option<i64>, Instant)>>,
++}
++
++pub fn configured() -> Result<Option<Arc<SystemdBackend>>> {
++    if std::env::var("RUSTERNETES_RUNTIME").as_deref() != Ok("systemd") {
++        return Ok(None);
++    }
++    static BACKEND: OnceLock<Arc<SystemdBackend>> = OnceLock::new();
++    if let Some(backend) = BACKEND.get() {
++        return Ok(Some(backend.clone()));
++    }
++    let runtime = runner::Runtime::open(runner::Config::default())?;
++    Ok(Some(
++        BACKEND
++            .get_or_init(|| {
++                Arc::new(SystemdBackend {
++                    runtime: Arc::new(runtime),
++                    pulls: Default::default(),
++                    execs: Mutex::new(HashMap::new()),
++                })
++            })
++            .clone(),
++    ))
++}
++
++enum Object {
++    Sandbox(runner::Sandbox),
++    Container(runner::Container),
++}
++
++impl Object {
++    fn id(&self) -> &str {
++        match self {
++            Self::Sandbox(s) => &s.spec.id,
++            Self::Container(c) => &c.spec.id,
++        }
++    }
++    fn alias(&self) -> String {
++        match self {
++            Self::Sandbox(s) => format!("{}_pause", s.spec.name),
++            Self::Container(c) => c
++                .spec
++                .labels
++                .get("rusternetes.name")
++                .cloned()
++                .unwrap_or_default(),
++        }
++    }
++    fn state(&self) -> runner::State {
++        match self {
++            Self::Container(c) => c.state,
++            Self::Sandbox(s) if s.ready => runner::State::Running,
++            Self::Sandbox(_) => runner::State::Exited,
++        }
++    }
++    fn created(&self) -> i64 {
++        match self {
++            Self::Sandbox(s) => s.created_at,
++            Self::Container(c) => c.created_at,
++        }
++    }
++    fn refresh(self, rt: &runner::Runtime) -> Result<Option<Self>> {
++        match self {
++            Self::Container(c) => Ok(rt.container_status(&c.spec.id)?.map(Self::Container)),
++            sandbox => Ok(Some(sandbox)),
++        }
++    }
++    fn summary(&self) -> ContainerSummary {
++        ContainerSummary {
++            id: Some(self.id().into()),
++            names: Some(vec![format!("/{}", self.alias())]),
++            image: match self {
++                Self::Container(c) => Some(c.spec.image.clone()),
++                Self::Sandbox(_) => None,
++            },
++            state: Some(format!("{:?}", self.state()).to_lowercase()),
++            created: Some(self.created() / 1_000_000_000),
++            host_config: match self {
++                Self::Container(c) => Some(InspectHostConfig {
++                    network_mode: Some(format!("container:{}", c.spec.sandbox_id)),
++                }),
++                _ => None,
++            },
++        }
++    }
++}
++
++fn objects(rt: &runner::Runtime) -> Result<Vec<Object>> {
++    Ok(rt
++        .sandboxes()?
++        .into_iter()
++        .filter(|s| s.spec.labels.contains_key("rusternetes.name"))
++        .map(Object::Sandbox)
++        .chain(
++            rt.container_records()?
++                .into_iter()
++                .filter(|c| c.spec.labels.contains_key("rusternetes.name"))
++                .map(Object::Container),
++        )
++        .collect())
++}
++fn lookup(rt: &runner::Runtime, key: &str) -> Result<Object> {
++    let mut matches = objects(rt)?
++        .into_iter()
++        .filter(|o| o.id() == key || o.alias() == key);
++    let obj = matches
++        .next()
++        .with_context(|| format!("container {key} does not exist"))?;
++    ensure!(matches.next().is_none(), "ambiguous container alias {key}");
++    Ok(obj)
++}
++fn pod_container(rt: &runner::Runtime, uid: &str, name: &str) -> Result<runner::Container> {
++    rt.container_records()?
++        .into_iter()
++        .filter(|c| {
++            c.spec.sandbox_id == uid
++                && c.spec.name == name
++                && c.spec.labels.contains_key("rusternetes.name")
++        })
++        .max_by_key(|c| c.created_at)
++        .context("Pod container does not exist")
++}
++fn timestamp(ns: i64) -> Option<String> {
++    (ns > 0).then(|| DateTime::<Utc>::from_timestamp_nanos(ns).to_rfc3339())
++}
++impl SystemdBackend {
++    async fn work<T: Send + 'static>(
++        &self,
++        f: impl FnOnce(&runner::Runtime) -> Result<T> + Send + 'static,
++    ) -> Result<T> {
++        let rt = self.runtime.clone();
++        tokio::task::spawn_blocking(move || f(&rt)).await?
++    }
++    pub async fn pod_exec(
++        &self,
++        uid: String,
++        name: String,
++        argv: Vec<String>,
++    ) -> Result<runner::ExecOutput> {
++        self.work(move |r| {
++            let c = pod_container(r, &uid, &name)?;
++            r.exec_sync(&c.spec.id, &argv, Duration::from_secs(60))
++        })
++        .await
++    }
++    pub async fn pod_stream(
++        &self,
++        uid: String,
++        name: String,
++        argv: Option<Vec<String>>,
++        tty: bool,
++        stdin: bool,
++    ) -> Result<tokio::net::UnixStream> {
++        let stream = self
++            .work(move |r| {
++                let c = pod_container(r, &uid, &name)?;
++                match argv {
++                    Some(argv) => r.exec_stream(&c.spec.id, &argv, tty, stdin),
++                    None => r.attach_stream(&c.spec.id, tty, stdin),
++                }
++            })
++            .await?;
++        stream.set_nonblocking(true)?;
++        Ok(tokio::net::UnixStream::from_std(stream)?)
++    }
++    pub async fn pod_log_stream(
++        &self,
++        uid: String,
++        name: String,
++        options: PodLogOptions,
++    ) -> Result<futures::stream::BoxStream<'static, Result<Vec<u8>>>> {
++        let previous = options.previous_id.clone();
++        let (id, path) = self
++            .work(move |rt| {
++                if let Some(raw) = previous {
++                    let id = Uuid::parse_str(
++                        raw.strip_prefix("systemd://")
++                            .context("previous attempt belongs to another runtime")?,
++                    )?
++                    .to_string();
++                    ensure!(
++                        std::path::Path::new(&name).file_name() == Some(name.as_ref()),
++                        "invalid container name"
++                    );
++                    let pod = rt
++                        .sandbox_status(&uid)?
++                        .context("Pod sandbox does not exist")?;
++                    ensure!(
++                        pod.spec.labels.contains_key("rusternetes.name"),
++                        "unknown Pod sandbox"
++                    );
++                    let path = pod.spec.log_directory.join(name).join(format!("{id}.log"));
++                    Ok((id, path))
++                } else {
++                    let c = pod_container(rt, &uid, &name)?;
++                    Ok((c.spec.id, c.spec.log_path))
++                }
++            })
++            .await?;
++        super::logfile::read(self.runtime.clone(), id, path, options).await
++    }
++}
++
++#[async_trait]
++impl ContainerBackend for SystemdBackend {
++    fn manages_sandboxes(&self) -> bool {
++        true
++    }
++    async fn prepare_sandbox(
++        &self,
++        pod: &Pod,
++        dns: &str,
++        domain: &str,
++        network: &str,
++    ) -> Result<String> {
++        let spec = pod.spec.as_ref().context("missing Pod spec")?;
++        ensure!(
++            !spec.host_network.unwrap_or(false)
++                && !spec.host_pid.unwrap_or(false)
++                && !spec.host_ipc.unwrap_or(false)
++                && !spec.share_process_namespace.unwrap_or(false),
++            "the systemd backend supports isolated Pod network and IPC namespaces"
++        );
++        ensure!(
++            spec.dns_config.is_none()
++                && matches!(
++                    spec.dns_policy.as_deref(),
++                    None | Some("ClusterFirst" | "Default")
++                ),
++            "custom Pod DNS configuration unsupported"
++        );
++        let namespace = pod
++            .metadata
++            .namespace
++            .as_deref()
++            .unwrap_or("default")
++            .to_owned();
++        let uid = pod.metadata.uid.clone();
++        let name = pod.metadata.name.clone();
++        let config = runner::SandboxSpec {
++            id: uid.clone(),
++            uid: uid.clone(),
++            name: name.clone(),
++            hostname: spec.hostname.clone().unwrap_or_else(|| name.clone()),
++            namespace: namespace.clone(),
++            dns: if spec.dns_policy.as_deref() == Some("Default") {
++                vec![]
++            } else {
++                vec![
++                    format!("nameserver {dns}"),
++                    format!("search {namespace}.svc.{domain} svc.{domain} {domain}"),
++                    "options ndots:5".into(),
++                ]
++            },
++            log_directory: PathBuf::from("/var/log/pods").join(format!("{namespace}_{name}_{uid}")),
++            labels: HashMap::from([
++                ("rusternetes.name".into(), name),
++                ("rusternetes.network".into(), network.into()),
++            ]),
++            runtime_handler: "systemd".into(),
++            ..Default::default()
++        };
++        self.work(move |r| {
++            ensure!(
++                !r.sandboxes()?
++                    .iter()
++                    .any(|s| s.spec.labels.contains_key("rusternetes.name")
++                        && s.spec.name == config.name
++                        && s.spec.id != config.id),
++                "another sandbox already owns the Pod name"
++            );
++            r.sandbox(config)?.ip.context("sandbox has no IP")
++        })
++        .await
++    }
++    async fn version_identity(&self) -> Result<String> {
++        Ok("systemd-runner".into())
++    }
++    async fn inspect_image(&self, image: &str) -> Result<ImageInspect> {
++        let image = image.to_string();
++        self.work(move |r| {
++            let i = r.image_status(&image)?.context("image not found")?;
++            Ok(ImageInspect {
++                id: Some(i.id),
++                config: Some(ImageConfig {
++                    user: i.uid.map(|id| id.to_string()),
++                    ..Default::default()
++                }),
++            })
++        })
++        .await
++    }
++    fn pull_image<'a>(&'a self, image: &'a str) -> BackendStream<'a, PullProgress> {
++        self.pull_scoped(image, Vec::new())
++    }
++    fn pull_scoped<'a>(
++        &'a self,
++        image: &'a str,
++        credentials: Vec<RegistryCredential>,
++    ) -> BackendStream<'a, PullProgress> {
++        let image = image.to_string();
++        stream::once(async move {
++            // A kubelet sync may time out before an OCI layer finishes. Keep a
++            // single in-flight download for subsequent syncs and sibling Pods.
++            let mut rx = {
++                let mut pulls = self.pulls.lock().unwrap();
++                let key = std::iter::once(image.as_str())
++                    .chain(credentials.iter().map(|c| c.key.as_str()))
++                    .collect::<Vec<_>>()
++                    .join("\0");
++                if let Some(existing) = pulls.get(&key) {
++                    existing.clone()
++                } else {
++                    let (tx, rx) = tokio::sync::watch::channel(None);
++                    pulls.insert(key.clone(), rx.clone());
++                    let runtime = self.runtime.clone();
++                    let pending = self.pulls.clone();
++                    tokio::task::spawn_blocking(move || {
++                        let result = if credentials.is_empty() {
++                            runtime
++                                .pull(&image, None)
++                                .map(|_| ())
++                                .map_err(|e| format!("{e:#}"))
++                        } else {
++                            let success = credentials.into_iter().any(|c| {
++                                let auth = runner::Auth {
++                                    username: c.username,
++                                    password: c.password,
++                                };
++                                runtime.pull(&image, Some(&auth)).is_ok()
++                            });
++                            if success {
++                                Ok(())
++                            } else {
++                                Err("image pull failed with the Pod's registry credentials"
++                                    .to_owned())
++                            }
++                        };
++                        let mut pulls = pending.lock().unwrap();
++                        tx.send_replace(Some(result));
++                        pulls.remove(&key);
++                    });
++                    rx
++                }
++            };
++            rx.wait_for(Option::is_some)
++                .await?
++                .as_ref()
++                .unwrap()
++                .clone()
++                .map_err(anyhow::Error::msg)?;
++            Ok(PullProgress {
++                status: Some("Pulled".into()),
++                ..Default::default()
++            })
++        })
++        .boxed()
++    }
++    async fn create_container(&self, name: &str, c: ContainerConfig) -> Result<String> {
++        let alias = name.to_owned();
++        let uid = c.pod_uid.context("missing Kubernetes Pod UID")?;
++        let name = c
++            .pod_container_name
++            .context("missing Kubernetes container name")?;
++        self.work(move |r| {
++            if r.container_records()?
++                .iter()
++                .any(|c| c.spec.sandbox_id == uid && c.spec.name == name)
++            {
++                bail!("409 Conflict: container name already in use");
++            }
++            let host = c.host_config.unwrap_or_default();
++            ensure!(
++                !host.privileged.unwrap_or(false)
++                    && host.cap_add.as_ref().is_none_or(Vec::is_empty),
++                "privileged execution or added capabilities are unsupported"
++            );
++            let drops = host.cap_drop.unwrap_or_default();
++            ensure!(
++                drops.is_empty() || drops.iter().any(|d| d == "ALL"),
++                "individual capability drops unsupported"
++            );
++            ensure!(
++                host.tmpfs.as_ref().is_none_or(HashMap::is_empty)
++                    && host.mounts.as_ref().is_none_or(Vec::is_empty)
++                    && host.port_bindings.as_ref().is_none_or(HashMap::is_empty),
++                "unsupported tmpfs, named mount or host port"
++            );
++            ensure!(
++                host.pid_mode.is_none() && host.sysctls.as_ref().is_none_or(HashMap::is_empty),
++                "container PID sharing or sysctls unsupported"
++            );
++            let mut mounts = Vec::new();
++            for bind in host.binds.unwrap_or_default() {
++                let mut fields = bind.splitn(3, ':');
++                let source = fields.next().unwrap();
++                let target = fields.next().context("bind has no target")?;
++                let flags = fields.next().unwrap_or("rw");
++                ensure!(
++                    matches!(flags, "ro" | "rw"),
++                    "unsupported mount options {flags}"
++                );
++                if target != "/etc/resolv.conf" {
++                    mounts.push(runner::Mount {
++                        source: source.into(),
++                        target: target.into(),
++                        read_only: flags == "ro",
++                    });
++                }
++            }
++            let (user, group) = match c.user {
++                None => (None, None),
++                Some(v) => {
++                    let mut g = v.splitn(2, ':');
++                    (
++                        Some(g.next().unwrap().parse()?),
++                        g.next().map(str::parse).transpose()?,
++                    )
++                }
++            };
++            let id = Uuid::new_v4().to_string();
++            let env = c
++                .env
++                .unwrap_or_default()
++                .into_iter()
++                .map(|s| {
++                    s.split_once('=')
++                        .map(|(k, v)| (k.into(), v.into()))
++                        .context("invalid environment")
++                })
++                .collect::<Result<_>>()?;
++            let security = host.security_opt.unwrap_or_default();
++            ensure!(
++                security.iter().all(|s| s == "no-new-privileges"),
++                "unsupported security option"
++            );
++            r.create(runner::ContainerSpec {
++                id: id.clone(),
++                sandbox_id: uid,
++                name: name.clone(),
++                image: c.image.context("missing image")?,
++                command: c.entrypoint.unwrap_or_default(),
++                args: c.cmd.unwrap_or_default(),
++                env,
++                working_dir: c.working_dir,
++                uid: user,
++                gid: group,
++                mounts,
++                memory_max: host.memory.and_then(|n| u64::try_from(n).ok()),
++                cpu_quota_us: host.cpu_quota.and_then(|n| u64::try_from(n).ok()),
++                cpu_shares: host.cpu_shares.and_then(|n| u64::try_from(n).ok()),
++                stdin: c.stdin,
++                stdin_once: c.stdin_once,
++                tty: c.tty,
++                drop_all_caps: !drops.is_empty(),
++                no_new_privileges: !security.is_empty(),
++                read_only: host.readonly_rootfs.unwrap_or(false),
++                log_path: PathBuf::from(name).join(format!("{id}.log")),
++                labels: HashMap::from([("rusternetes.name".into(), alias)]),
++                ..Default::default()
++            })?;
++            Ok(id)
++        })
++        .await
++    }
++    async fn start_container(&self, name: &str) -> Result<()> {
++        let name = name.to_owned();
++        self.work(move |r| r.start(lookup(r, &name)?.id())).await
++    }
++    async fn stop_container(&self, name: &str, o: StopContainerOptions) -> Result<()> {
++        let name = name.to_owned();
++        self.work(move |r| match lookup(r, &name)? {
++            Object::Container(c) => r.stop(&c.spec.id, Duration::from_secs(o.t.max(0) as u64)),
++            Object::Sandbox(s) => r.stop_sandbox(&s.spec.id),
++        })
++        .await
++    }
++    async fn remove_container(&self, name: &str, _: RemoveContainerOptions) -> Result<()> {
++        let name = name.to_owned();
++        self.work(move |r| match lookup(r, &name)? {
++            Object::Container(c) => r.remove(&c.spec.id),
++            Object::Sandbox(s) => r.remove_sandbox(&s.spec.id),
++        })
++        .await
++    }
++    async fn list_containers(&self, o: ListContainersOptions) -> Result<Vec<ContainerSummary>> {
++        self.work(move |r| {
++            let mut containers = Vec::new();
++            for obj in objects(r)? {
++                let alias = format!("/{}", obj.alias());
++                if o.filters
++                    .get("name")
++                    .is_some_and(|names| !names.iter().any(|n| alias.contains(n)))
++                {
++                    continue;
++                }
++                let Some(obj) = obj.refresh(r)? else { continue };
++                let c = obj.summary();
++                let state = c.state.as_deref().unwrap_or("");
++                if (o.all || state == "running")
++                    && o.filters.iter().all(|(key, values)| match key.as_str() {
++                        "name" => true,
++                        "status" => values.iter().any(|v| v == state),
++                        _ => false,
++                    })
++                {
++                    containers.push(c);
++                }
++            }
++            Ok(containers)
++        })
++        .await
++    }
++    async fn inspect_container(&self, name: &str) -> Result<ContainerInspect> {
++        let name = name.to_owned();
++        self.work(move |r| {
++            let obj = lookup(r, &name)?
++                .refresh(r)?
++                .context("container was removed")?;
++            let summary = obj.summary();
++            let current = obj.state();
++            let (sandbox, started, finished, exit) = match &obj {
++                Object::Sandbox(s) => (Some(s.clone()), s.created_at, 0, 0),
++                Object::Container(c) => (
++                    r.sandbox_status(&c.spec.sandbox_id)?,
++                    c.started_at,
++                    c.finished_at,
++                    c.exit_code,
++                ),
++            };
++            let network_settings = sandbox.map(|s| NetworkSettings {
++                ip_address: s.ip.clone(),
++                networks: Some(HashMap::from([(
++                    s.spec
++                        .labels
++                        .get("rusternetes.network")
++                        .cloned()
++                        .unwrap_or_default(),
++                    EndpointSettings { ip_address: s.ip },
++                )])),
++            });
++            Ok(ContainerInspect {
++                id: summary.id,
++                name: Some(format!("/{}", obj.alias())),
++                image: summary.image,
++                host_config: summary.host_config,
++                network_settings,
++                state: Some(ContainerStateInfo {
++                    running: Some(current == runner::State::Running),
++                    status: Some(match current {
++                        runner::State::Created => ContainerStateStatus::Created,
++                        runner::State::Running => ContainerStateStatus::Running,
++                        runner::State::Exited => ContainerStateStatus::Exited,
++                    }),
++                    exit_code: Some(exit.into()),
++                    started_at: timestamp(started),
++                    finished_at: timestamp(finished),
++                    ..Default::default()
++                }),
++                ..Default::default()
++            })
++        })
++        .await
++    }
++    async fn update_container(&self, _: &str, _: UpdateContainerOptions) -> Result<()> {
++        bail!("in-place resize unsupported")
++    }
++    fn stats<'a>(&'a self, name: &'a str, _: StatsOptions) -> BackendStream<'a, ContainerStats> {
++        let key = name.to_owned();
++        stream::once(self.work(move |r| {
++            let s = r.stats(lookup(r, &key)?.id())?;
++            Ok(ContainerStats {
++                memory_usage: Some(s.memory_bytes),
++                cpu_total_usage: s.cpu_nanos,
++                ..Default::default()
++            })
++        }))
++        .boxed()
++    }
++    async fn create_exec(&self, name: &str, o: CreateExecOptions) -> Result<String> {
++        let id = Uuid::new_v4().to_string();
++        let mut execs = self.execs.lock().unwrap();
++        execs.retain(|_, (_, _, _, created)| created.elapsed() < Duration::from_secs(120));
++        execs.insert(
++            id.clone(),
++            (
++                name.into(),
++                o.cmd.context("missing exec arguments")?,
++                None,
++                Instant::now(),
++            ),
++        );
++        Ok(id)
++    }
++    async fn start_exec(&self, id: &str) -> Result<StartExecResults> {
++        let (key, cmd, _, _) = self
++            .execs
++            .lock()
++            .unwrap()
++            .get(id)
++            .cloned()
++            .context("unknown exec")?;
++        let res = self
++            .work(move |r| r.exec_sync(lookup(r, &key)?.id(), &cmd, Duration::from_secs(60)))
++            .await;
++        match res {
++            Ok(o) => {
++                self.execs
++                    .lock()
++                    .unwrap()
++                    .get_mut(id)
++                    .context("unknown exec")?
++                    .2 = Some(o.exit_code.into());
++                Ok(StartExecResults::Attached {
++                    output: stream::iter([
++                        Ok(LogOutput::StdOut { message: o.stdout }),
++                        Ok(LogOutput::StdErr { message: o.stderr }),
++                    ])
++                    .boxed(),
++                })
++            }
++            Err(e) => {
++                self.execs.lock().unwrap().remove(id);
++                Err(e)
++            }
++        }
++    }
++    async fn inspect_exec(&self, id: &str) -> Result<ExecInspect> {
++        let e = self
++            .execs
++            .lock()
++            .unwrap()
++            .remove(id)
++            .context("unknown exec")?;
++        Ok(ExecInspect {
++            running: Some(e.2.is_none()),
++            exit_code: e.2,
++        })
++    }
++    fn logs<'a>(&'a self, name: &'a str, o: LogsOptions) -> BackendStream<'a, LogOutput> {
++        let key = name.to_string();
++        stream::once(async move {
++            let c = self
++                .work(move |r| match lookup(r, &key)? {
++                    Object::Container(c) => Ok(c),
++                    _ => bail!("sandbox has no logs"),
++                })
++                .await?;
++            let mut input = self
++                .pod_log_stream(
++                    c.spec.sandbox_id,
++                    c.spec.name,
++                    PodLogOptions {
++                        tail: o.tail.parse().ok(),
++                        ..Default::default()
++                    },
++                )
++                .await?;
++            let mut message = Vec::new();
++            while let Some(chunk) = input.next().await {
++                message.extend(chunk?);
++            }
++            Ok(LogOutput::StdOut { message })
++        })
++        .boxed()
++    }
++    fn download_from_container<'a>(&'a self, _: &'a str, _: &'a str) -> BackendStream<'a, Vec<u8>> {
++        stream::once(async { Err(anyhow!("container file export unsupported")) }).boxed()
++    }
++    async fn list_volumes(&self) -> Result<Vec<String>> {
++        Ok(Vec::new())
++    }
++    async fn remove_volume(&self, _: &str) -> Result<()> {
++        bail!("only kubelet bind volumes are supported")
++    }
++}
+diff --git a/crates/kubelet/src/backend/types.rs b/crates/kubelet/src/backend/types.rs
+index 3544e66..b13e534 100644
+--- a/crates/kubelet/src/backend/types.rs
++++ b/crates/kubelet/src/backend/types.rs
+@@ -123,6 +123,11 @@ pub struct HostConfig {
+ /// Everything needed to create a container.
+ #[derive(Debug, Clone, Default, PartialEq)]
+ pub struct ContainerConfig {
++    pub pod_uid: Option<String>,
++    pub pod_container_name: Option<String>,
++    pub stdin: bool,
++    pub stdin_once: bool,
++    pub tty: bool,
+     pub image: Option<String>,
+     pub entrypoint: Option<Vec<String>>,
+     pub cmd: Option<Vec<String>>,
+@@ -288,3 +293,9 @@ pub struct ContainerStats {
+     /// Per-device byte counters from blkio `io_service_bytes_recursive`.
+     pub blkio_service_bytes: Option<Vec<u64>>,
+ }
++
++pub struct RegistryCredential {
++    pub key: String,
++    pub username: String,
++    pub password: String,
++}
+diff --git a/crates/kubelet/src/kubelet.rs b/crates/kubelet/src/kubelet.rs
+index 2c25231..a274c01 100644
+--- a/crates/kubelet/src/kubelet.rs
++++ b/crates/kubelet/src/kubelet.rs
+@@ -475,7 +475,7 @@ impl Kubelet {
+                 boot_id: format!("rusternetes-{}", self.node_name),
+                 kernel_version: "6.1.0-rusternetes".to_string(),
+                 os_image: "Rusternetes OS".to_string(),
+-                container_runtime_version: "containerd://1.7.0".to_string(),
++                container_runtime_version: self.runtime.reported_runtime_version().to_string(),
+                 kubelet_version: "v1.35.0-rusternetes".to_string(),
+                 kube_proxy_version: "v1.35.0-rusternetes".to_string(),
+                 operating_system: "linux".to_string(),
+@@ -616,7 +616,7 @@ impl Kubelet {
+                     boot_id: format!("rusternetes-{}", self.node_name),
+                     kernel_version: "6.1.0-rusternetes".to_string(),
+                     os_image: "Rusternetes OS".to_string(),
+-                    container_runtime_version: "containerd://1.7.0".to_string(),
++                    container_runtime_version: self.runtime.reported_runtime_version().to_string(),
+                     kubelet_version: "v1.35.0-rusternetes".to_string(),
+                     kube_proxy_version: "v1.35.0-rusternetes".to_string(),
+                     operating_system: "linux".to_string(),
+@@ -3544,7 +3544,15 @@ impl Kubelet {
+                                     .iter()
+                                     .map(|c| {
+                                         let mut new_cs = c.clone();
+-                                        // Preserve the observed exit until an actual restart.
++                                        // Keep the terminated ID before start_pod removes the old attempt.
++                                        if next_attempt.is_some()
++                                            && matches!(
++                                                c.state,
++                                                Some(ContainerState::Terminated { .. })
++                                            )
++                                        {
++                                            new_cs.last_state = c.state.clone();
++                                        }
+                                         new_cs.restart_count = prev_restart
+                                             .saturating_add(u32::from(next_attempt.is_some()));
+                                         new_cs.ready = false;
+diff --git a/crates/kubelet/src/runtime.rs b/crates/kubelet/src/runtime.rs
+index 70784c5..49ebb3b 100644
+--- a/crates/kubelet/src/runtime.rs
++++ b/crates/kubelet/src/runtime.rs
+@@ -195,7 +195,11 @@ impl ContainerRuntime {
+         pod_prefer_cluster_dns: bool,
+     ) -> Result<Self> {
+         let backend: Arc<dyn ContainerBackend> =
+-            Arc::new(DockerBackend::connect_with_local_defaults()?);
++            if let Some(backend) = crate::backend::systemd::configured()? {
++                backend
++            } else {
++                Arc::new(DockerBackend::connect_with_local_defaults()?)
++            };
+         Self::with_backend(
+             backend,
+             volumes_base_path,
+@@ -226,17 +230,21 @@ impl ContainerRuntime {
+         info!("Kubernetes service host: {}", kubernetes_service_host);
+ 
+         // Initialize CNI if plugins are available
+-        let (cni, use_cni) = match Self::initialize_cni() {
+-            Ok(cni_runtime) => {
+-                info!("CNI networking enabled");
+-                (Some(cni_runtime), true)
+-            }
+-            Err(e) => {
+-                warn!(
+-                    "CNI not available, falling back to Podman networking: {}",
+-                    e
+-                );
+-                (None, false)
++        let (cni, use_cni) = if backend.manages_sandboxes() {
++            (None, false)
++        } else {
++            match Self::initialize_cni() {
++                Ok(cni_runtime) => {
++                    info!("CNI networking enabled");
++                    (Some(cni_runtime), true)
++                }
++                Err(e) => {
++                    warn!(
++                        "CNI not available, falling back to Podman networking: {}",
++                        e
++                    );
++                    (None, false)
++                }
+             }
+         };
+ 
+@@ -362,6 +370,23 @@ impl ContainerRuntime {
+     }
+ 
+     /// The container backend this runtime drives.
++    fn qualified_container_id(&self, id: String) -> String {
++        let runtime = if self.backend.manages_sandboxes() {
++            "systemd"
++        } else {
++            "docker"
++        };
++        format!("{runtime}://{id}")
++    }
++
++    pub fn reported_runtime_version(&self) -> &'static str {
++        if self.backend.manages_sandboxes() {
++            "systemd-runner://0.1.0"
++        } else {
++            "containerd://1.7.0"
++        }
++    }
++
+     pub fn backend(&self) -> &Arc<dyn ContainerBackend> {
+         &self.backend
+     }
+@@ -474,6 +499,15 @@ impl ContainerRuntime {
+ 
+     /// Pull an image if necessary based on the pull policy
+     pub async fn ensure_image(&self, image: &str, pull_policy: Option<&str>) -> Result<()> {
++        self.ensure_pod_image(image, pull_policy, None).await
++    }
++
++    async fn ensure_pod_image(
++        &self,
++        image: &str,
++        pull_policy: Option<&str>,
++        pod: Option<&Pod>,
++    ) -> Result<()> {
+         let policy = pull_policy.unwrap_or("IfNotPresent");
+ 
+         // Normalize image name to include registry if not specified
+@@ -515,13 +549,13 @@ impl ContainerRuntime {
+             info!("Pulling image: {}", normalized_image);
+ 
+             // Try to pull the image with proper registry handling
+-            if let Err(e) = self.pull_image_with_retry(&normalized_image).await {
++            if let Err(e) = self.pull_image_with_retry(&normalized_image, pod).await {
+                 error!("Failed to pull image {}: {}", normalized_image, e);
+ 
+                 // If normalized image failed and it's different from original, try original
+                 if normalized_image != image {
+                     warn!("Retrying with original image name: {}", image);
+-                    self.pull_image_with_retry(image).await?;
++                    self.pull_image_with_retry(image, pod).await?;
+                 } else {
+                     return Err(e);
+                 }
+@@ -559,7 +593,10 @@ impl ContainerRuntime {
+         if image.contains('/') {
+             // Check for explicit registry (contains '.' or ':' in first component)
+             let first_component = image.split('/').next().unwrap_or("");
+-            if first_component.contains('.') || first_component.contains(':') {
++            if first_component == "localhost"
++                || first_component.contains('.')
++                || first_component.contains(':')
++            {
+                 return image.to_string();
+             }
+             // Otherwise prepend docker.io/library/ for official images like "library/image"
+@@ -574,8 +611,23 @@ impl ContainerRuntime {
+     }
+ 
+     /// Pull image with retry logic
+-    async fn pull_image_with_retry(&self, image: &str) -> Result<()> {
+-        let mut stream = self.backend.pull_image(image);
++    async fn pull_image_with_retry(&self, image: &str, pod: Option<&Pod>) -> Result<()> {
++        let credentials = match (
++            self.backend.manages_sandboxes(),
++            pod,
++            self.storage.as_deref(),
++        ) {
++            (true, Some(pod), Some(storage)) => {
++                crate::backend::registry::credentials(
++                    storage,
++                    pod,
++                    &self.normalize_image_name(image),
++                )
++                .await?
++            }
++            _ => vec![],
++        };
++        let mut stream = self.backend.pull_scoped(image, credentials);
+         let mut last_error = None;
+ 
+         while let Some(result) = stream.next().await {
+@@ -813,7 +865,7 @@ impl ContainerRuntime {
+                 );
+                 let futs: Vec<_> = unique
+                     .iter()
+-                    .map(|(img, pol)| self.ensure_image(img, pol.as_deref()))
++                    .map(|(img, pol)| self.ensure_pod_image(img, pol.as_deref(), Some(pod)))
+                     .collect();
+                 let results = futures_util::future::join_all(futs).await;
+                 for (i, r) in results.into_iter().enumerate() {
+@@ -1314,6 +1366,12 @@ impl ContainerRuntime {
+     ///
+     /// Returns the IP address assigned to the pause container.
+     async fn start_pause_container(&self, pod_name: &str, pod: &Pod) -> Result<String> {
++        if self.backend.manages_sandboxes() {
++            return self
++                .backend
++                .prepare_sandbox(pod, &self.cluster_dns, &self.cluster_domain, &self.network)
++                .await;
++        }
+         let pause_name = format!("{}_pause", pod_name);
+ 
+         match self.backend.inspect_container(&pause_name).await {
+@@ -4302,6 +4360,11 @@ impl ContainerRuntime {
+         };
+ 
+         let mut config = ContainerConfig {
++            pod_uid: Some(pod.metadata.uid.clone()),
++            pod_container_name: Some(container.name.clone()),
++            stdin: container.stdin.unwrap_or(false),
++            stdin_once: container.stdin_once.unwrap_or(false),
++            tty: container.tty.unwrap_or(false),
+             image: Some(container.image.clone()),
+             env,
+             working_dir: container.working_dir.clone(),
+@@ -5169,7 +5232,7 @@ impl ContainerRuntime {
+                 match container_state_info {
+                     Ok(inspect) => {
+                         let ds = inspect.state.unwrap_or_default();
+-                        let cid = inspect.id.clone().map(|id| format!("docker://{}", id));
++                        let cid = inspect.id.clone().map(|id| self.qualified_container_id(id));
+                         let iid = inspect.image.clone().map(|img| {
+                             if img.starts_with("sha256:") {
+                                 format!("docker-pullable://{}", img)
+@@ -5600,7 +5663,10 @@ impl ContainerRuntime {
+                                 .finished_at
+                                 .as_deref()
+                                 .and_then(rusternetes_common::time::parse_external),
+-                            container_id: inspect.id.clone().map(|id| format!("docker://{}", id)),
++                            container_id: inspect
++                                .id
++                                .clone()
++                                .map(|id| self.qualified_container_id(id)),
+                         })
+                     } else {
+                         Some(ContainerState::Waiting {
+@@ -5620,7 +5686,7 @@ impl ContainerRuntime {
+                             .image
+                             .clone()
+                             .map(|id| format!("docker-pullable://{}", id)),
+-                        container_id: inspect.id.map(|id| format!("docker://{}", id)),
++                        container_id: inspect.id.map(|id| self.qualified_container_id(id)),
+                         started: Some(running),
+                         allocated_resources: None,
+                         allocated_resources_status: None,
+@@ -5743,7 +5809,10 @@ impl ContainerRuntime {
+                                 .finished_at
+                                 .as_deref()
+                                 .and_then(rusternetes_common::time::parse_external),
+-                            container_id: inspect.id.clone().map(|id| format!("docker://{}", id)),
++                            container_id: inspect
++                                .id
++                                .clone()
++                                .map(|id| self.qualified_container_id(id)),
+                         })
+                     } else {
+                         Some(ContainerState::Waiting {
+@@ -5848,7 +5917,7 @@ impl ContainerRuntime {
+                                 img
+                             }
+                         }),
+-                        container_id: inspect.id.map(|id| format!("docker://{}", id)),
++                        container_id: inspect.id.map(|id| self.qualified_container_id(id)),
+                         started: Some(startup_passed),
+                         allocated_resources: container
+                             .resources

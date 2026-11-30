@@ -1,0 +1,68 @@
+Starting k8s-ram-496109-k3s   Existing API object UIDs survived the cold boot.
+deployment "server" successfully rolled out
+pod/client condition met
+error: unable to upgrade connection: pod does not exist
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+wget: download timed out
+command terminated with exit code 1
+FAIL
+active
+inactive
+               total        used        free      shared  buff/cache   available
+Mem:             949         677          61           5         355         272
+Swap:              0           0           0

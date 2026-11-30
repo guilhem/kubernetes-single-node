@@ -1,0 +1,145 @@
+{
+  "passed": false,
+  "scope_status": "over_sampled_budget_estimate",
+  "limit_bytes": 64000000,
+  "errors": [
+    "sampled whole-guest increment exceeds limit"
+  ],
+  "raw_increment_over_bare_median_bytes": {
+    "median": 73592832,
+    "p95": 76226560,
+    "sampled_peak": 77217792
+  },
+  "witness_subtracted": true,
+  "corrected_increment_over_bare_median_bytes": {
+    "median": 72111104,
+    "p95": 74744832,
+    "sampled_peak": 75736064
+  },
+  "gate_sampled_candidate_max_minus_bare_min_bytes": 77365248,
+  "corrected_sampled_candidate_max_minus_bare_min_bytes": 75883520,
+  "reference_minimum_across_os_samples_bytes": 363958272,
+  "capture_windows": {
+    "baseline": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    },
+    "second_baseline": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    },
+    "candidate": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    }
+  },
+  "os_reference_used_bytes": {
+    "baseline": {
+      "median": 364105728,
+      "p95": 364105728,
+      "sampled_peak": 364392448
+    },
+    "second_baseline": {
+      "median": 363958272,
+      "p95": 363962368,
+      "sampled_peak": 363966464
+    }
+  },
+  "process_inventory_drift": {
+    "baseline": {
+      "only_in_baseline": [
+        "systemd-hostnam",
+        "systemd-timedat"
+      ],
+      "only_in_candidate": [
+        "(udev-worker)",
+        "conmon",
+        "coredns",
+        "pause",
+        "podman-service",
+        "rusternetes",
+        "witness"
+      ],
+      "largest_shared_name_median_pss_changes_bytes": {
+        "systemd-journal": 433152,
+        "systemd": 422912,
+        "udisksd": -281600,
+        "polkitd": -189440,
+        "unattended-upgr": -169984,
+        "ModemManager": -162816,
+        "networkd-dispat": -150528,
+        "python3": 121856,
+        "systemd-network": 105472,
+        "chronyd": -76800
+      }
+    },
+    "second_baseline": {
+      "only_in_baseline": [],
+      "only_in_candidate": [
+        "(udev-worker)",
+        "conmon",
+        "coredns",
+        "pause",
+        "podman-service",
+        "rusternetes",
+        "witness"
+      ],
+      "largest_shared_name_median_pss_changes_bytes": {
+        "systemd-journal": 431104,
+        "systemd": 422912,
+        "udisksd": -281600,
+        "polkitd": -189440,
+        "unattended-upgr": -169984,
+        "ModemManager": -162816,
+        "python3": 157696,
+        "networkd-dispat": -147456,
+        "systemd-network": 105472,
+        "chronyd": -80896
+      }
+    }
+  },
+  "candidate_samples": 31,
+  "baseline_samples": 31,
+  "candidate_window_s": 60.0,
+  "baseline_window_s": 60.0,
+  "cgroups_observed": [
+    "machine.slice",
+    "system.slice/podman.service",
+    "system.slice/rusternetes.service"
+  ],
+  "platform_processes_outside_selected_cgroups": [],
+  "cgroup_crosscheck": {
+    "declared_roots": [
+      "machine.slice",
+      "system.slice/podman.service",
+      "system.slice/rusternetes.service"
+    ],
+    "complete_for_recognized_platform": true,
+    "all_declared_roots_present": true,
+    "missing_stat_fields_in": [],
+    "outside_recognized_processes": [],
+    "recognized_processes_outside_declared_roots": [],
+    "unclassified_processes_inside": [],
+    "sampled_anon_plus_kernel_bytes": {
+      "median": 51343360,
+      "p95": 52469760,
+      "sampled_peak": 52944896
+    },
+    "sampled_anon_plus_kernel_less_witness_pss_bytes": {
+      "median": 49861632,
+      "p95": 50988032,
+      "sampled_peak": 51463168
+    },
+    "sampled_corrected_charge_exceeds_limit": false,
+    "interpretation": "Diagnostic subset of charges. File pages and non-attributed OS effects are excluded."
+  },
+  "processes_exited_during_scans": {
+    "baseline": 0,
+    "second_baseline": 0,
+    "candidate": 0
+  },
+  "scope": "Raw bound includes workloads. The scope estimate subtracts only tagged witness PSS. Inspect process inventory drift for differences in guest state; functional checks are separate."
+}

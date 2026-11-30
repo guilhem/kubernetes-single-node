@@ -1,0 +1,6 @@
+Starting k8s-ram-496109-solo   FAIL
+inactive
+active
+               total        used        free      shared  buff/cache   available
+Mem:             446         353           9           4         106          93
+Swap:              0           0           0

@@ -1,0 +1,9 @@
+{{ template "base" . }}
+
+# Keep the runc engine and the stock systemd cgroup driver; change only the shim.
+[plugins."io.containerd.cri.v1.runtime".containerd.runtimes.rustrunc]
+  runtime_type = "io.containerd.runc.v2"
+  runtime_path = "/usr/local/bin/containerd-shim-runc-v2-rs"
+
+[plugins."io.containerd.cri.v1.runtime".containerd.runtimes.rustrunc.options]
+  SystemdCgroup = true

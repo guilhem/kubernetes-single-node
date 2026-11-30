@@ -1,0 +1,100 @@
+Linux 7.3.0-11-generic x86_64 GNU/Linux
+gcc 4:15.2.0-5ubuntu1
+meson 1.10.1-1ubuntu2
+systemd 261.3-0ubuntu3
+packaged-red
+fresh: etc/removed exists=True, expected=False
+fresh: etc/.wh.removed exists=True, expected=False
+fresh: etc/opaque/lower exists=True, expected=False
+fresh: etc/opaque/.wh..wh..opq exists=True, expected=False
+fresh: etc/opaque/upper exists=True, expected=True
+fresh: etc/keep exists=True, expected=True
+main-red
+fresh: etc/removed exists=True, expected=False
+fresh: etc/.wh.removed exists=True, expected=False
+fresh: etc/opaque/lower exists=True, expected=False
+fresh: etc/opaque/.wh..wh..opq exists=True, expected=False
+fresh: etc/opaque/upper exists=True, expected=True
+fresh: etc/keep exists=True, expected=True
+initial-enablement-green
+plain tar: both literal filenames preserved
+fresh: etc/removed exists=False, expected=False
+fresh: etc/.wh.removed exists=False, expected=False
+fresh: etc/opaque/lower exists=False, expected=False
+fresh: etc/opaque/.wh..wh..opq exists=False, expected=False
+fresh: etc/opaque/upper exists=True, expected=True
+fresh: etc/keep exists=True, expected=True
+legacy: etc/removed exists=False, expected=False
+legacy: etc/.wh.removed exists=False, expected=False
+legacy: etc/opaque/lower exists=False, expected=False
+legacy: etc/opaque/.wh..wh..opq exists=False, expected=False
+legacy: etc/opaque/upper exists=True, expected=True
+legacy: etc/keep exists=True, expected=True
+initial-enablement-late-file-red
+plain tar: both literal filenames preserved
+fresh: etc/restored exists=False, expected=True
+fresh: etc/removed exists=False, expected=False
+fresh: etc/.wh.removed exists=False, expected=False
+fresh: etc/opaque/lower exists=False, expected=False
+fresh: etc/opaque/.wh..wh..opq exists=False, expected=False
+fresh: etc/opaque/upper exists=True, expected=True
+fresh: etc/keep exists=True, expected=True
+1/1 import - systemd:test-oci-util OK              0.01s
+++ cat /tmp/ooo/etc/waldo
++ test '!' -e /tmp/ooo/etc/removed
++ test '!' -e /tmp/ooo/etc/.wh.removed
++ test '!' -e /tmp/ooo/etc/opaque/lower
++ test '!' -e /tmp/ooo/etc/opaque/.wh..wh..opq
++ test -f /tmp/ooo/etc/opaque/upper
++ test '' = 1
+fimpel-pidns.service: Failed to issue io.systemd.MountFileSystem.MountDirectory() varlink call: Permission denied
+fimpel-pidns.service: Failed to set up mount namespacing: Permission denied
+fimpel-pidns.service: Failed at step NAMESPACE spawning readlink: Permission denied
+fimpel-pidns.service: Failed with result 'exit-code'.
+
+ordered-fixture-before-ordering-fix
+Failed to install regular file 'etc/.wh.late-dir': File exists
+'tar' failed with exit status 1.
+ordered-fixture-after-ordering-fix
+plain tar: both literal filenames preserved
+fresh: etc/removed exists=False, expected=False
+fresh: etc/.wh.removed exists=False, expected=False
+fresh: etc/opaque/lower exists=False, expected=False
+fresh: etc/opaque/sibling exists=False, expected=False
+fresh: etc/opaque/.wh..wh..opq exists=False, expected=False
+fresh: etc/opaque/.wh.lower exists=False, expected=False
+fresh: etc/opaque/upper exists=True, expected=True
+fresh: etc/keep exists=True, expected=True
+fresh: etc/early exists=True, expected=True
+fresh: etc/late exists=True, expected=True
+fresh: etc/hardlink exists=True, expected=True
+fresh: etc/early-dir/lower exists=False, expected=False
+fresh: etc/early-dir/upper exists=True, expected=True
+fresh: etc/late-dir/lower exists=False, expected=False
+fresh: etc/late-dir/upper exists=True, expected=True
+fresh: etc/inferred-dir/lower exists=False, expected=False
+fresh: etc/inferred-dir/upper exists=True, expected=True
+fresh: early has replacement contents=True
+fresh: late has replacement contents=True
+fresh: hardlink shares the replacement inode=True
+legacy: etc/removed exists=False, expected=False
+legacy: etc/.wh.removed exists=False, expected=False
+legacy: etc/opaque/lower exists=False, expected=False
+legacy: etc/opaque/sibling exists=False, expected=False
+legacy: etc/opaque/.wh..wh..opq exists=False, expected=False
+legacy: etc/opaque/.wh.lower exists=False, expected=False
+legacy: etc/opaque/upper exists=True, expected=True
+legacy: etc/keep exists=True, expected=True
+legacy: etc/early exists=True, expected=True
+legacy: etc/late exists=True, expected=True
+legacy: etc/hardlink exists=True, expected=True
+legacy: etc/early-dir/lower exists=False, expected=False
+legacy: etc/early-dir/upper exists=True, expected=True
+legacy: etc/late-dir/lower exists=False, expected=False
+legacy: etc/late-dir/upper exists=True, expected=True
+legacy: etc/inferred-dir/lower exists=False, expected=False
+legacy: etc/inferred-dir/upper exists=True, expected=True
+legacy: early has replacement contents=True
+legacy: late has replacement contents=True
+legacy: hardlink shares the replacement inode=True
+Ordered fixture passed twice. test-oci-util: 1 passed, 0 failed.

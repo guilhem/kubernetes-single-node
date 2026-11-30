@@ -1,0 +1,61 @@
+10829a0a-7221-4780-b378-e435caebadb5
+ActiveState=active
+ActiveEnterTimestamp=Mon 2026-11-30 10:04:41 CET
+ControlGroup=/system.slice/rusternetes.service
+
+ActiveState=active
+ActiveEnterTimestamp=Mon 2026-11-30 10:04:42 CET
+ControlGroup=/system.slice/podman.service
+Podman before inspection
+client_pause Exited (137) About a minute ago
+server-e9b121e2-ae013_pause Up About a minute
+server-e9b121e2-ae013_http Up About a minute
+coredns_pause Up 28 seconds
+coredns_coredns Up 28 seconds
+Starting podman.service - Podman API Service...
+Started podman.service - Podman API Service.
+2026-11-30 10:04:42.752568897 +0100 CET m=+0.134628468 system refresh
+[2m2026-11-30T09:04:42.792410Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:42.835880Z[0m [33m WARN[0m [2mrusternetes_kubelet::runtime[0m[2m:[0m CNI not available, falling back to Podman networking: CNI plugin directory not found
+2026-11-30 10:04:43.492915694 +0100 CET m=+0.874975265 container remove 0b0c4c9bdf5a273a13e7f8c1a14bb8f2ec683d6eff7deb5e87e6640c0fc8ef72 (image=docker.io/library/busybox:latest, name=server-e9b121e2-ae013_pause)
+2026-11-30 10:04:43.546211135 +0100 CET m=+0.928270707 container create 233e8b2e625a42bdb0e451550c75b63d3771fd5bea3d0a7355d69c0217900d1b (image=docker.io/library/busybox:latest, name=server-e9b121e2-ae013_pause)
+2026-11-30 10:04:43.71466824 +0100 CET m=+1.096727811 container init 233e8b2e625a42bdb0e451550c75b63d3771fd5bea3d0a7355d69c0217900d1b (image=docker.io/library/busybox:latest, name=server-e9b121e2-ae013_pause)
+2026-11-30 10:04:43.716364383 +0100 CET m=+1.098423960 container start 233e8b2e625a42bdb0e451550c75b63d3771fd5bea3d0a7355d69c0217900d1b (image=docker.io/library/busybox:latest, name=server-e9b121e2-ae013_pause)
+2026-11-30 10:04:43.864344159 +0100 CET m=+1.246403737 container start bea9b2a674f236c489cb612172870d2261fe38797369355df86a0e401638413f (image=mirror.gcr.io/library/busybox@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec, name=server-e9b121e2-ae013_http)
+[2m2026-11-30T09:04:44.925143Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:47.038472Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:49.111299Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:51.246891Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:53.366692Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:55.477957Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:57.633474Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:04:59.709306Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:01.824496Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:03.894392Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:06.006700Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:08.076621Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:10.189808Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:12.304318Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+Created event: k8s-ram-probe - BackOff - Back-off restarting failed container http in pod server-e9b121e2-ae013
+[2m2026-11-30T09:05:14.376124Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:16.447325Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:18.521532Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:20.632814Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:22.704034Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:24.823092Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:26.892812Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:29.043051Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:31.111154Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:33.269830Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:35.343364Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:37.453630Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:39.523099Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:41.593660Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 500: can only create exec sessions on running containers: container state improper
+[2m2026-11-30T09:05:43.665710Z[0m [31mERROR[0m [2mrusternetes_api_server::streaming[0m[2m:[0m WS exec: create_exec failed for client_client: Docker responded with status code 404: no container with name or ID "client_client" found: no such container
+2026-11-30 10:05:47.383921111 +0100 CET m=+64.765980682 container remove dbf1add5d896cabe6e4ff518c15538c628c48d54c4a6b681777f26057641eb73 (image=docker.io/library/busybox:latest, name=coredns_pause)
+2026-11-30 10:05:47.429401366 +0100 CET m=+64.811460935 container create 70b97dbb9335b52db4b0269c9ee78e0b11bc9b8a409e29e0e369bba640378688 (image=docker.io/library/busybox:latest, name=coredns_pause)
+2026-11-30 10:05:47.508350001 +0100 CET m=+64.890409568 container init 70b97dbb9335b52db4b0269c9ee78e0b11bc9b8a409e29e0e369bba640378688 (image=docker.io/library/busybox:latest, name=coredns_pause)
+2026-11-30 10:05:47.509837804 +0100 CET m=+64.891897383 container start 70b97dbb9335b52db4b0269c9ee78e0b11bc9b8a409e29e0e369bba640378688 (image=docker.io/library/busybox:latest, name=coredns_pause)
+2026-11-30 10:05:47.641945359 +0100 CET m=+65.024004936 container start 8f3c86f69edb3dc4fe2db270e84c29d3276143d690a8f031adb87d9b7cab2390 (image=docker.io/coredns/coredns:1.14.4, name=coredns_coredns)
+time="2026-11-30T10:05:47+01:00" level=error msg="Flushing HTTP buffer for container 8f3c86f69edb3dc4fe2db270e84c29d3276143d690a8f031adb87d9b7cab2390 HTTP attach connection: write unix /run/podman/podman.sock->@: write: broken pipe"
+time="2026-11-30T10:05:47+01:00" level=error msg="attaching to container 8f3c86f69edb3dc4fe2db270e84c29d3276143d690a8f031adb87d9b7cab2390 exec session ba96c45d4d7f35d4b1e2270ffdebf13f3fa032eb185f971534017cb0f31e4189: crun: executable file `sh` not found in $PATH: No such file or directory: OCI runtime attempted to invoke a command that was not found"

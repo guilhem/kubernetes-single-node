@@ -1,0 +1,14 @@
+185a8a39-622f-4c80-97da-818c69303ea0
+Created symlink '/etc/systemd/system/sockets.target.wants/podman.socket' → '/usr/lib/systemd/system/podman.socket'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/rusternetes.service' → '/etc/systemd/system/rusternetes.service'.
+deployment "server" successfully rolled out
+pod/client condition met
+E1130 10:23:03.918094    1720 v2.go:168] "Copying stderr failed" err="next reader: websocket: close 1005 (no status)"
+E1130 10:23:03.918155    1720 v2.go:151] "Copying stdout failed" err="next reader: websocket: close 1005 (no status)"
+error: error reading from error stream: next reader: websocket: close 1005 (no status)
+wget: download timed out
+command terminated with exit code 1
+Pod IP and Service DNS both reached server-e9b121e2-e40bb (10.89.0.2)
+pod "server-e9b121e2-e40bb" deleted from k8s-ram-probe namespace
+pod/server-e9b121e2-ea00c condition met
+Pod IP and Service DNS both reached server-e9b121e2-ea00c (10.89.0.5)

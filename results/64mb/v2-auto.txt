@@ -1,0 +1,11 @@
+37384cff-9412-485d-936c-fb5f7f750ddc
+enabled
+enabled
+deployment "server" successfully rolled out
+pod/client condition met
+Pod IP and Service DNS both reached server-e9b121e2-ae013 (10.89.0.3)
+pod "server-e9b121e2-ae013" deleted from k8s-ram-probe namespace
+pod/server-e9b121e2-f882f condition met
+Pod IP and Service DNS both reached server-e9b121e2-f882f (10.89.0.5)
+client                  9c18ac78-6e15-4321-a434-cfbc9b27419d   docker://3ae34482d32d7d239b832304aacbaa6c4496c68065307a5d77b9ac6f9cb37b94   2026-11-30T09:12:07Z
+server-e9b121e2-f882f   33fb5b88-7e71-4c98-a5da-505e2bd2dbf3   docker://f6526a77a2eb6b38e9257fa444c6d1431ed123174678400075c1fc465224b294   2026-11-30T09:12:15Z

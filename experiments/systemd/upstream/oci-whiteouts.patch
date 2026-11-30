@@ -1,0 +1,430 @@
+diff --git a/README.md b/README.md
+index 8d731377e23528cb3acdaaccfbdec3dca38eb712..5b25bf161cf51b2763cb225d0a714cdcdf372fc8 100644
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,6 @@
++> [!IMPORTANT]
++> Remove this line to confirm you've reviewed this PR before submitting.
++
+ ![Systemd](http://brand.systemd.io/assets/page-logo.png)
+ 
+ System and Service Manager
+diff --git a/src/import/import-common.c b/src/import/import-common.c
+index eea22860270f01020678d8e6f49d7320a168263c..506603249db81de31266cb585582a521cf8ebb90 100644
+--- a/src/import/import-common.c
++++ b/src/import/import-common.c
+@@ -70,7 +70,7 @@ static int drain_null_padding(int fd) {
+         return 0;
+ }
+ 
+-int import_fork_tar_x(int tree_fd, int userns_fd, PidRef *ret_pid) {
++int import_fork_tar_x(int tree_fd, int userns_fd, TarFlags flags, PidRef *ret_pid) {
+         int r;
+ 
+         assert(tree_fd >= 0);
+@@ -88,9 +88,10 @@ int import_fork_tar_x(int tree_fd, int userns_fd, PidRef *ret_pid) {
+         (void) dlopen_libacl(LOG_DEBUG);
+ #endif
+ 
+-        TarFlags flags =
+-                (userns_fd >= 0 ? TAR_SQUASH_UIDS_ABOVE_64K|TAR_SKIP_DEVICE_NODES : 0) |
+-                (mac_selinux_use() ? TAR_SELINUX : 0);
++        if (userns_fd >= 0)
++                flags |= TAR_SQUASH_UIDS_ABOVE_64K|TAR_SKIP_DEVICE_NODES;
++        if (mac_selinux_use())
++                flags |= TAR_SELINUX;
+ 
+         _cleanup_close_pair_ int pipefd[2] = EBADF_PAIR;
+         if (pipe2(pipefd, O_CLOEXEC) < 0)
+diff --git a/src/import/import-common.h b/src/import/import-common.h
+index f544f433dfc70024a38979b3f1994cc0224b6196..33309f722f3a467aa5cfb7135db6d8ac953facfb 100644
+--- a/src/import/import-common.h
++++ b/src/import/import-common.h
+@@ -4,6 +4,7 @@
+ #include "compress.h"
+ #include "forward.h"
+ #include "sha256.h"
++#include "tar-util.h"
+ 
+ typedef enum ImportFlags {
+         /* Public Flags (i.e. accessible via D-Bus, must stay stable! */
+@@ -41,7 +42,7 @@ typedef enum ImportFlags {
+ } ImportFlags;
+ 
+ int import_fork_tar_c(int tree_fd, int userns_fd, PidRef *ret_pid);
+-int import_fork_tar_x(int tree_fd, int userns_fd, PidRef *ret_pid);
++int import_fork_tar_x(int tree_fd, int userns_fd, TarFlags flags, PidRef *ret_pid);
+ 
+ int import_mangle_os_tree_fd(int tree_fd, int userns_fd, ImportFlags flags);
+ int import_mangle_os_tree(const char *path, int userns_fd, ImportFlags flags);
+diff --git a/src/import/import-tar.c b/src/import/import-tar.c
+index fa881840a51edc11680d081c57fe1d04823da229..c1f6980ede6323eeccb3a1cc2ab870cf69b55d05 100644
+--- a/src/import/import-tar.c
++++ b/src/import/import-tar.c
+@@ -306,7 +306,7 @@ static int tar_import_fork_tar(TarImport *i) {
+                         return log_error_errno(i->tree_fd, "Failed to open '%s': %m", d);
+         }
+ 
+-        i->tar_fd = import_fork_tar_x(i->tree_fd, i->userns_fd, &i->tar_pid);
++        i->tar_fd = import_fork_tar_x(i->tree_fd, i->userns_fd, /* flags= */ 0, &i->tar_pid);
+         if (i->tar_fd < 0)
+                 return i->tar_fd;
+ 
+diff --git a/src/import/pull-oci.c b/src/import/pull-oci.c
+index bde77d2ea47ff16e284606d1e621791fc1eca18d..e60057c91815207c9a38fee887dc4354e8132993 100644
+--- a/src/import/pull-oci.c
++++ b/src/import/pull-oci.c
+@@ -501,7 +501,7 @@ static int oci_pull_job_on_open_disk(PullJob *j) {
+                         return log_error_errno(st->tree_fd, "Failed to open '%s': %m", st->temp_path);
+         }
+ 
+-        j->disk_fd = import_fork_tar_x(st->tree_fd, i->userns_fd, &st->tar_pid);
++        j->disk_fd = import_fork_tar_x(st->tree_fd, i->userns_fd, TAR_OCI_WHITEOUTS, &st->tar_pid);
+         if (j->disk_fd < 0)
+                 return j->disk_fd;
+ 
+@@ -533,7 +533,9 @@ static int oci_layer_dirname_for_digest(struct iovec *iovec, char **ret) {
+         if (!h)
+                 return log_oom();
+ 
+-        _cleanup_free_ char *fn = strjoin(".oci-", h);
++        /* The old .oci- cache kept OCI whiteouts as ordinary files. Existing mount stacks may still
++         * reference those directories, so import into a separate cache. */
++        _cleanup_free_ char *fn = strjoin(".oci-v2-", h);
+         if (!fn)
+                 return log_oom();
+ 
+diff --git a/src/import/pull-tar.c b/src/import/pull-tar.c
+index 822359ae6e82040de31387a36beedd8a7107fc7a..c58192771ba3447f7149542a42f7c281e4c4dd24 100644
+--- a/src/import/pull-tar.c
++++ b/src/import/pull-tar.c
+@@ -656,7 +656,7 @@ static int tar_pull_job_on_open_disk_tar(PullJob *j) {
+                         return log_error_errno(p->tree_fd, "Failed to open '%s': %m", where);
+         }
+ 
+-        j->disk_fd = import_fork_tar_x(p->tree_fd, p->userns_fd, &p->tar_pid);
++        j->disk_fd = import_fork_tar_x(p->tree_fd, p->userns_fd, /* flags= */ 0, &p->tar_pid);
+         if (j->disk_fd < 0)
+                 return j->disk_fd;
+ 
+diff --git a/src/shared/tar-util.c b/src/shared/tar-util.c
+index f35f666af38cdd7b0e3afd51a4164eab2fa9a7cb..fb181071b687ad75e3378d580977ebc1a48fe8a1 100644
+--- a/src/shared/tar-util.c
++++ b/src/shared/tar-util.c
+@@ -7,6 +7,7 @@
+ #if HAVE_LIBARCHIVE
+ #include <sys/mount.h>
+ #include <sys/sysmacros.h>
++#include <sys/xattr.h>
+ 
+ #include "acl-util.h"
+ #include "alloc-util.h"
+@@ -302,7 +303,8 @@ static int overlayfs_fsetfattr(
+                 const char *path,  /* purely decorative, for log purposes */
+                 int fd,
+                 const char *name,  /* xattr key name */
+-                const char *value  /* xattr value */) {
++                const char *value, /* xattr value */
++                int flags) {
+         int r;
+ 
+         assert(fd >= 0);
+@@ -319,7 +321,9 @@ static int overlayfs_fsetfattr(
+         if (!n)
+                 return log_oom();
+ 
+-        r = xsetxattr(fd, /* path= */ NULL, AT_EMPTY_PATH, n, value);
++        r = xsetxattr_full(fd, /* path= */ NULL, AT_EMPTY_PATH, n, value, SIZE_MAX, flags);
++        if (flags == XATTR_CREATE && r == -EEXIST)
++                return 0;
+         if (r < 0)
+                 return log_error_errno(r, "Failed to set '%s' xattr on file '%s': %m", n, path);
+ 
+@@ -327,8 +331,6 @@ static int overlayfs_fsetfattr(
+ }
+ 
+ static int archive_unpack_whiteout(
+-                struct archive *a,
+-                struct archive_entry *entry,
+                 int parent_fd,
+                 const char *parent_path,      /* Full path of 'parent_fd', purely decorative for log purposes */
+                 const char *filename,         /* Just the filename we are supposed to whiteout */
+@@ -336,13 +338,25 @@ static int archive_unpack_whiteout(
+ 
+         int r;
+ 
+-        assert(a);
+-        assert(entry);
+         assert(parent_fd >= 0);
+         assert(parent_path);
+         assert(filename);
+         assert(path);
+ 
++        _cleanup_close_ int existing_fd = xopenat(parent_fd, filename, O_PATH|O_NOFOLLOW);
++        if (existing_fd >= 0) {
++                /* A whiteout only hides lower layers. If the directory is recreated in this layer, it must
++                 * hide the children of the lower directory without removing any new entries. */
++                struct stat st;
++                if (fstat(existing_fd, &st) < 0)
++                        return log_error_errno(errno, "Failed to stat whiteout target for '%s': %m", path);
++                if (S_ISDIR(st.st_mode))
++                        return overlayfs_fsetfattr(path, existing_fd, "opaque", "y", /* flags= */ 0);
++                return 0;
++        }
++        if (existing_fd != -ENOENT)
++                return log_error_errno(existing_fd, "Failed to open whiteout target for '%s': %m", path);
++
+         _cleanup_free_ char *tmp = NULL;
+         _cleanup_close_ int fd = open_tmpfile_linkable_at(parent_fd, filename, O_WRONLY, &tmp);
+         if (fd < 0)
+@@ -350,37 +364,35 @@ static int archive_unpack_whiteout(
+ 
+         CLEANUP_TMPFILE_AT(parent_fd, tmp);
+ 
+-        r = overlayfs_fsetfattr(path, fd, "whiteout", "y");
++        r = overlayfs_fsetfattr(path, fd, "whiteout", "y", /* flags= */ 0);
+         if (r < 0)
+                 return r;
+ 
+-        /* As per https://docs.kernel.org/filesystems/overlayfs.html also mark the parent */
+-        r = overlayfs_fsetfattr(parent_path, parent_fd, "opaque", "x");
++        /* Mark the parent as containing a whiteout without downgrading an opaque directory. */
++        r = overlayfs_fsetfattr(parent_path, parent_fd, "opaque", "x", XATTR_CREATE);
+         if (r < 0)
+                 return r;
+ 
+-        r = link_tmpfile_at(fd, parent_fd, tmp, filename, LINK_TMPFILE_REPLACE);
++        r = link_tmpfile_at(fd, parent_fd, tmp, filename, /* flags= */ 0);
+         if (r < 0)
+-                return log_error_errno(r, "Failed to install regular file '%s': %m", path);
++                return log_error_errno(r, "Failed to install whiteout for '%s': %m", path);
+ 
+         tmp = mfree(tmp); /* disarm CLEANUP_TMPFILE_AT */
+-        return 0; /* we do not return an fd here, because this kills an inode, and doesn't synthesize one */
++        return 1; /* A synthetic whiteout file now occupies the target path. */
+ }
+ 
+-static int archive_unpack_opaque(
+-                struct archive *a,
+-                struct archive_entry *entry,
++static int archive_remove_synthetic_whiteout(
++                Set *whiteouts,
+                 int parent_fd,
+-                const char *parent_path) {
+-
+-        assert(a);
+-        assert(entry);
+-        assert(parent_fd >= 0);
+-        assert(parent_path);
+-
+-        /* we do not return an fd here either */
++                const char *filename,
++                const char *path) {
+ 
+-        return overlayfs_fsetfattr(parent_path, parent_fd, "opaque", "y");
++        _cleanup_free_ char *removed = set_remove(whiteouts, path);
++        if (!removed)
++                return 0;
++        if (unlinkat(parent_fd, filename, /* flags= */ 0) < 0)
++                return log_error_errno(errno, "Failed to replace whiteout at '%s': %m", path);
++        return 1;
+ }
+ 
+ static int archive_unpack_directory(
+@@ -816,6 +828,7 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+         /* Paths of the device nodes we skipped because of TAR_SKIP_DEVICE_NODES, so that we can skip the
+          * hardlinks to them, too. */
+         _cleanup_set_free_ Set *skipped = NULL;
++        _cleanup_set_free_ Set *whiteouts = NULL;
+ 
+         for (;;) {
+                 struct archive_entry *entry = NULL;
+@@ -926,6 +939,7 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                         size_t n_xa = 0;
+                         CLEANUP_ARRAY(xa, n_xa, xattr_free_array);
+ 
++                        bool recreated = false;
+                         if (isempty(rest)) {
+                                 /* This is the final node in the path, create it */
+ 
+@@ -957,6 +971,11 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                                 continue;
+                                         }
+ 
++                                        if (set_contains(whiteouts, skip_leading_slash(target)))
++                                                return log_error_errno(SYNTHETIC_ERRNO(EBADMSG),
++                                                                       "Hardlink '%s' refers to a whiteout target '%s', refusing.",
++                                                                       j, target);
++
+                                         _cleanup_close_ int target_fd = -EBADF;
+                                         r = chaseat(tree_fd, tree_fd, target,
+                                                     CHASE_PROHIBIT_SYMLINKS|CHASE_NOFOLLOW,
+@@ -976,6 +995,10 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                                                        "Refusing to hardlink inode '%s' of type '%s': %m",
+                                                                        target, inode_type_to_string(verify_st.st_mode));
+ 
++                                        r = archive_remove_synthetic_whiteout(whiteouts, parent_fd, e, j);
++                                        if (r < 0)
++                                                return r;
++
+                                         if (linkat(target_fd, "", parent_fd, e, AT_EMPTY_PATH) < 0) {
+                                                 if (errno != ENOENT)
+                                                         return log_error_errno(
+@@ -1026,7 +1049,8 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                 case S_IFREG:
+                                         if (FLAGS_SET(flags, TAR_OCI_WHITEOUTS)) {
+                                                 if (streq(e, ".wh..wh..opq")) {
+-                                                        r = archive_unpack_opaque(a, entry, parent_fd, empty_to_root(parent_path));
++                                                        r = overlayfs_fsetfattr(empty_to_root(parent_path), parent_fd,
++                                                                                 "opaque", "y", /* flags= */ 0);
+                                                         if (r < 0)
+                                                                 return r;
+ 
+@@ -1040,9 +1064,17 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                                                 return log_error_errno(SYNTHETIC_ERRNO(EBADMSG),
+                                                                                        "Invalid whiteout file entry '%s', refusing.", e);
+ 
+-                                                        r = archive_unpack_whiteout(a, entry, parent_fd, empty_to_root(parent_path), w, j);
++                                                        r = archive_unpack_whiteout(parent_fd, empty_to_root(parent_path), w, j);
+                                                         if (r < 0)
+                                                                 return r;
++                                                        if (r > 0) {
++                                                                char *target = parent_path ? path_join(parent_path, w) : strdup(w);
++                                                                if (!target)
++                                                                        return log_oom();
++                                                                r = set_ensure_consume(&whiteouts, &path_hash_ops_free, target);
++                                                                if (r < 0)
++                                                                        return log_oom();
++                                                        }
+ 
+                                                         /* NB: this does not create an inode! */
+                                                         break;
+@@ -1055,6 +1087,11 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                         break;
+ 
+                                 case S_IFDIR:
++                                        r = archive_remove_synthetic_whiteout(whiteouts, parent_fd, e, j);
++                                        if (r < 0)
++                                                return r;
++                                        recreated = r > 0;
++
+                                         fd = archive_unpack_directory(a, entry, parent_fd, e, j, fflags);
+                                         if (fd < 0)
+                                                 return fd;
+@@ -1099,6 +1136,11 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                                 }
+                         } else {
+                                 /* This is some intermediary node in the path that we haven't opened yet. Create it with default attributes */
++                                r = archive_remove_synthetic_whiteout(whiteouts, parent_fd, e, j);
++                                if (r < 0)
++                                        return r;
++                                recreated = r > 0;
++
+                                 fd = open_mkdir_at(parent_fd, e, /* flags= */ 0, 0700);
+                                 if (fd < 0)
+                                         return log_error_errno(fd, "Failed to create directory '%s': %m", j);
+@@ -1113,6 +1155,13 @@ int tar_x(int input_fd, int tree_fd, TarFlags flags) {
+                          * for example), due to permission problems this might create or that the mtime
+                          * changes we do might still be affected by our changes. */
+                         if (fd >= 0) {
++                                if (recreated) {
++                                        r = overlayfs_fsetfattr(j, fd, "opaque", "y", /* flags= */ 0);
++                                        if (r < 0)
++                                                return r;
++                                } else
++                                        free(set_remove(whiteouts, j));
++
+                                 free(set_remove(skipped, j));
+ 
+                                 open_inodes[n_open_inodes++] = (OpenInode) {
+diff --git a/test/units/TEST-13-NSPAWN.pull-oci.sh b/test/units/TEST-13-NSPAWN.pull-oci.sh
+index b8314a27c63678d9678a4483417c87239911a58e..fca7de0b10cc14f46633d5d8e6d92c6748c749ce 100755
+--- a/test/units/TEST-13-NSPAWN.pull-oci.sh
++++ b/test/units/TEST-13-NSPAWN.pull-oci.sh
+@@ -52,21 +52,33 @@ cat >/home/testuser/.local/state/machines/ocibasic/sbin/init <<EOF
+ cat /etc/waldo
+ EOF
+ chmod +x /home/testuser/.local/state/machines/ocibasic/sbin/init
++mkdir -p /home/testuser/.local/state/machines/ocibasic/etc/{opaque,late-dir,early-dir,inferred-dir}
++touch /home/testuser/.local/state/machines/ocibasic/etc/{removed,opaque/lower,opaque/sibling,late-dir/lower,early-dir/lower,inferred-dir/lower}
+ systemd-dissect --shift /home/testuser/.local/state/machines/ocibasic foreign
+ 
+-run0 -u testuser mkdir -p .local/state/machines/ocilayer/etc
++ocilayer=/home/testuser/.local/state/machines/ocilayer
++run0 -u testuser mkdir -p "$ocilayer"/etc/{opaque,late-dir,early-dir,inferred-dir}
++touch "$ocilayer"/etc/{.wh.removed,opaque/.wh..wh..opq,opaque/.wh.lower,opaque/upper}
++touch "$ocilayer"/etc/{.wh.late,.wh.early,.wh.late-dir,.wh.early-dir,.wh.inferred-dir,.wh.hardlink}
++touch "$ocilayer"/etc/{late-dir/upper,early-dir/upper,inferred-dir/upper}
++echo replacement >"$ocilayer/etc/late"
++echo replacement >"$ocilayer/etc/early"
++ln "$ocilayer/etc/early" "$ocilayer/etc/hardlink"
+ 
+-cat >home/testuser/.local/state/machines/ocilayer/etc/waldo <<EOF
++cat >"$ocilayer/etc/waldo" <<EOF
+ luftikus
+ EOF
+-systemd-dissect --shift /home/testuser/.local/state/machines/ocilayer foreign
+ 
+ loginctl enable-linger testuser
+ 
+ mkdir -p /var/tmp/pull-oci-test
+ 
+ run0 --pipe -u testuser importctl -m --user export-tar --format=gzip ocibasic - >/var/tmp/pull-oci-test/ocibasic.tar.gz
+-run0 --pipe -u testuser importctl -m --user export-tar --format=gzip ocilayer - >/var/tmp/pull-oci-test/ocilayer.tar.gz
++# Deliberately place markers both before and after entries they must leave visible.
++tar -C "$ocilayer" --numeric-owner --owner=0 --group=0 --no-recursion -czf /var/tmp/pull-oci-test/ocilayer.tar.gz \
++    etc etc/{waldo,.wh.removed,opaque,opaque/.wh..wh..opq,opaque/.wh.lower,opaque/upper} \
++    etc/{late,.wh.late,.wh.early,early,late-dir,late-dir/upper,.wh.late-dir} \
++    etc/{.wh.early-dir,early-dir,early-dir/upper,.wh.inferred-dir,inferred-dir/upper,.wh.hardlink,hardlink}
+ 
+ OCIBASIC_SHA256="$(sha256sum /var/tmp/pull-oci-test/ocibasic.tar.gz | cut -d' ' -f1)"
+ OCIBASIC_SIZE="$(stat -c %s /var/tmp/pull-oci-test/ocibasic.tar.gz)"
+@@ -115,6 +127,8 @@ mkdir /var/tmp/pull-oci-test/v2/ocicombo/blobs
+ ln -s /var/tmp/pull-oci-test/ocibasic.tar.gz /var/tmp/pull-oci-test/v2/ocicombo/blobs/sha256:"$OCIBASIC_SHA256"
+ ln -s /var/tmp/pull-oci-test/ocilayer.tar.gz /var/tmp/pull-oci-test/v2/ocicombo/blobs/sha256:"$OCILAYER_SHA256"
+ 
++# An unpacked layer left by an earlier importer must not satisfy the new pull.
++run0 -u testuser mkdir ".local/state/machines/.oci-sha256:$OCILAYER_SHA256"
+ run0 -u testuser importctl -m --user pull-oci localfile/ocicombo:latest
+ 
+ ls -alR /home/testuser/.local/state/machines/ocicombo.mstack
+@@ -122,6 +136,19 @@ ls -alR /home/testuser/.local/state/machines/ocicombo.mstack
+ run0 -u testuser systemd-mstack /home/testuser/.local/state/machines/ocicombo.mstack
+ systemd-mstack -M --read-only /home/testuser/.local/state/machines/ocicombo.mstack /tmp/ooo
+ test "$(cat /tmp/ooo/etc/waldo)" = "luftikus"
++test ! -e /tmp/ooo/etc/removed
++test ! -e /tmp/ooo/etc/.wh.removed
++test ! -e /tmp/ooo/etc/opaque/lower
++test ! -e /tmp/ooo/etc/opaque/sibling
++test ! -e /tmp/ooo/etc/opaque/.wh..wh..opq
++test -f /tmp/ooo/etc/opaque/upper
++test "$(cat /tmp/ooo/etc/late)" = replacement
++test "$(cat /tmp/ooo/etc/early)" = replacement
++test /tmp/ooo/etc/early -ef /tmp/ooo/etc/hardlink
++for dir in late-dir early-dir inferred-dir; do
++    test ! -e "/tmp/ooo/etc/$dir/lower"
++    test -f "/tmp/ooo/etc/$dir/upper"
++done
+ systemd-mstack -U /tmp/ooo
+ 
+ ls -alR /home/testuser/.local/state/machines/ocicombo.mstack
+@@ -181,7 +208,8 @@ ln -s /var/tmp/pull-oci-test/ocilayer.tar.gz /var/tmp/pull-oci-test/v2/ocidocker
+ 
+ # Remove the layers left over from the ocicombo pull, so that they are actually downloaded again
+ run0 -u testuser machinectl --user remove ocicombo
+-run0 -u testuser machinectl --user remove .oci-sha256:"$OCIBASIC_SHA256"
++run0 -u testuser machinectl --user remove .oci-v2-sha256:"$OCIBASIC_SHA256"
++run0 -u testuser machinectl --user remove .oci-v2-sha256:"$OCILAYER_SHA256"
+ run0 -u testuser machinectl --user remove .oci-sha256:"$OCILAYER_SHA256"
+ 
+ run0 -u testuser importctl -m --user pull-oci localfile/ocidocker:latest
+@@ -192,7 +220,7 @@ run0 -u testuser systemd-nspawn -q --pipe -M ocidocker | grep luftikus >/dev/nul
+ run0 -u testuser machinectl --user remove ocibasic
+ run0 -u testuser machinectl --user remove ocilayer
+ run0 -u testuser machinectl --user remove ocidocker
+-run0 -u testuser machinectl --user remove .oci-sha256:"$OCIBASIC_SHA256"
+-run0 -u testuser machinectl --user remove .oci-sha256:"$OCILAYER_SHA256"
++run0 -u testuser machinectl --user remove .oci-v2-sha256:"$OCIBASIC_SHA256"
++run0 -u testuser machinectl --user remove .oci-v2-sha256:"$OCILAYER_SHA256"
+ 
+ loginctl disable-linger testuser

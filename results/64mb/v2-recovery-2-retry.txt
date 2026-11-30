@@ -1,0 +1,7 @@
+30844b7d-5feb-4f7e-a184-e4675fdf5166
+deployment "server" successfully rolled out
+pod/client condition met
+Pod IP and Service DNS both reached server-e9b121e2-72b99 (10.89.0.3)
+pod "server-e9b121e2-72b99" deleted from k8s-ram-probe namespace
+pod/server-e9b121e2-e40bb condition met
+Pod IP and Service DNS both reached server-e9b121e2-e40bb (10.89.0.5)

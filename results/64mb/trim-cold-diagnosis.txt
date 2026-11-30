@@ -1,0 +1,9 @@
+coredns_pause Up 2 minutes
+coredns_coredns Up 2 minutes
+client_pause Up 4 seconds
+server-e9b121e2-f72af_pause Up 4 seconds
+client_client Up 4 seconds
+server-e9b121e2-f72af_http Up 4 seconds
+List: [(['/coredns_coredns'], None)]
+Inspect: container:948612d29734395fe8d016f051bb894d542a401bffc130ba25271aab6b27c65c running
+[2m2026-11-30T08:44:51.585200Z[0m [33m WARN[0m [2mrusternetes_kubelet::runtime[0m[2m:[0m Failed to remove pause container coredns_pause: Docker responded with status code 500: container 948612d29734395fe8d016f051bb894d542a401bffc130ba25271aab6b27c65c has dependent containers which must be removed before it: 21566f04fa530379a7b617e7747a9028cc1060366c4bc424d31a2485495329ab: container already exists

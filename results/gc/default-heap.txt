@@ -1,0 +1,28 @@
+File: kubesolo
+Build ID: 43d9d72cc052ed99354c24c488d64585099688f8
+Type: inuse_space
+Time: 2026-11-29 23:54:32 CET
+Showing nodes accounting for 47.75MB, 46.61% of 102.44MB total
+Dropped 386 nodes (cum <= 0.51MB)
+Showing top 20 nodes out of 348
+      flat  flat%   sum%        cum   cum%
+    7.17MB  7.00%  7.00%     8.09MB  7.90%  encoding/json.Marshal
+    3.50MB  3.42% 10.42%     8.51MB  8.30%  k8s.io/kube-openapi/pkg/schemamutation.(*Walker).WalkSchema
+    3.50MB  3.42% 13.84%     3.50MB  3.42%  k8s.io/kube-openapi/pkg/builder3.(*openAPI).buildParameter
+    3.05MB  2.98% 16.82%     3.05MB  2.98%  k8s.io/utils/buffer.NewTypedRingGrowing[go.shape.interface {}]
+    3.01MB  2.94% 19.76%     3.01MB  2.94%  runtime.mallocgc
+    2.51MB  2.45% 22.21%     2.51MB  2.45%  bufio.(*Scanner).Scan
+    2.51MB  2.45% 24.66%     2.51MB  2.45%  k8s.io/apiserver/pkg/server/mux.(*PathRecorderMux).trackCallers
+    2.50MB  2.44% 27.10%     3.50MB  3.42%  k8s.io/kube-openapi/pkg/builder3/util.WrapRefs.func1
+    2.50MB  2.44% 29.54%    17.51MB 17.09%  k8s.io/kubernetes/pkg/generated/openapi.GetOpenAPIDefinitions
+    2.01MB  1.96% 31.50%     2.01MB  1.96%  k8s.io/kube-openapi/pkg/builder.replaceSharedParameters
+    2.01MB  1.96% 33.46%     2.01MB  1.96%  regexp/syntax.(*compiler).inst
+    1.55MB  1.51% 34.97%     1.55MB  1.51%  google.golang.org/grpc/internal/mem.(*SimpleBufferPool).Get
+    1.51MB  1.47% 36.44%     1.51MB  1.47%  k8s.io/apimachinery/pkg/conversion.ConversionFuncs.AddUntyped
+    1.50MB  1.47% 37.90%     1.50MB  1.47%  k8s.io/kube-openapi/pkg/schemamutation.(*Walker).WalkSchema.func1 (inline)
+    1.50MB  1.46% 39.37%        2MB  1.96%  k8s.io/kubernetes/pkg/printers/internalversion.AddHandlers
+    1.50MB  1.46% 40.83%     1.50MB  1.46%  github.com/emicklei/go-restful/v3.QueryParameter
+    1.50MB  1.46% 42.30%        8MB  7.81%  k8s.io/kube-openapi/pkg/builder3.(*openAPI).buildResponse
+    1.50MB  1.46% 43.76%     1.50MB  1.46%  net/url.parse
+    1.50MB  1.46% 45.23%     1.50MB  1.46%  github.com/prometheus/client_golang/prometheus.MakeLabelPairs
+    1.42MB  1.38% 46.61%     1.42MB  1.38%  bytes.growSlice

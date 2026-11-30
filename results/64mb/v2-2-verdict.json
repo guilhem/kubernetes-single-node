@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "scope_status": "passed_raw_bound",
+  "limit_bytes": 64000000,
+  "errors": [],
+  "raw_increment_over_bare_median_bytes": {
+    "median": 56803328,
+    "p95": 58609664,
+    "sampled_peak": 58609664
+  },
+  "witness_subtracted": true,
+  "corrected_increment_over_bare_median_bytes": {
+    "median": 55234560,
+    "p95": 57040896,
+    "sampled_peak": 57040896
+  },
+  "gate_sampled_candidate_max_minus_bare_min_bytes": 59338752,
+  "corrected_sampled_candidate_max_minus_bare_min_bytes": 57769984,
+  "reference_minimum_across_os_samples_bytes": 363114496,
+  "capture_windows": {
+    "baseline": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    },
+    "candidate": {
+      "seconds": 60.0,
+      "samples": 31,
+      "median_interval_s": 2.0
+    }
+  },
+  "os_reference_used_bytes": {
+    "baseline": {
+      "median": 363843584,
+      "p95": 364109824,
+      "sampled_peak": 364113920
+    }
+  },
+  "process_inventory_drift": {
+    "baseline": {
+      "only_in_baseline": [
+        "systemd-hostnam",
+        "systemd-timedat"
+      ],
+      "only_in_candidate": [
+        "conmon",
+        "coredns",
+        "pause",
+        "podman-service",
+        "rusternetes",
+        "witness"
+      ],
+      "largest_shared_name_median_pss_changes_bytes": {
+        "systemd": 453632,
+        "udisksd": -303104,
+        "systemd-journal": 230400,
+        "polkitd": -183296,
+        "unattended-upgr": -169984,
+        "python3": 157696,
+        "ModemManager": -152576,
+        "networkd-dispat": -130048,
+        "systemd-network": 105472,
+        "sshd-session": -102400
+      }
+    }
+  },
+  "candidate_samples": 31,
+  "baseline_samples": 31,
+  "candidate_window_s": 60.0,
+  "baseline_window_s": 60.0,
+  "cgroups_observed": [
+    "machine.slice"
+  ],
+  "platform_processes_outside_selected_cgroups": [],
+  "cgroup_crosscheck": {
+    "declared_roots": [
+      "machine.slice"
+    ],
+    "complete_for_recognized_platform": true,
+    "all_declared_roots_present": true,
+    "missing_stat_fields_in": [],
+    "outside_recognized_processes": [],
+    "recognized_processes_outside_declared_roots": [],
+    "unclassified_processes_inside": [],
+    "sampled_anon_plus_kernel_bytes": {
+      "median": 53211136,
+      "p95": 54104064,
+      "sampled_peak": 54554624
+    },
+    "sampled_anon_plus_kernel_less_witness_pss_bytes": {
+      "median": 51642368,
+      "p95": 52535296,
+      "sampled_peak": 52985856
+    },
+    "sampled_corrected_charge_exceeds_limit": false,
+    "interpretation": "Diagnostic subset of charges. File pages and non-attributed OS effects are excluded."
+  },
+  "processes_exited_during_scans": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "scope": "Raw bound includes workloads. The scope estimate subtracts only tagged witness PSS. Inspect process inventory drift for differences in guest state; functional checks are separate."
+}
