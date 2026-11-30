@@ -5,7 +5,7 @@ dest=$(realpath -m "$1")
 lab=$(cd "$(dirname "$0")" && pwd)
 runtime="$lab/../runner/crates/runtime"
 if [[ ! -f "$runtime/Cargo.toml" || ! -f "$runtime/Cargo.lock" ]]; then
-    echo "oci-systemd submodule is missing. Initialize it from the lab root with 'git submodule update --init experiments/systemd/runner'." >&2
+    echo "sdoci submodule is missing. Initialize it from the lab root with 'git submodule update --init experiments/systemd/runner'." >&2
     exit 1
 fi
 root=$(mktemp -d "${TMPDIR:?Set TMPDIR to a disk-backed scratch directory}/rn-systemd-build.XXXXXX")
@@ -26,11 +26,11 @@ for package in rusternetes systemd-runner-runtime; do
     cargo fetch --locked --manifest-path "$root/$package/Cargo.toml"
 done
 cargo build --offline --locked --release -j "${JOBS:-4}" -p rusternetes --manifest-path "$root/rusternetes/Cargo.toml"
-cargo rustc --offline --locked --release -j "${JOBS:-4}" --bin oci-systemd-init --manifest-path "$root/systemd-runner-runtime/Cargo.toml" -- -C target-feature=+crt-static
-headers=$(readelf -l "$root/target/release/oci-systemd-init")
+cargo rustc --offline --locked --release -j "${JOBS:-4}" --bin sdoci-init --manifest-path "$root/systemd-runner-runtime/Cargo.toml" -- -C target-feature=+crt-static
+headers=$(readelf -l "$root/target/release/sdoci-init")
 if [[ $headers == *'Requesting program interpreter'* ]]; then
     echo 'The init executable requires a dynamic loader.' >&2
     exit 1
 fi
-install -m 755 "$root/target/release/rusternetes" "$root/target/release/oci-systemd-init" "$dest"
-(cd "$dest" && sha256sum rusternetes oci-systemd-init)
+install -m 755 "$root/target/release/rusternetes" "$root/target/release/sdoci-init" "$dest"
+(cd "$dest" && sha256sum rusternetes sdoci-init)

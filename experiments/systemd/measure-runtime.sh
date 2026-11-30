@@ -21,7 +21,7 @@ require_inactive() {
 }
 case "$1" in
   bare)
-    require_inactive podman.service rusternetes.service oci-systemd-cri.service runner-cri-test.service
+    require_inactive podman.service rusternetes.service cri-sdoci.service runner-cri-test.service
     test -z "$(systemctl list-units --state=running --plain --no-legend 'systemd-runner-*.service')"
     ;;
   systemd)

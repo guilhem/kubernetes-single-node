@@ -354,7 +354,7 @@ index 30bc687..a4cb9e0 100644
   "serde_json",
   "serde_yaml",
   "sysinfo",
-+ "oci-systemd",
++ "sdoci",
   "tar",
   "tempfile",
   "tokio",
@@ -370,7 +370,7 @@ index 30bc687..a4cb9e0 100644
  ]
  
 +[[package]]
-+name = "oci-systemd"
++name = "sdoci"
 +version = "0.1.0"
 +dependencies = [
 + "anyhow",
@@ -1023,7 +1023,7 @@ index 2b4961e..bfb6f2b 100644
  redb = ["rusternetes-storage/redb"]
  
  [dependencies]
-+oci-systemd = { path = "../../../systemd-runner-runtime" }
++sdoci = { path = "../../../systemd-runner-runtime" }
 +uuid.workspace = true
  rusternetes-common = { path = "../common" }
  rusternetes-storage = { path = "../storage" }
@@ -1053,7 +1053,7 @@ index 0000000..33fe63e
 +use chrono::DateTime;
 +use futures::{stream::BoxStream, StreamExt};
 +use std::{collections::VecDeque, io::SeekFrom, sync::Arc, time::Duration};
-+use oci_systemd::{Runtime, State};
++use sdoci::{Runtime, State};
 +use tokio::io::{AsyncBufReadExt, AsyncSeekExt, BufReader};
 +
 +#[derive(Default)]
@@ -1394,7 +1394,7 @@ index 0000000..f46a728
 --- /dev/null
 +++ b/crates/kubelet/src/backend/systemd.rs
 @@ -0,0 +1,697 @@
-+//! Single-node adapter for the oci-systemd runtime.
++//! Single-node adapter for the sdoci runtime.
 +use super::*;
 +use anyhow::{anyhow, bail, ensure, Context};
 +use chrono::{DateTime, Utc};
@@ -1406,7 +1406,7 @@ index 0000000..f46a728
 +    sync::{Arc, Mutex, OnceLock},
 +    time::{Duration, Instant},
 +};
-+use oci_systemd as runner;
++use sdoci as runner;
 +use uuid::Uuid;
 +
 +type PullResult = Option<std::result::Result<(), String>>;
@@ -1691,7 +1691,7 @@ index 0000000..f46a728
 +        .await
 +    }
 +    async fn version_identity(&self) -> Result<String> {
-+        Ok("oci-systemd".into())
++        Ok("sdoci".into())
 +    }
 +    async fn inspect_image(&self, image: &str) -> Result<ImageInspect> {
 +        let image = image.to_string();
@@ -2221,7 +2221,7 @@ index 70784c5..49ebb3b 100644
 +
 +    pub fn reported_runtime_version(&self) -> &'static str {
 +        if self.backend.manages_sandboxes() {
-+            "oci-systemd://0.1.0"
++            "sdoci://0.1.0"
 +        } else {
 +            "containerd://1.7.0"
 +        }

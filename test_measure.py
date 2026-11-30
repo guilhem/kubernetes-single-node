@@ -76,8 +76,8 @@ class MeasureTests(unittest.TestCase):
         cid = "e" * 64
         path = f"/systemd.slice/systemd-runner.slice/systemd-runner-{cid}.service"
         self.assertEqual(measure.component("sleep", ["/bin/sleep"], path, [], [cid]), "witness")
-        self.assertEqual(measure.component("oci-systemd-init", ["oci-systemd-init"], path, [], [cid]),
-                         "oci-systemd-init")
+        self.assertEqual(measure.component("sdoci-init", ["sdoci-init"], path, [], [cid]),
+                         "sdoci-init")
         self.assertEqual(measure.component("sleep", ["/bin/sleep"], path, []), "other-pod-process")
 
     def test_optional_cgroup_enforcement_evidence(self):

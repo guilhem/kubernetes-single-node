@@ -1,10 +1,10 @@
 # Run Rūsternetes with the embedded systemd runtime
 
-This single-node experiment links oci-systemd into the Rūsternetes process alongside the Kubernetes-compatible control plane, scheduler, controllers, kubelet and service proxy. PID 1 supervises a transient service per application container. A Pod has persistent network and IPC namespace mounts and one bridge address. CoreDNS, its service account, the HTTP Deployment, the client and both Services use the Kubernetes API.
+This single-node experiment links sdoci into the Rūsternetes process alongside the Kubernetes-compatible control plane, scheduler, controllers, kubelet and service proxy. PID 1 supervises a transient service per application container. A Pod has persistent network and IPC namespace mounts and one bridge address. CoreDNS, its service account, the HTTP Deployment, the client and both Services use the Kubernetes API.
 
 ## Build and install in a disposable VM
 
-Use a Linux build host with Rust 1.93.1, a C toolchain, CMake, Git and protoc 33.5. The script fetches upstream Rūsternetes at `e1469c06933c7e50015aa9b1c52d2e9f47976fa5`, applies the lab's cold-recovery patch and this adapter, and copies the oci-systemd core from the submodule. Cargo resolves from the checked-in lockfiles. Allow disk space for both the Rust artifacts and the OCI layers. The first build requires access to GitHub, the private oci-systemd repository and crates.io.
+Use a Linux build host with Rust 1.93.1, a C toolchain, CMake, Git and protoc 33.5. The script fetches upstream Rūsternetes at `e1469c06933c7e50015aa9b1c52d2e9f47976fa5`, applies the lab's cold-recovery patch and this adapter, and copies the sdoci core from the submodule. Cargo resolves from the checked-in lockfiles. Allow disk space for both the Rust artifacts and the OCI layers. The first build requires access to GitHub, the private sdoci repository and crates.io.
 
 Run the following from the lab's `kubernetes-single-node` directory, with `TMPDIR` pointing at disk-backed build storage. The output directory must be new.
 
@@ -26,14 +26,14 @@ Copy the two executables to a fresh systemd 261 Linux amd64 VM alongside the fil
 ```sh
 sudo apt-get update
 sudo apt-get install skopeo umoci containernetworking-plugins iptables iproute2 curl openssl python3
-sudo bash install.sh ./rusternetes ./oci-systemd-init ./bridge.json
+sudo bash install.sh ./rusternetes ./sdoci-init ./bridge.json
 sudo kubectl --kubeconfig=/etc/rusternetes/admin.conf apply -f dns.yaml
 sudo bash probe.sh rusternetes setup
 sudo bash verify.sh ./probe.sh
 sudo bash probe.sh rusternetes replace
 ```
 
-A successful check prints the same server name through its Pod IP and Service DNS. The exec probe captures separate outputs, exits with 42, and echoes bytes sent over stdin. CoreDNS serves real Service records using a projected token, trusted CA and a mounted ConfigMap. The fresh installer fails if the guest already contains cluster credentials. Install the control-plane binary and the statically linked companion `oci-systemd-init` built from the same runtime source together.
+A successful check prints the same server name through its Pod IP and Service DNS. The exec probe captures separate outputs, exits with 42, and echoes bytes sent over stdin. CoreDNS serves real Service records using a projected token, trusted CA and a mounted ConfigMap. The fresh installer fails if the guest already contains cluster credentials. Install the control-plane binary and the statically linked companion `sdoci-init` built from the same runtime source together.
 
 ## Exercise recovery
 
