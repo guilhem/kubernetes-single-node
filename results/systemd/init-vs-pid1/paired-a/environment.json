@@ -1,0 +1,15 @@
+{
+  "systemd": "systemd 261 (261.3-0ubuntu3)",
+  "kernel": "7.3.0-11-generic",
+  "architecture": "x86_64",
+  "cpus": 2,
+  "image": "mirror.gcr.io/library/busybox@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec",
+  "local_image_id": "66a6306db78bf2dbf3487f293aa8d6990d8e506fdffab9cc43fe422becf886e4",
+  "boot_id": "af149cd7-b87a-413e-9aff-769b35d22f8a",
+  "sdoci_sha256": "ce8f5e0a8b20b9f80d03eca056b1e01db1e2efcb05ce425d3676fb91dcfb52af",
+  "sdoci_init_sha256": "9c92b95c7a7035ea011830f74fb50aa8bf17cb3cda63b47235b247c0450b51e3",
+  "app_sha256": "84484577577d6c48cde019478e7dbb5c74dad57b65d8a0f1b09644ac74b8b008",
+  "executable_cache_prewarmed": true,
+  "window_seconds": 20,
+  "reverse": false
+}

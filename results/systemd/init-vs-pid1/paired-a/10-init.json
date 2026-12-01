@@ -1,0 +1,663 @@
+{
+  "profile": "init",
+  "containers": 10,
+  "slice_cgroup": "/sys/fs/cgroup/systemd.slice/systemd-initbench94fdc044init10.slice",
+  "processes": [
+    {
+      "unit": "systemd-runner-db80752da9a6a82ba354802176b968522ed4bb22f2ee370060661ad7baed2d08.service",
+      "app": 3835,
+      "app_namespace_pid": 6,
+      "init": 3830
+    },
+    {
+      "unit": "systemd-runner-b8acd61c04b2065e3720c07b5371229c5ebd50e81360f6f6204b762d63076a0d.service",
+      "app": 3852,
+      "app_namespace_pid": 6,
+      "init": 3847
+    },
+    {
+      "unit": "systemd-runner-140509517c6bfef69d4d05ef9fd7f9a5e69e771aba940962564e641d12a3d947.service",
+      "app": 3869,
+      "app_namespace_pid": 6,
+      "init": 3864
+    },
+    {
+      "unit": "systemd-runner-2087916ae557d7e1014c8fc45a3d8090d959fc3c0ff30e8ee51fc46e834eca7e.service",
+      "app": 3886,
+      "app_namespace_pid": 6,
+      "init": 3881
+    },
+    {
+      "unit": "systemd-runner-fa0ebfad40f292d1790a333671c596475169beda05e99d5c26bd0e0670e1e157.service",
+      "app": 3903,
+      "app_namespace_pid": 6,
+      "init": 3898
+    },
+    {
+      "unit": "systemd-runner-61e0b2c87ae910e6388908923b2727bf221ea0eabe6be0d19d325215d753f070.service",
+      "app": 3920,
+      "app_namespace_pid": 6,
+      "init": 3915
+    },
+    {
+      "unit": "systemd-runner-b98f51d66529ee29da7de4a83197397f7db74463505627754213c23eb4eee4d6.service",
+      "app": 3937,
+      "app_namespace_pid": 6,
+      "init": 3932
+    },
+    {
+      "unit": "systemd-runner-4a4e3e66be1843a8e9a987713860e70b42e499ce30d1f213db6aecc7f10281f9.service",
+      "app": 3954,
+      "app_namespace_pid": 6,
+      "init": 3949
+    },
+    {
+      "unit": "systemd-runner-6dca5919c0a26d164801db54dab9cd01437a682aaddc2477c79bd014ce9ff13e.service",
+      "app": 3971,
+      "app_namespace_pid": 6,
+      "init": 3966
+    },
+    {
+      "unit": "systemd-runner-0304af92f8fe557cb62f33f51f0067538bf03e946f7ab4a3336cc1aa6828d161.service",
+      "app": 3988,
+      "app_namespace_pid": 6,
+      "init": 3983
+    }
+  ],
+  "idle": {
+    "summary": {
+      "median_memory_current_bytes": 9519104,
+      "median_memory_anon_bytes": 2326528,
+      "median_memory_file_bytes": 397312,
+      "median_memory_kernel_bytes": 6123520,
+      "median_init_pss_kib": 3477,
+      "median_app_pss_kib": 1254,
+      "workload_cpu_millicores": 2.7038066174228206,
+      "host_cpu_millicores": 1.999967910514874,
+      "journald_cpu_millicores": 0.0
+    },
+    "samples": [
+      {
+        "elapsed_s": 3.649699999641598e-05,
+        "cpu_usec": 202083,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 1.000404627000023,
+        "cpu_usec": 205368,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 2.000483323000026,
+        "cpu_usec": 208930,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 3.0004852540000115,
+        "cpu_usec": 212487,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 4.000437478000038,
+        "cpu_usec": 216668,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 5.000447065000003,
+        "cpu_usec": 220333,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 6.000401445000023,
+        "cpu_usec": 223218,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 7.000298686000008,
+        "cpu_usec": 225980,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 8.000367759000028,
+        "cpu_usec": 228724,
+        "host_busy_ticks": 5867,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 9.000505285000031,
+        "cpu_usec": 231316,
+        "host_busy_ticks": 5868,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 10.000404597,
+        "cpu_usec": 234200,
+        "host_busy_ticks": 5868,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 11.00050137300002,
+        "cpu_usec": 237165,
+        "host_busy_ticks": 5869,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 12.000456463000035,
+        "cpu_usec": 240108,
+        "host_busy_ticks": 5869,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 13.000284743000009,
+        "cpu_usec": 242917,
+        "host_busy_ticks": 5869,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 14.000474525000016,
+        "cpu_usec": 246158,
+        "host_busy_ticks": 5869,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 15.000394611000047,
+        "cpu_usec": 248319,
+        "host_busy_ticks": 5870,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 16.000377576999995,
+        "cpu_usec": 249834,
+        "host_busy_ticks": 5870,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 17.000371006000023,
+        "cpu_usec": 251302,
+        "host_busy_ticks": 5870,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 18.00036602900002,
+        "cpu_usec": 252992,
+        "host_busy_ticks": 5870,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 19.000381903999994,
+        "cpu_usec": 254603,
+        "host_busy_ticks": 5871,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 20.000357397000016,
+        "cpu_usec": 256160,
+        "host_busy_ticks": 5871,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9519104,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      }
+    ]
+  },
+  "loaded": {
+    "summary": {
+      "median_memory_current_bytes": 9445376,
+      "median_memory_anon_bytes": 2326528,
+      "median_memory_file_bytes": 397312,
+      "median_memory_kernel_bytes": 6123520,
+      "median_init_pss_kib": 3477,
+      "median_app_pss_kib": 1254,
+      "workload_cpu_millicores": 100.79428707590374,
+      "host_cpu_millicores": 101.99907616376753,
+      "journald_cpu_millicores": 0.0
+    },
+    "samples": [
+      {
+        "elapsed_s": 0.00015753600001744417,
+        "cpu_usec": 456933,
+        "host_busy_ticks": 5890,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 1.0004031049999753,
+        "cpu_usec": 558586,
+        "host_busy_ticks": 5900,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 2.000399975999983,
+        "cpu_usec": 662899,
+        "host_busy_ticks": 5910,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 3.0003438090000145,
+        "cpu_usec": 763013,
+        "host_busy_ticks": 5919,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 4.0003339900000014,
+        "cpu_usec": 860324,
+        "host_busy_ticks": 5929,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 5.000336534999974,
+        "cpu_usec": 965335,
+        "host_busy_ticks": 5940,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 6.000431340999967,
+        "cpu_usec": 1062297,
+        "host_busy_ticks": 5951,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 7.000374902999965,
+        "cpu_usec": 1160861,
+        "host_busy_ticks": 5961,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 8.000444340000001,
+        "cpu_usec": 1260831,
+        "host_busy_ticks": 5971,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 9.000442228999987,
+        "cpu_usec": 1370176,
+        "host_busy_ticks": 5982,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 10.000365481000017,
+        "cpu_usec": 1475566,
+        "host_busy_ticks": 5992,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 11.00025233499997,
+        "cpu_usec": 1579166,
+        "host_busy_ticks": 6003,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 12.00027685599997,
+        "cpu_usec": 1680994,
+        "host_busy_ticks": 6013,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 13.000388063999992,
+        "cpu_usec": 1776523,
+        "host_busy_ticks": 6023,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 14.000352143999976,
+        "cpu_usec": 1872905,
+        "host_busy_ticks": 6032,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 15.000342934999992,
+        "cpu_usec": 1967476,
+        "host_busy_ticks": 6041,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 16.00042584800002,
+        "cpu_usec": 2063615,
+        "host_busy_ticks": 6051,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 17.000293972999998,
+        "cpu_usec": 2164735,
+        "host_busy_ticks": 6062,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 18.000246448999974,
+        "cpu_usec": 2270003,
+        "host_busy_ticks": 6072,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 19.000378883999986,
+        "cpu_usec": 2373228,
+        "host_busy_ticks": 6084,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      },
+      {
+        "elapsed_s": 20.000338682000006,
+        "cpu_usec": 2472837,
+        "host_busy_ticks": 6094,
+        "journald_cpu_usec": 588705,
+        "memory_current_bytes": 9445376,
+        "memory_anon_bytes": 2326528,
+        "memory_file_bytes": 397312,
+        "memory_kernel_bytes": 6123520,
+        "init_pss_kib": 3477,
+        "app_pss_kib": 1254
+      }
+    ]
+  },
+  "stops": [
+    {
+      "unit": "systemd-runner-db80752da9a6a82ba354802176b968522ed4bb22f2ee370060661ad7baed2d08.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-b8acd61c04b2065e3720c07b5371229c5ebd50e81360f6f6204b762d63076a0d.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-140509517c6bfef69d4d05ef9fd7f9a5e69e771aba940962564e641d12a3d947.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-2087916ae557d7e1014c8fc45a3d8090d959fc3c0ff30e8ee51fc46e834eca7e.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-fa0ebfad40f292d1790a333671c596475169beda05e99d5c26bd0e0670e1e157.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-61e0b2c87ae910e6388908923b2727bf221ea0eabe6be0d19d325215d753f070.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-b98f51d66529ee29da7de4a83197397f7db74463505627754213c23eb4eee4d6.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-4a4e3e66be1843a8e9a987713860e70b42e499ce30d1f213db6aecc7f10281f9.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-6dca5919c0a26d164801db54dab9cd01437a682aaddc2477c79bd014ce9ff13e.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    },
+    {
+      "unit": "systemd-runner-0304af92f8fe557cb62f33f51f0067538bf03e946f7ab4a3336cc1aa6828d161.service",
+      "code": 42,
+      "disposition": "Exited",
+      "load_iterations": 220
+    }
+  ]
+}
