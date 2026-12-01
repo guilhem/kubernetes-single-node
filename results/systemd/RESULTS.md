@@ -40,4 +40,6 @@ The process attribution measures roughly 43 MiB less PSS in runtime helpers. The
 
 The two density windows used one Pod namespace, identical images and one idle sleeper per container. The measured container slice grew by about 1 MiB per additional container, including each payload and its cgroup charges. [One container](density-1.json) · [Ten containers](density-10.json)
 
+A follow-up on the same systemd and kernel versions compared the same application with sdoci-init and in direct PID 1 mode at one and ten containers, idle and under load. [Paired PID 1 benchmark](init-vs-pid1/RESULTS.md)
+
 A single cold import of Alpine 3.23 in each runtime used the same VM, registry and separate image stores with no cached Alpine image. systemd reported the import service's cgroup peak as 33M for the Rust CLI, Skopeo and umoci, and 44.5M for Podman. The jobs ran for 809 and 857 ms, consuming 246 and 429 ms of CPU respectively. This measures the import jobs alone. [Import output](import-peak.txt)

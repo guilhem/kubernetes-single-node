@@ -57,4 +57,6 @@ Copy the lab's `measure.py` and the submodule's `tests/probe-direct.sh` beside `
 
 Run `measure-density.sh` with an existing output directory while the other test workloads are stopped. It starts one then ten identical containers, collects both windows and deletes its temporary Pod.
 
+Run `benchmark-init.sh` to compare sdoci-init with the same application running directly as PID 1 at each density. [Procedure and results](../../results/systemd/init-vs-pid1/RESULTS.md)
+
 The [systemd whiteout investigation](upstream/VALIDATION.md) describes the local patch and its tests.
