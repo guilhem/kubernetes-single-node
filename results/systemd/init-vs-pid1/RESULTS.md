@@ -30,4 +30,6 @@ sudo bash benchmark-init.sh paired-a
 sudo bash benchmark-init.sh paired-b --reverse
 ```
 
+To cancel a run, send `SIGTERM` to the benchmark process. It leaves the sampling loop, removes the test units and sandbox, and exits with status 143. The stored measurements used script SHA-256 `5de16ff1ac9c728e760deabe6ac833474ea9c14aa376827f5a7e9a2414cd204c`. The cancellation checks ran separately.
+
 [Benchmark script](../../../experiments/systemd/benchmark-init.sh) · [First round](paired-a) · [Reversed round](paired-b) · [Original protocol rerun](legacy-density)

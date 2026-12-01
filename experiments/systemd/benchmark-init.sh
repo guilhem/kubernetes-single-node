@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import signal
 import statistics
 import subprocess
 import sys
@@ -21,6 +22,7 @@ STATE = Path("/var/lib/systemd-runner")
 APP = "/init-bench-app"
 CONTROL = "/init-bench-control"
 IMAGE = "mirror.gcr.io/library/busybox@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec"
+stop_requested = False
 APP_SOURCE = r"""
 #define _POSIX_C_SOURCE 200809L
 #include <signal.h>
@@ -106,6 +108,16 @@ def require(condition, message):
         raise RuntimeError(message)
 
 
+def request_stop(_signum, _frame):
+    global stop_requested
+    stop_requested = True
+
+
+def check_stop():
+    if stop_requested:
+        raise SystemExit(128 + signal.SIGTERM)
+
+
 def host_cpu():
     ticks = [int(value) for value in Path("/proc/stat").read_text().splitlines()[0].split()[1:9]]
     return sum(ticks) - ticks[3] - ticks[4]
@@ -116,6 +128,7 @@ def sample(cgroup, workloads, duration, journal_cgroup):
     start = time.monotonic()
     for offset in range(0, duration + 1):
         time.sleep(max(0, start + offset - time.monotonic()))
+        check_stop()
         usage = int(fields(cgroup / "cpu.stat")["usage_usec"])
         current = int((cgroup / "memory.current").read_text())
         now = time.monotonic()
@@ -241,6 +254,7 @@ def benchmark(output, work, image, rootfs, sandbox, namespace, profile, count, s
     flag = work / "control" / "load"
     try:
         for index in range(count):
+            check_stop()
             token = f"{token_prefix}-{index}"
             unit = f"systemd-runner-{digest(token)}.service" if profile == "init" else f"{token}.service"
             entries.append((token, unit))
@@ -329,6 +343,7 @@ def run(output, reverse):
             "window_seconds": seconds, "reverse": reverse,
         })
         try:
+            check_stop()
             command("sdoci", "sandbox", work / "pod.json")
             for count in (1, 10):
                 profiles = ("init", "direct") if reverse == (count == 10) else ("direct", "init")
@@ -337,6 +352,7 @@ def run(output, reverse):
                     benchmark(output, work, image, rootfs, sandbox, namespace, profile, count, seconds, journal)
         finally:
             command("sdoci", "remove-sandbox", sandbox)
+    check_stop()
 
 
 if sys.argv[1:] == ["--self-check"]:
@@ -351,6 +367,7 @@ if sys.argv[1:] == ["--self-check"]:
             require(child.returncode == 42 and "bench stopped ticks=0 checksum=1" in logs,
                     "unexpected shutdown behavior")
 elif len(sys.argv) in (2, 3) and (len(sys.argv) == 2 or sys.argv[2] == "--reverse"):
+    signal.signal(signal.SIGTERM, request_stop)
     run(Path(sys.argv[1]).resolve(), len(sys.argv) == 3)
 else:
     raise SystemExit("Usage: sudo bash benchmark-init.sh OUTPUT_DIR [--reverse]")
